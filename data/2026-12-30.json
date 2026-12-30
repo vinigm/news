@@ -1,7 +1,7 @@
 {
   "id": "2026-12-30",
   "dateLabel": "Quarta-feira, 30 de dezembro de 2026",
-  "updatedAt": "30/12/2026 às 09:00 (BRT)",
+  "updatedAt": "30/12/2026 às 12:08 (BRT)",
   "editionSummary": "Ataques aéreos dos EUA em Cuba provocam reação conjunta de Brasil, Canadá e México; Brasília aciona Lei da Reciprocidade contra a UE; trégua de Ano Novo na Ucrânia começa sob bombardeios; e o Super El Niño agrava emergências climáticas na América do Sul.",
   "continents": [
     {
@@ -293,18 +293,35 @@
       "whyItMatters": "Fecha o ciclo jurídico das eleições de 2026 e prepara a pauta dos tribunais superiores para 2027."
     },
     {
+      "id": "br-poa-furto-fios-4-distrito",
+      "countryId": "brasil",
+      "brazilSection": "porto-alegre",
+      "city": "Porto Alegre",
+      "category": "Segurança & Tech",
+      "date": "30/12/2026",
+      "source": "GZH / Porto Alegre 24 Horas",
+      "title": "Furto de fios provoca explosão de poste na Farrapos com São Pedro e deixa 4º Distrito sem luz",
+      "summary": "Parte do 4º Distrito amanheceu sem energia elétrica nesta quarta (30) após furto de cabos incendiar um poste; entidades empresariais e o prefeito Sebastião Melo cobraram ações diante da rotina de crimes e das falhas da CEEE Equatorial.",
+      "keyPoints": [
+        "O incidente ocorreu no cruzamento das avenidas Farrapos e São Pedro, na zona norte da capital.",
+        "Lideranças empresariais apontam recorrência crônica de furtos de fios na região desde a enchente de 2024.",
+        "O episódio amplia a pressão pública sobre a CEEE Equatorial, já cobrada após moradores passarem o Natal sem luz."
+      ],
+      "whyItMatters": "Combina dois problemas cotidianos críticos de Porto Alegre em 2026: segurança na recuperação do 4º Distrito e confiabilidade da rede elétrica."
+    },
+    {
       "id": "br-poa-alerta-temporais",
       "countryId": "brasil",
       "brazilSection": "porto-alegre",
       "city": "Porto Alegre",
       "category": "Clima",
       "date": "30/12/2026",
-      "source": "Prefeitura de POA / Defesa Civil / Inmet",
+      "source": "Porto Alegre 24 Horas / GZH / Defesa Civil",
       "title": "Porto Alegre e Região Metropolitana ficam sob alerta laranja para temporais, ventos de 70 km/h e granizo",
-      "summary": "Calor abafado entre 28°C e 32°C combinado à aproximação de frente fria ligada a um ciclone no RS levou Inmet e Defesa Civil a emitir alertas de chuva intensa e rajadas fortes até a virada.",
+      "summary": "Calor abafado entre 28°C e 32°C combinado à chegada de frente fria ligada a um ciclone no RS levou Inmet e Defesa Civil a reforçar alertas e atendimentos preventivos até a virada.",
       "keyPoints": [
         "Há risco de acumulados expressivos de chuva em curto período, descargas elétricas e queda pontual de granizo.",
-        "Órgãos da prefeitura atuam em regime de plantão para emergências urbanas, drenagem e segurança viária."
+        "A Defesa Civil municipal atendeu chamados por ventos fortes e mantém equipes em plantão no feriadão."
       ],
       "whyItMatters": "Temporais de verão exigem atenção redobrada em Porto Alegre por causa de alagamentos rápidos, queda de árvores e monitoramento do sistema de drenagem."
     },
@@ -315,14 +332,47 @@
       "city": "Porto Alegre",
       "category": "Política",
       "date": "30/12/2026",
-      "source": "Prefeitura de POA / EPTC / Correio do Povo",
-      "title": "EPTC define bloqueios na Edvaldo Pereira Paiva e ônibus extras para o Réveillon no Parque Harmonia",
-      "summary": "A partir das 6h de quinta-feira (31), a via será bloqueada entre as rótulas do Gasômetro e das Cuias; haverá 8 ônibus extras na madrugada de 1º de janeiro e reforço na Rodoviária e no Salgado Filho.",
+      "source": "GZH / Porto Alegre 24 Horas / EPTC",
+      "title": "Réveillon no Parque Harmonia terá Projota, Os Travessos, fogos e bloqueios da EPTC na Edvaldo Pereira Paiva",
+      "summary": "A festa gratuita começa às 19h do dia 31 com shows e queima de fogos de cinco minutos; a EPTC bloqueia a Av. Edvaldo Pereira Paiva às 6h de quinta (31) e coloca 8 ônibus extras na madrugada enquanto a Freeway registra fluxo intenso rumo ao Litoral.",
       "keyPoints": [
-        "Desvios serão orientados pela Av. Loureiro da Silva, com pontos de embarque de linhas como M10, M21, M31 e M98 na Av. Mauá e próximo ao Colégio Parobé.",
-        "Rodoviária de Porto Alegre e Aeroporto Salgado Filho registram forte movimento de saída para o litoral e outros estados desde o dia 28."
+        "Bloqueio entre as rótulas do Gasômetro e das Cuias com desvios pela Av. Loureiro da Silva e linhas extras (M10, M21, M31, M98) na Av. Mauá e próximo ao Parobé.",
+        "Prefeitura decretou ponto facultativo em 31/12, mantendo serviços essenciais em plantão e regras de itens permitidos no parque.",
+        "GZH acompanha o movimento intenso na Freeway, Rodoviária e Aeroporto Salgado Filho rumo ao Litoral e à Serra."
       ],
-      "whyItMatters": "Guia prático de circulação para quem fica na capital gaúcha ou se desloca pela região central na virada do ano."
+      "whyItMatters": "Guia prático de circulação e programação para quem passa a virada em Porto Alegre ou pega a estrada para o Litoral."
+    },
+    {
+      "id": "br-poa-olimpico-infraestrutura",
+      "countryId": "brasil",
+      "brazilSection": "porto-alegre",
+      "city": "Porto Alegre",
+      "category": "Economia",
+      "date": "29–30/12/2026",
+      "source": "GZH / Porto Alegre 24 Horas",
+      "title": "Acordo define passos finais para demolição do Estádio Olímpico; antiga sede do DEP é derrubada",
+      "summary": "Tratativas entre Grêmio, Prefeitura e parceiros avançaram sobre o cronograma final do histórico estádio após 70 anos, no mesmo mês da demolição do antigo prédio do DEP na Cidade Baixa e de novos investimentos privados no 4º Distrito.",
+      "keyPoints": [
+        "A antiga sede do Departamento de Esgotos Pluviais (DEP), na Cidade Baixa, foi demolida em dezembro.",
+        "No 4º Distrito, a Crédito Real anunciou a mudança de sua sede histórica para um novo complexo de R$ 2,5 milhões."
+      ],
+      "whyItMatters": "Marca transformações urbanísticas relevantes em áreas simbólicas da capital (Azenha, Cidade Baixa e 4º Distrito)."
+    },
+    {
+      "id": "br-poa-ipva-iptu-freeflow",
+      "countryId": "brasil",
+      "brazilSection": "porto-alegre",
+      "city": "Porto Alegre / RS",
+      "category": "Economia",
+      "date": "29–30/12/2026",
+      "source": "GZH / Porto Alegre 24 Horas",
+      "title": "Contribuintes correm por descontos do IPVA 2027 e IPTU de POA registra forte pagamento antecipado",
+      "summary": "A reta final de dezembro impulsionou a antecipação do IPVA no RS e somou dezenas de milhões de reais no IPTU 2027 da capital; no transporte rodoviário, projeções da ANTT detalharam o impacto futuro de concessões e pedágio free flow a partir de Porto Alegre.",
+      "keyPoints": [
+        "O pagamento antecipado garante os maiores descontos anuais tanto no IPVA estadual quanto no IPTU municipal.",
+        "Também em destaque no cotidiano local, o Hemocentro do RS reforçou o apelo por doações de sangue para os estoques de fim de ano."
+      ],
+      "whyItMatters": "Afeta diretamente o orçamento de janeiro dos moradores de Porto Alegre e os custos de deslocamento rodoviário no Estado."
     },
     {
       "id": "br-poa-transicao-piratini",
@@ -331,7 +381,7 @@
       "city": "Porto Alegre / RS",
       "category": "Política",
       "date": "29–30/12/2026",
-      "source": "Governo do RS / Rádio Pampa / TRE-RS",
+      "source": "GZH / Governo do RS / TRE-RS",
       "title": "Palácio Piratini prepara transmissão de cargo de Eduardo Leite para Luciano Zucco em 6 de janeiro",
       "summary": "A equipe do governador eleito Luciano Zucco (PL) e da vice Silvana Covatti (PP) fechou os detalhes da cerimônia de posse no Salão Negrinho do Pastoreio, em Porto Alegre.",
       "keyPoints": [

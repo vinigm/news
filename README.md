@@ -18,7 +18,7 @@ Ao abrir **Brasil** no menu lateral, o portal exibe um menu superior dividido em
 - **Poder Executivo** (`Notícias` + `Informações Gerais` com Presidência, Esplanada dos Ministérios e conceitos-chave)
 - **Poder Legislativo** (`Notícias` + `Informações Gerais` com Câmara, Senado, TCU e funcionamento das leis)
 - **Poder Judiciário** (`Notícias` + `Informações Gerais` com composição do STF, STJ, TSE, TST, CNJ e PGR)
-- **Porto Alegre** (`Notícias` + `Informações Gerais` com Prefeitura de POA e Governo do RS)
+- **Porto Alegre** (`Notícias` + `Informações Gerais` com Prefeitura de POA e Governo do RS; fontes prioritárias de cobertura local: **GZH** e **Porto Alegre 24 Horas**)
 - **Outras Cidades** (destaques regionais do Brasil)
 
 ## Como atualizar com novas edições
