@@ -324,6 +324,13 @@ function renderCapa() {
           <h2 class="card-headline">${escapeHtml(lead.title)}</h2>
           <p class="card-summary">${escapeHtml(lead.summary)}</p>
           ${
+            lead.keyPoints?.length
+              ? `<ul class="lead-points">${lead.keyPoints
+                  .map((p) => `<li>${escapeHtml(p)}</li>`)
+                  .join("")}</ul>`
+              : ""
+          }
+          ${
             lead.whyItMatters
               ? `<div class="lead-why"><strong>Por que importa:</strong> ${escapeHtml(lead.whyItMatters)}</div>`
               : ""
