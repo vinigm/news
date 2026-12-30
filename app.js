@@ -3,6 +3,7 @@ const state = {
   currentEditionId: null,
   data: null,
   brasilInfo: null,
+  worldPolitics: null,
   route: { type: "capa", id: null, sub: null, view: "noticias" },
   category: "Todas",
   search: "",
@@ -114,6 +115,8 @@ function navigateTo(type, id = null, sub = null, view = "noticias") {
     if (id === "brasil" && sub) {
       window.location.hash =
         view === "informacoes" ? `pais/brasil/${sub}/informacoes` : `pais/brasil/${sub}`;
+    } else if (sub) {
+      window.location.hash = `pais/${id}/${sub}`;
     } else {
       window.location.hash = `pais/${id}`;
     }
@@ -794,6 +797,160 @@ function renderBrazilHub(country) {
   }
 }
 
+function renderCountryPolitics(country, profile) {
+  const leadersHtml = (profile.leaders || [])
+    .map(
+      (l) => `
+      <article class="leader-card">
+        <span class="leader-role">${escapeHtml(l.role)}</span>
+        <h3 class="leader-name">${escapeHtml(l.name)}</h3>
+        <div class="leader-badges">
+          <span class="category-chip">${escapeHtml(l.party)}</span>
+          ${l.since ? `<span class="status-chip">${escapeHtml(l.since)}</span>` : ""}
+        </div>
+        <p class="leader-desc">${escapeHtml(l.details)}</p>
+      </article>
+    `
+    )
+    .join("");
+
+  return `
+    <div class="study-guide">
+      <section class="guide-intro-card">
+        <div class="guide-intro-label">ESTRUTURA POLÍTICA · ${escapeHtml(country.name.toUpperCase())}</div>
+        <div class="politics-pills">
+          <span class="politics-pill"><strong>Sistema:</strong> ${escapeHtml(profile.system)}</span>
+          <span class="politics-pill tone-${escapeHtml(profile.alignmentTone || "center")}">
+            <strong>Alinhamento:</strong> ${escapeHtml(profile.alignment)}
+          </span>
+        </div>
+        <p class="guide-intro-text">${escapeHtml(profile.summary)}</p>
+        <p class="guide-transition-note">Referência política atualizada em ${escapeHtml(state.worldPolitics?.updatedAt || "30/12/2026")}.</p>
+      </section>
+
+      <section>
+        <div class="section-heading-row">
+          <h3 class="section-heading">Chefes de Estado, Governo e Lideranças</h3>
+        </div>
+        <div class="leader-grid">${leadersHtml}</div>
+      </section>
+
+      <section class="context-three-grid">
+        <article class="context-info-card">
+          <span class="roster-office">Legislativo e equilíbrio de poder</span>
+          <p>${escapeHtml(profile.legislature)}</p>
+        </article>
+        <article class="context-info-card">
+          <span class="roster-office">Política externa e relação com o Brasil</span>
+          <p>${escapeHtml(profile.foreignPolicy)}</p>
+        </article>
+        <article class="context-info-card">
+          <span class="roster-office">O que observar em 2027</span>
+          <p>${escapeHtml(profile.watchIn2027)}</p>
+        </article>
+      </section>
+    </div>
+  `;
+}
+
+function renderCountryDossierTab(country, dossierTab) {
+  const metricsHtml = dossierTab.metrics?.length
+    ? `
+      <section>
+        <div class="section-heading-row">
+          <h3 class="section-heading">Raio-X Econômico Atual (Fim de 2026)</h3>
+        </div>
+        <div class="metrics-grid">
+          ${dossierTab.metrics
+            .map(
+              (m) => `
+            <article class="metric-card">
+              <span class="metric-label">${escapeHtml(m.label)}</span>
+              <div class="metric-value">${escapeHtml(m.value)}</div>
+              <p class="metric-detail">${escapeHtml(m.detail)}</p>
+            </article>
+          `
+            )
+            .join("")}
+        </div>
+      </section>
+    `
+    : "";
+
+  const timelineHtml = dossierTab.timeline?.length
+    ? `
+      <section>
+        <div class="section-heading-row">
+          <h3 class="section-heading">Linha do Tempo Histórica</h3>
+        </div>
+        <div class="timeline-list">
+          ${dossierTab.timeline
+            .map(
+              (item) => `
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-card">
+                <span class="timeline-period">${escapeHtml(item.period)}</span>
+                <h4 class="timeline-title">${escapeHtml(item.title)}</h4>
+                <p class="timeline-desc">${escapeHtml(item.desc)}</p>
+              </div>
+            </article>
+          `
+            )
+            .join("")}
+        </div>
+      </section>
+    `
+    : "";
+
+  const controversiesHtml = dossierTab.controversies?.length
+    ? `
+      <section>
+        <div class="section-heading-row">
+          <h3 class="section-heading">Principais Polêmicas e Embates (${dossierTab.controversies.length})</h3>
+        </div>
+        <div class="controversy-list">
+          ${dossierTab.controversies
+            .map(
+              (c) => `
+            <article class="controversy-card">
+              <div class="controversy-header">
+                <h4 class="controversy-title">${escapeHtml(c.title)}</h4>
+                <span class="status-chip">${escapeHtml(c.period)}</span>
+              </div>
+              <p class="controversy-fact">${escapeHtml(c.whatHappened)}</p>
+              <div class="controversy-sides">
+                <div class="side-box side-criticism">
+                  <span class="side-label">Críticas / Oposição</span>
+                  <p>${escapeHtml(c.criticism)}</p>
+                </div>
+                <div class="side-box side-defense">
+                  <span class="side-label">Defesa do Governo / Aliados</span>
+                  <p>${escapeHtml(c.defense)}</p>
+                </div>
+              </div>
+            </article>
+          `
+            )
+            .join("")}
+        </div>
+      </section>
+    `
+    : "";
+
+  return `
+    <div class="study-guide">
+      <section class="guide-intro-card">
+        <div class="guide-intro-label">DOSSIÊ · ${escapeHtml(country.name.toUpperCase())} — ${escapeHtml(dossierTab.label.toUpperCase())}</div>
+        <p class="guide-intro-text">${escapeHtml(dossierTab.intro)}</p>
+      </section>
+      ${metricsHtml}
+      ${timelineHtml}
+      ${controversiesHtml}
+    </div>
+  `;
+}
+
 function renderCountry(countryId) {
   const country = findCountry(countryId);
   if (!country) {
@@ -807,30 +964,94 @@ function renderCountry(countryId) {
   }
 
   const allInCountry = getArticlesByCountry(country.id);
-  const filtered = filterArticles(allInCountry);
+  const profile = state.worldPolitics?.countries?.[country.id] || null;
+  const dossierTabs = profile?.dossierTabs || [];
+  const activeSub = state.route.sub;
+  const activeDossier = dossierTabs.find((t) => t.id === activeSub) || null;
+  const isPolitics = activeSub === "politica" && Boolean(profile);
+
+  const tabsHtml = profile
+    ? `
+      <nav class="brazil-topnav" aria-label="Seções de ${escapeHtml(country.name)}">
+        <button
+          type="button"
+          class="brazil-tab ${!isPolitics && !activeDossier ? "active" : ""}"
+          data-country-tab=""
+          data-country-id="${escapeHtml(country.id)}"
+        >
+          <span>Notícias</span>
+          <span class="tab-count">${allInCountry.length}</span>
+        </button>
+        <button
+          type="button"
+          class="brazil-tab ${isPolitics ? "active" : ""}"
+          data-country-tab="politica"
+          data-country-id="${escapeHtml(country.id)}"
+        >
+          <span>Estrutura Política</span>
+          <span class="study-badge">Guia</span>
+        </button>
+        ${dossierTabs
+          .map(
+            (t) => `
+          <button
+            type="button"
+            class="brazil-tab ${activeDossier?.id === t.id ? "active" : ""}"
+            data-country-tab="${escapeHtml(t.id)}"
+            data-country-id="${escapeHtml(country.id)}"
+          >
+            <span>${escapeHtml(t.label)}</span>
+            <span class="study-badge">${escapeHtml(t.badge || "Dossiê")}</span>
+          </button>
+        `
+          )
+          .join("")}
+      </nav>
+    `
+    : "";
+
+  let contentHtml = "";
+  if (isPolitics) {
+    contentHtml = renderCountryPolitics(country, profile);
+  } else if (activeDossier) {
+    contentHtml = renderCountryDossierTab(country, activeDossier);
+  } else {
+    const filtered = filterArticles(allInCountry);
+    contentHtml = `
+      ${allInCountry.length > 1 ? renderCategoryBar(allInCountry) : ""}
+      ${
+        filtered.length
+          ? `<div class="news-grid">${filtered.map((a) => renderNewsCard(a)).join("")}</div>`
+          : `<div class="empty-state">Nenhuma notícia encontrada para esse filtro.</div>`
+      }
+    `;
+  }
+
+  const subtitleText = profile
+    ? `${profile.system} · ${profile.alignment}`
+    : `${allInCountry.length} ${allInCountry.length === 1 ? "notícia selecionada" : "notícias selecionadas"} na edição de ${state.data.dateLabel}.`;
 
   els.mainContent.innerHTML = `
-    <section class="page-header">
+    <section class="page-header ${profile ? "brazil-header" : ""}">
       <div class="breadcrumb">
         <button type="button" data-go-capa>CAPA</button>
         <span>/</span>
         <button type="button" data-go-continent="${escapeHtml(country.continent.id)}">${escapeHtml(country.continent.name)}</button>
         <span>/</span>
-        <span>${escapeHtml(country.name)}</span>
+        ${
+          isPolitics || activeDossier
+            ? `<button type="button" data-country-tab="" data-country-id="${escapeHtml(country.id)}">${escapeHtml(country.name)}</button><span>/</span><span>${escapeHtml(isPolitics ? "Estrutura Política" : activeDossier.label)}</span>`
+            : `<span>${escapeHtml(country.name)}</span>`
+        }
       </div>
       <div class="page-title-row">
         <h1 class="page-title">${escapeHtml(country.flag)} ${escapeHtml(country.name)}</h1>
       </div>
-      <p class="page-subtitle">${allInCountry.length} ${allInCountry.length === 1 ? "notícia selecionada" : "notícias selecionadas"} na edição de ${escapeHtml(state.data.dateLabel)}.</p>
+      <p class="page-subtitle">${escapeHtml(subtitleText)}</p>
     </section>
 
-    ${allInCountry.length > 1 ? renderCategoryBar(allInCountry) : ""}
-
-    ${
-      filtered.length
-        ? `<div class="news-grid">${filtered.map((a) => renderNewsCard(a)).join("")}</div>`
-        : `<div class="empty-state">Nenhuma notícia encontrada para esse filtro.</div>`
-    }
+    ${tabsHtml}
+    ${contentHtml}
   `;
 }
 
@@ -1025,6 +1246,14 @@ function bindEvents() {
       return;
     }
 
+    const countryTab = e.target.closest("[data-country-tab]");
+    if (countryTab) {
+      const cid = countryTab.dataset.countryId || state.route.id;
+      const tab = countryTab.dataset.countryTab || null;
+      navigateTo("country", cid, tab);
+      return;
+    }
+
     const catBtn = e.target.closest("[data-category]");
     if (catBtn) {
       state.category = catBtn.dataset.category;
@@ -1094,9 +1323,10 @@ async function bootstrap() {
   state.route = parseHash();
 
   try {
-    const [edRes, brRes] = await Promise.all([
+    const [edRes, brRes, polRes] = await Promise.all([
       fetch("./data/editions.json"),
-      fetch("./data/brasil-info.json")
+      fetch("./data/brasil-info.json"),
+      fetch("./data/paises-politica.json")
     ]);
     if (!edRes.ok) throw new Error("Arquivo editions.json não encontrado.");
     const manifest = await edRes.json();
@@ -1104,6 +1334,9 @@ async function bootstrap() {
 
     if (brRes.ok) {
       state.brasilInfo = await brRes.json();
+    }
+    if (polRes.ok) {
+      state.worldPolitics = await polRes.json();
     }
 
     els.editionSelect.innerHTML = state.editions

@@ -1463,6 +1463,251 @@ select {
   color: var(--ink-secondary);
 }
 
+/* ================= ESTRUTURA POLÍTICA & DOSSIÊ DE PAÍS ================= */
+.brazil-tab.active .study-badge {
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--bg);
+}
+
+.politics-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.politics-pill {
+  font-size: 12.5px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: var(--ink-secondary);
+}
+
+.politics-pill strong {
+  color: var(--ink);
+}
+
+.politics-pill.tone-right,
+.politics-pill.tone-center-right {
+  border-left: 3px solid #2563eb;
+}
+
+.politics-pill.tone-left,
+.politics-pill.tone-center-left {
+  border-left: 3px solid #dc2626;
+}
+
+.politics-pill.tone-center {
+  border-left: 3px solid #d97706;
+}
+
+.politics-pill.tone-authoritarian,
+.politics-pill.tone-monarchy {
+  border-left: 3px solid #7c3aed;
+}
+
+.context-three-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.context-info-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.context-info-card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+}
+
+.metric-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.metric-label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+}
+
+.metric-value {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.metric-detail {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+}
+
+.timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-left: 18px;
+  border-left: 2px solid var(--border-strong);
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -25px;
+  top: 20px;
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--accent);
+  border: 2px solid var(--bg);
+}
+
+.timeline-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+}
+
+.timeline-period {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.timeline-title {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.timeline-desc {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+}
+
+.controversy-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.controversy-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.controversy-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.controversy-title {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.25;
+}
+
+.controversy-fact {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+.controversy-sides {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.side-box {
+  padding: 13px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.side-criticism {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 28%, var(--border));
+}
+
+.side-defense {
+  background: var(--surface-subtle);
+}
+
+.side-label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+  color: var(--ink);
+}
+
+.side-criticism .side-label {
+  color: var(--accent-ink);
+}
+
+.side-box p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
 /* ================= RESPONSIVE ================= */
 @media (max-width: 1040px) {
   .capa-top-grid {
@@ -1473,7 +1718,9 @@ select {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .power-overview-grid {
+  .power-overview-grid,
+  .context-three-grid,
+  .controversy-sides {
     grid-template-columns: 1fr;
   }
 }

@@ -1,0 +1,979 @@
+{
+  "updatedAt": "30/12/2026",
+  "countries": {
+    "argentina": {
+      "system": "República Presidencialista Federal",
+      "alignment": "Direita libertária (anarcocapitalismo / liberalismo radical)",
+      "alignmentTone": "right",
+      "summary": "A Argentina vive desde dezembro de 2023 a experiência econômica mais radical da América Latina sob Javier Milei: corte drástico de gastos e superávit fiscal de um lado, mas recessão técnica, inflação travada em ~30% ao ano e crise política aberta com sua vice-presidente no encerramento de 2026.",
+      "leaders": [
+        {
+          "role": "Presidente da Nação",
+          "name": "Javier Milei",
+          "party": "La Libertad Avanza (LLA)",
+          "since": "Desde 10/12/2023",
+          "details": "Economista e outsider libertário. Comanda a agenda de 'déficit zero' ('no hay plata'), desregulamentação e alinhamento geopolítico estreito com os EUA e Israel. Conta com a irmã Karina Milei (Secretária-Geral da Presidência) como principal articuladora política."
+        },
+        {
+          "role": "Vice-Presidente e Presidente do Senado",
+          "name": "Victoria Villarruel",
+          "party": "Ala conservadora nacionalista (rompida com a Casa Rosada)",
+          "since": "Desde 10/12/2023",
+          "details": "Advogada conservadora de perfil mais tradicional e nacionalista. Consolidou rompimento público com Milei em 2026 após críticas mútuas; o presidente classificou o afastamento como 'traição' e a descartou da chapa de 2027."
+        },
+        {
+          "role": "Ministro da Economia",
+          "name": "Luis Caputo",
+          "party": "Técnico / Ex-gestão Macri",
+          "since": "Desde 10/12/2023",
+          "details": "Arquiteto financeiro do plano de estabilização, responsável pelo superávit fiscal, gestão cambial e negociações com credores e FMI."
+        }
+      ],
+      "legislature": "Congresso bicameral (257 deputados e 72 senadores). O partido de Milei (LLA) começou em minoria, fortaleceu bancada nas legislativas de meio de mandato no fim de 2025, mas ainda depende de negociações com blocos de centro-direita (como o PRO) e governadores provinciais para sustentar vetos e aprovar orçamentos.",
+      "foreignPolicy": "Alinhamento explícito com os Estados Unidos (Donald Trump) e Israel; postura crítica ao multilateralismo tradicional e relação ideologicamente fria com o governo Lula no Brasil, embora o comércio bilateral e o Mercosul sigam vitais para ambos os países.",
+      "watchIn2027": "Eleições presidenciais marcadas para outubro de 2027: Milei busca reeleição (com novo vice), testando se consegue destravar crescimento econômico e levar a inflação a um dígito antes do voto.",
+      "dossierTabs": [
+        {
+          "id": "historia-economia",
+          "label": "História & Economia",
+          "badge": "Dossiê",
+          "intro": "Entender a Argentina de hoje exige olhar por que um país que estava entre os mais ricos do mundo no início do século XX passou décadas alternando ciclos de estatismo, abertura abrupta, dívida em dólar e crises inflacionárias.",
+          "metrics": [
+            {
+              "label": "Superávit Fiscal",
+              "value": "No azul (déficit zero)",
+              "detail": "Principal conquista exibida por Milei e Luis Caputo: contas públicas em superávit primário e financeiro após mais de uma década de déficits crônicos."
+            },
+            {
+              "label": "Inflação Anual (2026)",
+              "value": "~30% a 33% ao ano",
+              "detail": "Caiu drasticamente desde os mais de 200% herdados em 2023, mas travou em 1,5%–2,2% ao mês ao longo de 2026 — derrubar para um dígito virou o maior desafio."
+            },
+            {
+              "label": "Atividade Econômica",
+              "value": "Recessão técnica (~1% PIB)",
+              "detail": "Consumo interno, comércio e indústria tradicional sofreram forte retração em 2026, contrastando com crescimento concentrado em energia (Vaca Muerta) e mineração."
+            },
+            {
+              "label": "Custo Social / Pobreza",
+              "value": "Picos acima de 40% (UCA)",
+              "detail": "A perda de poder de compra e o ajuste duro mantiveram a pobreza urbana elevada em 2026; o próprio Milei admitiu no fim do ano que foram '18 meses difíceis'."
+            }
+          ],
+          "timeline": [
+            {
+              "period": "1880 – 1930 · 'O Celeiro do Mundo'",
+              "title": "Potência agroexportadora e riqueza inicial",
+              "desc": "Impulsionada pela exportação de carnes e grãos dos Pampas e por imigração europeia, a Argentina figurava entre os maiores PIBs per capita do planeta — mas altamente dependente de commodities e vulnerável à Crise de 1929."
+            },
+            {
+              "period": "1946 – 1976 · Era Peronista e Instabilidade",
+              "title": "Ascensão de Juan Domingo Perón e golpes militares",
+              "desc": "O peronismo consolidou sindicatos fortes, industrialização protegida e Estado de bem-estar social, criando a maior divisão política do país (peronistas vs. antiperonistas), intercalada por sucessivos golpes militares."
+            },
+            {
+              "period": "1976 – 1983 · Ditadura Militar e Malvinas",
+              "title": "Endividamento externo e colapso do regime",
+              "desc": "A ditadura combinou repressão brutal com forte aumento da dívida externa. A derrota para o Reino Unido na Guerra das Malvinas (1982) acelerou a redemocratização em 1983 sob Raúl Alfonsín, que herdou inflação fora de controle."
+            },
+            {
+              "period": "1991 – 2001 · Paridade 1:1 e o 'Corralito'",
+              "title": "De 1 peso = 1 dólar ao maior calote da história",
+              "desc": "Carlos Menem dolarizou de fato a economia atrelando 1 peso a 1 dólar e privatizou estatais. A inflação sumiu nos anos 90, mas a indústria perdeu competitividade, a dívida explodiu e o sistema colapsou em dezembro de 2001: congelamento de poupanças ('corralito'), calote da dívida e cinco presidentes em menos de duas semanas."
+            },
+            {
+              "period": "2003 – 2015 · Ciclo Kirchnerista",
+              "title": "Néstor e Cristina Kirchner: recuperação e controles",
+              "desc": "Beneficiada pelo boom da soja, a Argentina reestruturou a dívida e cresceu forte nos primeiros anos, expandindo subsídios de energia e transporte. A partir de 2011, com queda das reservas, voltaram o 'cepo cambial' (controle rígido de dólares), déficit fiscal e inflação alta."
+            },
+            {
+              "period": "2015 – 2023 · Macri, FMI e Alberto Fernández",
+              "title": "Alternância frustrada e inflação acima de 200%",
+              "desc": "Mauricio Macri tentou abertura gradual, enfrentou crise cambial em 2018 e assinou o maior empréstimo da história do FMI. Na volta do peronismo (Alberto Fernández e Sergio Massa), pandemia, seca e emissão monetária levaram a inflação para além de 200% ao ano em 2023 — abrindo espaço para um outsider radical."
+            },
+            {
+              "period": "2023 – 2026 · O Choque de Javier Milei",
+              "title": "'Motosserra', superávit fiscal e fadiga da austeridade",
+              "desc": "Milei desvalorizou o peso, zerou obras públicas, cortou subsídios e eliminou o déficit fiscal. Conseguiu derrubar a inflação de >200% para a casa de 30%, mas chegou ao fim de 2026 com a desinflação emperrada, economia em recessão técnica e forte debate sobre quando o ajuste virará prosperidade para a população."
+            }
+          ]
+        },
+        {
+          "id": "polemicas",
+          "label": "Polêmicas de Milei",
+          "badge": "Dossiê",
+          "intro": "O estilo combativo e o programa radical de Javier Milei geraram grandes embates políticos, judiciais e diplomáticos entre 2024 e 2026. Abaixo estão os seis casos principais — com os argumentos críticos e a defesa do governo.",
+          "controversies": [
+            {
+              "title": "Escândalo da criptomoeda $LIBRA ('Cryptogate')",
+              "period": "Fev/2025 – 2026",
+              "whatHappened": "Em fevereiro de 2025, Milei usou sua conta oficial no X para promover o token $LIBRA, que disparou e desabou horas depois (padrão 'rug pull'), causando perdas milionárias. Uma comissão parlamentar opositora acusou Javier e Karina Milei de colaboração essencial; em 2026, uma entrevista ao canal Gelatina — onde Milei admitiu ter assumido 'compromisso' de postar o código do contrato — reacendeu pedidos de investigação judicial.",
+              "criticism": "Oposição e juristas apontam negociação incompatível com a função pública, uso de informação privilegiada e responsabilidade presidencial por induzir pequenos investidores ao prejuízo.",
+              "defense": "Milei afirma que não teve ganho financeiro pessoal, que apenas 'difundiu' um projeto privado voltado a financiar empresas argentinas e que investidores de cripto assumem risco voluntário."
+            },
+            {
+              "title": "Rompimento aberto com a vice Victoria Villarruel",
+              "period": "2025 – 2026",
+              "whatHappened": "Afastada do círculo íntimo (dominado por Javier e Karina Milei), Villarruel criticou publicamente em 2026 a 'desconexão da classe política com a desesperança dos argentinos'. Milei rebateu acusando-a de 'traição absoluta' e confirmou que não repetirá chapa com ela em 2027.",
+              "criticism": "Analistas apontam que a rixa enfraquece a articulação da Casa Rosada no Senado (presidido por Villarruel) e expõe centralização excessiva no núcleo familiar do presidente.",
+              "defense": "Aliados de Milei acusam a vice de construir agenda própria conservadora-nacionalista paralela e de não defender integralmente o plano econômico libertário no Congresso."
+            },
+            {
+              "title": "Guerra orçamentária contra universidades públicas e aposentados",
+              "period": "2024 – 2026",
+              "whatHappened": "O governo vetou leis aprovadas pelo Congresso para recompor verbas de universidades federais (como a UBA) e benefícios previdenciários, desencadeando grandes marchas de rua e disputas judiciais que se arrastaram até o orçamento de 2027.",
+              "criticism": "Reitores, estudantes e sindicatos denunciam asfixia financeira do ensino público gratuito (orgulho histórico argentino) e perda severa no poder de compra dos aposentados.",
+              "defense": "A Casa Rosada sustenta que reajustes sem fonte de receita quebrariam o equilíbrio fiscal, voltariam a disparar a inflação e exige auditorias mais rigorosas sobre os gastos universitários."
+            },
+            {
+              "title": "Confronto permanente com jornalistas e a imprensa",
+              "period": "2024 – 2026",
+              "whatHappened": "Milei adotou retórica frequente atacando repórteres e veículos críticos como 'mercenários corruptos' nas redes sociais e em discursos, além de limitar o acesso da imprensa a áreas governamentais.",
+              "criticism": "Entidades como FOPEA e Repórteres Sem Fronteiras registraram recordes de ataques verbais vindos do Executivo, alertando para intimidação e erosão da liberdade de imprensa.",
+              "defense": "O governo diz que o presidente apenas exerce liberdade de expressão para responder a uma mídia que considera tendenciosa e beneficiada historicamente por verbas publicitárias estatais (a 'pauta oficial', cortada por Milei)."
+            },
+            {
+              "title": "Custo social da austeridade e recessão de 2026",
+              "period": "2025 – 2026",
+              "whatHappened": "Apesar do superávit fiscal, a economia entrou em recessão técnica no fim de 2026, com fechamento de comércios, queda industrial e pobreza urbana oscilando acima de 40% segundo medições independentes (UCA).",
+              "criticism": "Economistas heterodoxos e oposição dizem que o modelo gera uma economia de dois speeds (energia/mineração em alta, consumo e indústria local parados) com peso desproporcional sobre assalariados e classe média.",
+              "defense": "O governo argumenta que não havia alternativa sem ajuste severo após a quase hiperinflação de 2023, que estabilizar a macroeconomia leva tempo e que o setor energético e a atração de investimentos criarão base sustentável."
+            },
+            {
+              "title": "Atritos diplomáticos, Passaporte Dourado e taxas do Mercosul (+350%)",
+              "period": "2024 – dez/2026",
+              "whatHappened": "Além de trocas de farpas com líderes como Lula (Brasil) e Pedro Sánchez (Espanha), o governo publicou no fim de dezembro de 2026 decretos elevando o 'Passaporte Dourado' para até US$ 1 milhão e aumentando em até 350% taxas migratórias para cidadãos do Mercosul.",
+              "criticism": "Críticos e comunidades da Tríplice Fronteira afirmam que a postura ideológica desgasta laços com o maior parceiro comercial (Brasil) e cria barreiras caras para estudantes e trabalhadores sul-americanos.",
+              "defense": "Buenos Aires afirma que o endurecimento migratório protege o orçamento público (evitando uso gratuito de serviços sem reciprocidade) e prioriza atração de grandes investidores e alinhamento estratégico com os EUA."
+            }
+          ]
+        }
+      ]
+    },
+    "bolivia": {
+      "system": "República Presidencialista Unitária",
+      "alignment": "Centro-direita pragmática ('capitalismo popular')",
+      "alignmentTone": "center-right",
+      "summary": "A eleição de Rodrigo Paz Pereira encerrou quase duas décadas de hegemonia da esquerda do MAS (Evo Morales e Luis Arce), inaugurando um governo focado em estabilizar a crise de dólares e combustíveis sem desmontar bruscamente programas sociais.",
+      "leaders": [
+        {
+          "role": "Presidente",
+          "name": "Rodrigo Paz Pereira",
+          "party": "Partido Democrata Cristão (PDC)",
+          "since": "Desde 08/11/2025",
+          "details": "Venceu com discurso pragmático ('ideologias não põem comida na mesa'), prometendo ajuste econômico moderado, combate à corrupção e reabertura a investimentos."
+        },
+        {
+          "role": "Vice-Presidente",
+          "name": "Edman Lara",
+          "party": "PDC",
+          "since": "Desde 08/11/2025",
+          "details": "Preside a Assembleia Legislativa Plurinacional e ajuda a articular a base parlamentar do novo ciclo político."
+        }
+      ],
+      "legislature": "Assembleia Legislativa Plurinacional bicameral (Câmara dos Deputados e Senado), hoje fragmentada após o racha histórico interno do MAS entre alas de Evo Morales e Luis Arce.",
+      "foreignPolicy": "Reaproximação pragmática com vizinhos de diferentes espectros e abertura a investimentos ocidentais e regionais, mantendo laços comerciais vitais com Brasil (gás natural e fronteira) e China (lítio).",
+      "watchIn2027": "Estabilização das reservas internacionais, exploração do lítio boliviano e gestão das emergências climáticas agravadas pelo El Niño."
+    },
+    "chile": {
+      "system": "República Presidencialista Unitária",
+      "alignment": "Direita conservadora",
+      "alignmentTone": "right",
+      "summary": "Após suceder Gabriel Boric em março de 2026, José Antonio Kast enfrenta em seu primeiro ano o teste clássico de conciliar agenda conservadora de segurança e disciplina fiscal com desaceleração econômica e pressão popular — o que já o levou a reformar ministérios em dezembro.",
+      "leaders": [
+        {
+          "role": "Presidente da República",
+          "name": "José Antonio Kast",
+          "party": "Partido Republicano",
+          "since": "Desde 11/03/2026",
+          "details": "Líder da direita conservadora chilena; prioriza combate ao crime organizado, controle migratório e estímulo ao investimento privado."
+        },
+        {
+          "role": "Vice-Presidência",
+          "name": "Cargo inexistente na Constituição",
+          "party": "Substituição interina por ministros",
+          "since": "Regra constitucional",
+          "details": "O Chile não tem vice-presidente eleito; em viagens ou ausências do presidente, o ministro do Interior (ou seguinte na ordem) assume interinamente como Vice-Presidente da República."
+        }
+      ],
+      "legislature": "Congresso Nacional bicameral com sede em Valparaíso (Câmara de Deputados e Senado), onde o governo precisa negociar com a direita tradicional (Chile Vamos) e partidos de centro.",
+      "foreignPolicy": "Forte vocação comercial aberta (acordos com EUA, China e Pacífico), pragmatismo na mineração (cobre e lítio) e relação institucional respeitosa, porém menos próxima ideologicamente, com Brasília.",
+      "watchIn2027": "Resultados da reforma ministerial de dezembro, recuperação do emprego, produção de cobre (após crise em Los Bronces) e segurança pública."
+    },
+    "colombia": {
+      "system": "República Presidencialista Unitária",
+      "alignment": "Direita populista / linha-dura",
+      "alignmentTone": "right",
+      "summary": "Em agosto de 2026, a Colômbia virou bruscamente à direita com a posse do outsider Abelardo de la Espriella (sucedendo Gustavo Petro), colocando segurança de 'mão firme', combate ao narcotráfico e estímulo empresarial no centro do governo.",
+      "leaders": [
+        {
+          "role": "Presidente da República",
+          "name": "Abelardo de la Espriella",
+          "party": "Defensores da Pátria",
+          "since": "Desde 07/08/2026",
+          "details": "Advogado e empresário que venceu com plataforma de segurança dura, discurso anti-esquerda e inspiração na agenda conservadora regional (próxima ao uribismo e a Javier Milei)."
+        },
+        {
+          "role": "Vice-Presidente",
+          "name": "José Manuel Restrepo",
+          "party": "Técnico / Coalizão governista",
+          "since": "Desde 07/08/2026",
+          "details": "Economista e ex-ministro da Fazenda e do Comércio; atua como âncora técnica e econômica da administração."
+        }
+      ],
+      "legislature": "Congresso bicameral (Senado e Câmara de Representantes) historicamente fragmentado, exigindo negociações constantes com partidos tradicionais (Conservador, Liberal, Centro Democrático).",
+      "foreignPolicy": "Forte reaproximação com Washington e com governos de direita andinos (como Daniel Noboa no Equador, com quem retomou agenda bilateral em dezembro), além de cooperação policial com o Brasil contra o narcotráfico.",
+      "watchIn2027": "Gabinete binacional Colômbia–Equador em fevereiro de 2027, política antidrogas e rumos econômicos após o fim do ciclo Petro."
+    },
+    "equador": {
+      "system": "República Presidencialista Unitária",
+      "alignment": "Centro-direita / liberal-conservador",
+      "alignmentTone": "center-right",
+      "summary": "Reeleito para mandato pleno a partir de 2025, Daniel Noboa concentra sua agenda em segurança interna dura contra cartéis, diversificação comercial (especialmente com os EUA) e gestão da emergência humanitária do Super El Niño no fim de 2026.",
+      "leaders": [
+        {
+          "role": "Presidente da República",
+          "name": "Daniel Noboa",
+          "party": "Ação Democrática Nacional (ADN)",
+          "since": "Desde 23/11/2023 (reeleito 2025)",
+          "details": "Empresário jovem que governa sob foco permanente em 'conflito armado interno' contra gangues, abertura a mineração/investimentos e disciplina fiscal em economia dolarizada."
+        },
+        {
+          "role": "Vice-Presidente",
+          "name": "María José Pinto",
+          "party": "ADN",
+          "since": "Mandato 2025–2029",
+          "details": "Assume papel institucional na gestão após um primeiro mandato curto marcado por fortes conflitos políticos entre Noboa e sua vice anterior."
+        }
+      ],
+      "legislature": "Assembleia Nacional unicameral, historicamente polarizada entre o movimento ADN, o correísmo (Revolução Cidadã) e bancadas regionais/indígenas.",
+      "foreignPolicy": "Alinhamento estreito com os Estados Unidos em segurança e comércio bilateral, e distensão recente com a Colômbia após meses de atritos tarifários e de fronteira.",
+      "watchIn2027": "Reconstrução pós-Super El Niño, combate ao crime organizado nos portos (Guayaquil) e acordos comerciais com Washington."
+    },
+    "guiana": {
+      "system": "República Semipresidencialista (com Executivo forte)",
+      "alignment": "Centro-esquerda / desenvolvimentista pragmático",
+      "alignmentTone": "center-left",
+      "summary": "Impulsionada por uma das maiores expansões petrolíferas do planeta, a Guiana vive crescimento vertiginoso do PIB enquanto equilibra atritos sindicais internos, atração de capital estrangeiro e forte parceria de segurança com os EUA diante da questão do Essequibo.",
+      "leaders": [
+        {
+          "role": "Presidente",
+          "name": "Mohamed Irfaan Ali",
+          "party": "Partido Progressista do Povo / Cívico (PPP/C)",
+          "since": "Desde 02/08/2020 (reeleito)",
+          "details": "Lidera a gestão das receitas bilionárias do petróleo offshore e estreitou laços estratégicos com Washington (participou da cúpula 'Escudo das Américas' em dez/2026)."
+        },
+        {
+          "role": "Primeiro-Ministro (1º Vice) e Vice-Presidente",
+          "name": "Mark Phillips / Bharrat Jagdeo",
+          "party": "PPP/C",
+          "since": "Desde 2020",
+          "details": "Mark Phillips atua como Primeiro-Ministro e 1º Vice; o ex-presidente Bharrat Jagdeo concentra papel central na política energética e petrolífera."
+        }
+      ],
+      "legislature": "Assembleia Nacional unicameral de 65 assentos, historicamente polarizada entre o PPP/C (governista) e a coalizão opositora APNU+AFC.",
+      "foreignPolicy": "Forte parceria estratégica com EUA (defesa e energia via ExxonMobil), atuação na CARICOM (onde reservou posição sobre Cuba em dez/2026) e integração fronteiriça crescente com Roraima (Brasil).",
+      "watchIn2027": "Distribuição das receitas do petróleo para infraestrutura/salários públicos e estabilidade na fronteira com a Venezuela."
+    },
+    "paraguai": {
+      "system": "República Presidencialista Unitária",
+      "alignment": "Direita conservadora (Partido Colorado)",
+      "alignmentTone": "right",
+      "summary": "O Paraguai atravessa um duplo choque no fim de 2026: na política, Pedro Alliana assumiu a presidência em novembro após o impeachment de Santiago Peña; no clima, decretou estado de catástrofe nacional devido à cheia histórica do Rio Paraguai.",
+      "leaders": [
+        {
+          "role": "Presidente da República",
+          "name": "Pedro Alliana",
+          "party": "Partido Colorado (ANR)",
+          "since": "Desde 06/11/2026",
+          "details": "Era vice-presidente e assumiu o comando do país após o impeachment de Santiago Peña, mantendo a histórica hegemonia do Partido Colorado."
+        },
+        {
+          "role": "Vice-Presidência",
+          "name": "Vaga após sucessão presidencial",
+          "party": "Em definição constitucional",
+          "since": "Desde nov/2026",
+          "details": "O cargo ficou vago com a ascensão de Alliana à presidência."
+        }
+      ],
+      "legislature": "Congresso bicameral (Câmara dos Deputados e Senado) dominado pelo Partido Colorado, porém dividido entre facções internas.",
+      "foreignPolicy": "Parceiro estratégico fundamental do Brasil (Itaipu Binacional, agro, indústria de maquila e Tríplice Fronteira) e único país sul-americano que mantém relações diplomáticas oficiais com Taiwan.",
+      "watchIn2027": "Reconstrução após as cheias do Super El Niño, renegociação energética de Itaipu com o Brasil e consolidação política pós-impeachment."
+    },
+    "peru": {
+      "system": "República Presidencialista Unitária",
+      "alignment": "Direita conservadora (fujimorismo)",
+      "alignmentTone": "right",
+      "summary": "Depois de anos de extrema rotatividade presidencial, Keiko Fujimori assumiu a presidência em julho de 2026 trazendo pauta conservadora pró-mercado e de segurança, em meio a um país marcado por desastres climáticos nos Andes e instabilidade institucional crônica.",
+      "leaders": [
+        {
+          "role": "Presidente da República",
+          "name": "Keiko Fujimori",
+          "party": "Fuerza Popular",
+          "since": "Desde 28/07/2026",
+          "details": "Líder do fujimorismo que venceu após múltiplas candidaturas anteriores; aposta em estabilidade macroeconômica, mineração e rigor na segurança."
+        },
+        {
+          "role": "1º e 2º Vice-Presidentes",
+          "name": "Luis Galarreta e Miguel 'Miki' Torres",
+          "party": "Fuerza Popular",
+          "since": "Desde 28/07/2026",
+          "details": "Compõem a linha sucessória executiva do governo fujimorista."
+        }
+      ],
+      "legislature": "Congresso peruano (em transição institucional de reforma bicameral), tradicionalmente muito poderoso frente ao presidente, com histórico recente de sucessivos processos de vacância presidencial.",
+      "foreignPolicy": "Foco em comércio com Ásia-Pacífico (Porto de Chancay com forte capital chinês), parceria com EUA e integração logística com o oeste brasileiro.",
+      "watchIn2027": "Estabilidade da relação Executivo–Congresso, resposta aos deslizamentos do El Niño e ritmo dos investimentos em mineração."
+    },
+    "suriname": {
+      "system": "República Presidencialista (eleição indireta pelo Parlamento)",
+      "alignment": "Centro-esquerda nacionalista",
+      "alignmentTone": "center-left",
+      "summary": "Sob a presidente Jennifer Geerlings-Simons (primeira mulher a chefiar o país, empossada em julho de 2025), o Suriname prepara sua entrada no grande ciclo do petróleo offshore enquanto gerencia finanças públicas e relações equilibradas com EUA, China e Caribe.",
+      "leaders": [
+        {
+          "role": "Presidente",
+          "name": "Jennifer Geerlings-Simons",
+          "party": "Partido Nacional Democrático (NDP)",
+          "since": "Desde 16/07/2025",
+          "details": "Ex-presidente da Assembleia Nacional; eleita para comandar a transição econômica ligada à exploração de petróleo e mineração."
+        },
+        {
+          "role": "Vice-Presidente",
+          "name": "Gregory Rusland",
+          "party": "NPS (coalizão)",
+          "since": "Desde 16/07/2025",
+          "details": "Atua na coordenação de gabinete e no equilíbrio da coalizão parlamentar."
+        }
+      ],
+      "legislature": "Assembleia Nacional unicameral de 51 assentos, responsável por eleger o presidente e o vice-presidente, o que exige coalizões amplas.",
+      "foreignPolicy": "Membro da CARICOM com forte vínculo histórico com os Países Baixos; busca cooperação antidrogas com os EUA sem abrir mão de soberania e mantém laços com Brasil e China.",
+      "watchIn2027": "Avanço dos blocos petrolíferos offshore, repatriação e relações com Cuba, e diversificação da infraestrutura."
+    },
+    "uruguai": {
+      "system": "República Presidencialista Unitária",
+      "alignment": "Centro-esquerda moderada (Frente Ampla)",
+      "alignmentTone": "center-left",
+      "summary": "Reconhecido como uma das democracias mais estáveis da América Latina, o Uruguai voltou a ser governado pela Frente Ampla em março de 2025 sob Yamandú Orsi, mantendo previsibilidade econômica, diálogo institucional forte e perfil diplomático moderado.",
+      "leaders": [
+        {
+          "role": "Presidente da República",
+          "name": "Yamandú Orsi",
+          "party": "Frente Ampla",
+          "since": "Desde 01/03/2025",
+          "details": "Ex-intendente de Canelones e herdeiro político do estilo conciliador de Pepe Mujica; combina agenda social com disciplina macroeconômica."
+        },
+        {
+          "role": "Vice-Presidente e Presidente do Senado",
+          "name": "Carolina Cosse",
+          "party": "Frente Ampla",
+          "since": "Desde 01/03/2025",
+          "details": "Ex-intendente de Montevidéu; representa ala mais à esquerda da coalizão e conduz a articulação na Assembleia Geral."
+        }
+      ],
+      "legislature": "Assembleia Geral bicameral (Câmara de Representantes e Senado), com tradição sólida de negociação entre a Frente Ampla e os partidos tradicionais (Nacional e Colorado).",
+      "foreignPolicy": "Grande afinidade política e comercial com o Brasil (e vizinho direto do Rio Grande do Sul); defende o Mercosul, mas também busca maior abertura comercial externa e multilateralismo na ONU.",
+      "watchIn2027": "Acordos comerciais do Mercosul, investimentos portuários no Rio da Prata e reformas sociais sem romper o grau de investimento."
+    },
+    "venezuela": {
+      "system": "República Presidencialista (em regime interino sob crise institucional)",
+      "alignment": "Chavismo / esquerda autoritária sob transição conturbada",
+      "alignmentTone": "authoritarian",
+      "summary": "A Venezuela vive profunda turbulência política e diplomática desde a operação que levou à captura de Nicolás Maduro no início de 2026, com Delcy Rodríguez exercendo interinamente o Executivo sob forte pressão dos EUA e escrutínio regional.",
+      "leaders": [
+        {
+          "role": "Presidente Encarregada / Interina",
+          "name": "Delcy Rodríguez",
+          "party": "Partido Socialista Unido da Venezuela (PSUV)",
+          "since": "Desde janeiro de 2026",
+          "details": "Ex-vice-presidente executiva que assumiu o comando interino do aparato estatal chavista após a captura de Nicolás Maduro, tentando sustentar a coesão do regime e o setor petroleiro."
+        },
+        {
+          "role": "Vice-Presidência Executiva",
+          "name": "Vaga / em reorganização",
+          "party": "PSUV",
+          "since": "Desde jan/2026",
+          "details": "Permanência de rearranjo interno na cúpula civil e militar do chavismo."
+        }
+      ],
+      "legislature": "Assembleia Nacional unicameral controlada pelo PSUV, contestada pela oposição e por parte da comunidade internacional.",
+      "foreignPolicy": "Tensão aguda com os EUA (especialmente com a escalada contra Cuba no fim de 2026), laços estratégicos com Rússia, Irã e China, e relação cautelosa e sensível com o Brasil na fronteira de Roraima.",
+      "watchIn2027": "Futuro do regime interino, produção e sanções sobre o petróleo venezuelano e fluxos migratórios na América do Sul."
+    },
+    "eua": {
+      "system": "República Presidencialista Federal",
+      "alignment": "Direita nacionalista / conservadora ('America First')",
+      "alignmentTone": "right",
+      "summary": "No segundo ano do retorno de Donald Trump à Casa Branca, os EUA aplicam política externa altamente assertiva (incluindo ataques aéreos em Cuba no fim de dezembro), tarifas agressivas sobre parceiros comerciais e controles rígidos sobre chips avançados de IA.",
+      "leaders": [
+        {
+          "role": "Presidente dos Estados Unidos",
+          "name": "Donald Trump",
+          "party": "Partido Republicano",
+          "since": "Desde 20/01/2025 (2º mandato não consecutivo)",
+          "details": "Conduz agenda de tarifas comerciais, desregulamentação energética, endurecimento migratório e projeção de força militar no Hemisfério Ocidental e Oriente Médio."
+        },
+        {
+          "role": "Vice-Presidente",
+          "name": "JD Vance",
+          "party": "Partido Republicano",
+          "since": "Desde 20/01/2025",
+          "details": "Ex-senador por Ohio e principal rosto da nova geração nacional-populista republicana; preside o Senado em votações empatadas."
+        }
+      ],
+      "legislature": "Congresso bicameral (435 deputados na Câmara e 100 senadores). A nova composição eleita nas midterms de novembro de 2026 toma posse em janeiro de 2027, redefinindo a margem de manobra da Casa Branca em orçamentos e defesa.",
+      "foreignPolicy": "Pressão tarifária global (inclusive sobre o USMCA e exportações agrícolas de aliados), confrontação tecnológica com a China e ação unilateral no Caribe que gerou atrito com Brasil, Canadá e México.",
+      "watchIn2027": "Posse do novo Congresso em janeiro de 2027, trajetória dos juros do Fed (hoje em 4%–4,25%), desdobramentos militares em Cuba/Irã e revisão do USMCA."
+    },
+    "canada": {
+      "system": "Monarquia Constitucional Parlamentarista Federal",
+      "alignment": "Centro / centro-esquerda liberal",
+      "alignmentTone": "center-left",
+      "summary": "Sob o ex-banqueiro central Mark Carney, o Canadá tenta blindar sua economia das tarifas dos EUA, diversificar parcerias diplomáticas (como na nota conjunta com Brasil e México sobre Cuba) e renegociar os termos do acordo USMCA.",
+      "leaders": [
+        {
+          "role": "Primeiro-Ministro (Chefe de Governo)",
+          "name": "Mark Carney",
+          "party": "Partido Liberal do Canadá",
+          "since": "Desde 2025",
+          "details": "Ex-presidente dos Bancos Centrais do Canadá e da Inglaterra; conduz resposta econômica técnica frente ao protecionismo de Washington."
+        },
+        {
+          "role": "Chefe de Estado",
+          "name": "Rei Charles III",
+          "party": "Monarquia Constitucional (representado pela Governadora-Geral)",
+          "since": "Desde 2022",
+          "details": "Papel cerimonial e constitucional, sem interferência na gestão partidária cotidiana."
+        }
+      ],
+      "legislature": "Parlamento bicameral em Ottawa (Câmara dos Comuns eleita — de onde sai o governo — e Senado nomeado).",
+      "foreignPolicy": "Membro do G7 e da OTAN; mantém laços profundos com EUA e Europa, mas vem ampliando coordenação multilateral com México e Brasil diante do unilateralismo americano.",
+      "watchIn2027": "Impasse na revisão comercial do USMCA, política de juros e diversificação das exportações canadenses."
+    },
+    "mexico": {
+      "system": "República Presidencialista Federal",
+      "alignment": "Esquerda nacional-desenvolvimentista (Morena)",
+      "alignmentTone": "left",
+      "summary": "Primeira mulher presidente do México, Claudia Sheinbaum combina forte apoio popular e maioria parlamentar interna com diplomacia pragmática para gerenciar a dependência comercial frente aos Estados Unidos sob tarifas de Trump.",
+      "leaders": [
+        {
+          "role": "Presidente do México",
+          "name": "Claudia Sheinbaum",
+          "party": "Morena (Movimento Regeneração Nacional)",
+          "since": "Desde 01/10/2024",
+          "details": "Cientista e ex-prefeita da Cidade do México; dá continuidade ao projeto político de López Obrador com ênfase em programas sociais, transição energética e acordos setoriais comerciais."
+        },
+        {
+          "role": "Vice-Presidência",
+          "name": "Cargo inexistente na Constituição",
+          "party": "Sucessão via Congresso",
+          "since": "Regra constitucional",
+          "details": "O México não possui vice-presidente; em caso de vacância, o Congresso designa um presidente interino ou substituto."
+        }
+      ],
+      "legislature": "Congresso da União bicameral (Câmara dos Deputados e Senado), onde o partido Morena e aliados detêm ampla maioria que permitiu reformas constitucionais profundas (inclusive no Judiciário).",
+      "foreignPolicy": "Busca 'skinny deals' setoriais (autos, aço, alumínio) com Washington enquanto fortalece pontes com Canadá e Brasil (como na nota conjunta sobre Cuba).",
+      "watchIn2027": "Negociações comerciais do USMCA, segurança contra cartéis e atração de indústrias de nearshoring."
+    },
+    "alemanha": {
+      "system": "República Parlamentarista Federal",
+      "alignment": "Centro-direita (CDU em coalizão)",
+      "alignmentTone": "center-right",
+      "summary": "A maior economia da Europa busca superar anos de estagnação industrial e altos custos energéticos sob o chanceler Friedrich Merz, ao mesmo tempo em que enfrenta o crescimento recorde da extrema direita (AfD) nas pesquisas para 2027.",
+      "leaders": [
+        {
+          "role": "Chanceler Federal (Chefe de Governo)",
+          "name": "Friedrich Merz",
+          "party": "União Democrata-Cristã (CDU)",
+          "since": "Desde 2025",
+          "details": "Lidera o Executivo alemão com agenda pró-competitividade industrial, endurecimento na política migratória e reforço de defesa europeia."
+        },
+        {
+          "role": "Presidente Federal (Chefe de Estado)",
+          "name": "Frank-Walter Steinmeier",
+          "party": "SPD (papel suprapartidário)",
+          "since": "Desde 2017",
+          "details": "Função majoritariamente cerimonial, diplomática e de representação institucional do Estado alemão."
+        }
+      ],
+      "legislature": "Sistema bicameral com o Bundestag (Parlamento federal que elege o chanceler) e o Bundesrat (representação dos 16 estados alemães).",
+      "foreignPolicy": "Motor financeiro da União Europeia e pilar da OTAN; parceiro industrial importante do Brasil e ator central nas negociações comerciais UE–Mercosul.",
+      "watchIn2027": "Retomada da indústria automotiva/manufatureira, política de defesa europeia e resposta dos partidos tradicionais ao avanço da AfD."
+    },
+    "espanha": {
+      "system": "Monarquia Constitucional Parlamentarista",
+      "alignment": "Em transição pós-eleitoral (PSOE interino / PP indicado)",
+      "alignmentTone": "center",
+      "summary": "Após eleições antecipadas no fim de novembro de 2026, a Espanha vive uma virada política delicada: Pedro Sánchez segue como primeiro-ministro interino enquanto o conservador Alberto Núñez Feijóo tenta formar maioria parlamentar de investidura.",
+      "leaders": [
+        {
+          "role": "Presidente do Governo (interino) / Indicado",
+          "name": "Pedro Sánchez (interino) · Alberto Núñez Feijóo (indicado)",
+          "party": "PSOE (centro-esquerda) → PP (centro-direita)",
+          "since": "Transição pós-eleição de nov/2026",
+          "details": "Feijóo recebeu incumbência real para tentar formar governo nas Cortes; caso obtenha investidura, encerra o ciclo socialista de Sánchez."
+        },
+        {
+          "role": "Chefe de Estado",
+          "name": "Rei Felipe VI",
+          "party": "Monarquia Constitucional",
+          "since": "Desde 2014",
+          "details": "Papel constitucional e simbólico, responsável por indicar o candidato à investidura após consultar os partidos."
+        }
+      ],
+      "legislature": "Cortes Gerais bicamerais (Congresso dos Deputados e Senado), altamente fragmentadas entre blocos nacionais e partidos regionais (Catalunha e País Basco).",
+      "foreignPolicy": "Ponte histórica entre União Europeia e América Latina; enfrenta forte pressão na fronteira marítima atlântica/mediterrânea (mais de 5.700 mortos/desaparecidos em 2026).",
+      "watchIn2027": "Sessão de investidura do novo governo espanhol, crise habitacional e gestão migratória europeia."
+    },
+    "franca": {
+      "system": "República Semipresidencialista Unitária",
+      "alignment": "Centro / centro-direita em minoria parlamentar",
+      "alignmentTone": "center",
+      "summary": "Na reta final do segundo mandato de Emmanuel Macron (que termina em 2027), a França vive forte fragmentação parlamentar, batalhas orçamentárias e pressão política tanto da extrema direita quanto da esquerda — somadas a um megaciberataque ao cadastro de imóveis em dezembro.",
+      "leaders": [
+        {
+          "role": "Presidente da República",
+          "name": "Emmanuel Macron",
+          "party": "Renaissance (centro)",
+          "since": "Desde 2017 (2º e último mandato)",
+          "details": "Concentra política externa, defesa e comando nuclear; impedido constitucionalmente de concorrer a um 3º mandato seguido em 2027."
+        },
+        {
+          "role": "Primeiro-Ministro",
+          "name": "Sébastien Lecornu",
+          "party": "Base macronista / centro-direita",
+          "since": "Governo 2025–2026",
+          "details": "Chefe de governo encarregado da gestão interna e da difícil negociação do orçamento em uma Assembleia Nacional dividida."
+        }
+      ],
+      "legislature": "Parlamento bicameral (Assembleia Nacional e Senado), dividido em três grandes blocos (esquerda, centro e extrema direita), sem maioria absoluta estável.",
+      "foreignPolicy": "Potência nuclear com assento permanente no Conselho de Segurança da ONU; parceira estratégica do Brasil em defesa/Amazônia, mas frequentemente protecionista contra o agronegócio brasileiro na UE.",
+      "watchIn2027": "Eleição presidencial francesa na primavera europeia de 2027 — uma das mais decisivas da década para o futuro da União Europeia."
+    },
+    "italia": {
+      "system": "República Parlamentarista Unitária",
+      "alignment": "Direita conservadora (coalizão liderada pelo Fratelli d'Italia)",
+      "alignmentTone": "right",
+      "summary": "Com rara estabilidade governamental para os padrões italianos, Giorgia Meloni consolidou-se como uma das lideranças mais influentes da Europa, aprovando o Orçamento de 2027 no Senado no fim de dezembro com nova 'exit tax' sobre grandes fortunas.",
+      "leaders": [
+        {
+          "role": "Primeira-Ministra (Presidente do Conselho)",
+          "name": "Giorgia Meloni",
+          "party": "Fratelli d'Italia (Irmãos da Itália)",
+          "since": "Desde 22/10/2022",
+          "details": "Comanda coalizão de direita (com Liga e Forza Italia); combina conservadorismo social com pragmatismo fiscal e forte interlocução tanto com Bruxelas quanto com Washington."
+        },
+        {
+          "role": "Presidente da República (Chefe de Estado)",
+          "name": "Sergio Mattarella",
+          "party": "Independente",
+          "since": "Desde 2015",
+          "details": "Árbitro institucional e guardião da Constituição italiana."
+        }
+      ],
+      "legislature": "Parlamento bicameral simétrico (Câmara dos Deputados e Senado), onde a coalizão de Meloni mantém maioria sólida (aprovou o orçamento de 2027 por 107 a 60 no Senado).",
+      "foreignPolicy": "Membro do G7 e da UE; busca liderar políticas rígidas de controle migratório na Europa e pontes energéticas com o Norte da África.",
+      "watchIn2027": "Execução do orçamento de 2027, impacto da nova exit tax, investimentos em IA e controle da dívida pública italiana."
+    },
+    "portugal": {
+      "system": "República Semipresidencialista Unitária",
+      "alignment": "Coabitação: Governo de centro-direita (AD/PSD) + Presidente socialista (PS)",
+      "alignmentTone": "center",
+      "summary": "Portugal inaugurou em março de 2026 um ciclo de coabitação política: o socialista António José Seguro assumiu a Presidência da República (sucedendo Marcelo Rebelo de Sousa), enquanto Luís Montenegro (PSD) segue como Primeiro-Ministro.",
+      "leaders": [
+        {
+          "role": "Primeiro-Ministro (Chefe de Governo)",
+          "name": "Luís Montenegro",
+          "party": "Partido Social Democrata (PSD / Aliança Democrática)",
+          "since": "Desde 02/04/2024",
+          "details": "Conduz a administração cotidiana, orçamento, política econômica e habitação em um parlamento fragmentado."
+        },
+        {
+          "role": "Presidente da República (Chefe de Estado)",
+          "name": "António José Seguro",
+          "party": "Partido Socialista (PS)",
+          "since": "Desde 09/03/2026",
+          "details": "Venceu o 2º turno presidencial em fevereiro de 2026; tem poder de veto político, promulgação de leis e dissolução do Parlamento em crises."
+        }
+      ],
+      "legislature": "Assembleia da República unicameral (230 deputados), marcada pelo equilíbrio tenso entre AD (centro-direita), PS (centro-esquerda) e o partido de direita radical Chega.",
+      "foreignPolicy": "Principal porta cultural, linguística e migratória do Brasil na União Europeia, com forte comunidade brasileira residente e destaque em rankings globais de paz e segurança.",
+      "watchIn2027": "Equilíbrio da coabitação Seguro–Montenegro, crise habitacional, políticas de imigração e prevenção contra incêndios florestais."
+    },
+    "reino-unido": {
+      "system": "Monarquia Constitucional Parlamentarista",
+      "alignment": "Centro-esquerda (Partido Trabalhista / Labour)",
+      "alignmentTone": "center-left",
+      "summary": "O Partido Trabalhista segue no governo britânico agora sob liderança de Andy Burnham, enfrentando pressões persistentes de custo de vida, disputas sindicais nos transportes e o dilema diplomático de manter a 'relação especial' com os EUA de Trump.",
+      "leaders": [
+        {
+          "role": "Primeiro-Ministro (Chefe de Governo)",
+          "name": "Andy Burnham",
+          "party": "Partido Trabalhista (Labour)",
+          "since": "Mandato 2026",
+          "details": "Ex-prefeito da Grande Manchester e figura popular do trabalhismo; busca revitalizar serviços públicos (NHS), infraestrutura regional e crescimento pós-Brexit."
+        },
+        {
+          "role": "Chefe de Estado (Monarca)",
+          "name": "Rei Charles III",
+          "party": "Monarquia Constitucional",
+          "since": "Desde 08/09/2022",
+          "details": "Chefe de Estado do Reino Unido e da Commonwealth, com atribuições constitucionais e cerimoniais."
+        }
+      ],
+      "legislature": "Parlamento bicameral em Westminster: Câmara dos Comuns (650 deputados eleitos, onde se forma o governo) e Câmara dos Lordes (revisora).",
+      "foreignPolicy": "Potência nuclear, membro do G7, OTAN e Conselho de Segurança da ONU; calibra a aliança estratégica com Washington diante de crises como Ucrânia e Cuba.",
+      "watchIn2027": "Crescimento econômico pós-Brexit, financiamento do sistema de saúde (NHS) e reaproximação comercial com a União Europeia."
+    },
+    "russia": {
+      "system": "República Semipresidencialista (regime autoritário centralizado)",
+      "alignment": "Nacionalismo conservador / autoritário",
+      "alignmentTone": "authoritarian",
+      "summary": "Sob Vladimir Putin, a Rússia opera em economia de guerra quase cinco anos após a invasão em larga escala da Ucrânia; no fim de dezembro de 2026, Moscou aceitou tréguas curtas de fim de ano e trocas de prisioneiros, mas o chanceler Lavrov descartou qualquer cessar-fogo permanente.",
+      "leaders": [
+        {
+          "role": "Presidente da Federação Russa",
+          "name": "Vladimir Putin",
+          "party": "Independente (apoiado pelo Rússia Unida)",
+          "since": "No poder desde 2000 (como presidente ou premiê)",
+          "details": "Concentra o poder político, militar e de segurança da Rússia; reeleito em 2024 para mandato até 2030 em pleito sem oposição real."
+        },
+        {
+          "role": "Primeiro-Ministro",
+          "name": "Mikhail Mishustin",
+          "party": "Técnico",
+          "since": "Desde 16/01/2020",
+          "details": "Administra a máquina econômica, arrecadação e adaptação da economia russa às sanções ocidentais."
+        }
+      ],
+      "legislature": "Assembleia Federal bicameral (Duma Estatal e Conselho da Federação), amplamente alinhada ao Kremlin.",
+      "foreignPolicy": "Confronto aberto com a OTAN e o Ocidente; parceria estratégica profunda com China e Irã; membro fundador do BRICS e fornecedor crucial de fertilizantes para o agronegócio brasileiro.",
+      "watchIn2027": "Rumos militares na Ucrânia, desgaste fiscal/inflacionário da economia de guerra e negociações indiretas com a Casa Branca."
+    },
+    "ucrania": {
+      "system": "República Semipresidencialista (sob lei marcial de guerra)",
+      "alignment": "Centro pró-europeu / defesa da soberania nacional",
+      "alignmentTone": "center",
+      "summary": "Resistindo à invasão russa desde fevereiro de 2022, a Ucrânia encerra 2026 sob lei marcial, bombardeios pesados contra a rede elétrica no inverno e forte pressão diplomática em torno das tréguas curtas de fim de ano mediadas pelos EUA.",
+      "leaders": [
+        {
+          "role": "Presidente da Ucrânia",
+          "name": "Volodymyr Zelenskyy",
+          "party": "Servo do Povo",
+          "since": "Desde 20/05/2019",
+          "details": "Comandante supremo das Forças Armadas e rosto internacional da resistência ucraniana; eleições nacionais seguem suspensas pela Constituição enquanto vigorar a lei marcial."
+        },
+        {
+          "role": "Primeiro-Ministro",
+          "name": "Serhii Koretskyi",
+          "party": "Técnico / Governo de guerra",
+          "since": "Desde 16/07/2026",
+          "details": "Aprovado pelo Parlamento em julho de 2026 após reforma ministerial, com foco na gestão energética, fiscal e de reconstrução emergencial."
+        }
+      ],
+      "legislature": "Verkhovna Rada (Parlamento unicameral de 450 assentos), funcionando em sessão contínua de guerra para aprovar orçamentos de defesa e reformas exigidas pela UE.",
+      "foreignPolicy": "Busca adesão à União Europeia e garantias sólidas de segurança ocidentais diante da incerteza sobre o apoio contínuo de Washington.",
+      "watchIn2027": "Resistência da infraestrutura energética no inverno, sustentabilidade da ajuda militar ocidental e eventual abertura de negociações mais amplas."
+    },
+    "china": {
+      "system": "República Socialista de Partido Único",
+      "alignment": "Partido Comunista Chinês (Estado desenvolvimentista / autoritário)",
+      "alignmentTone": "authoritarian",
+      "summary": "Segunda maior economia global e maior parceiro comercial do Brasil, a China responde ao cerco americano de chips avançados acelerando autossuficiência em IA e usando o controle sobre maquinário industrial e minerais críticos como alavanca estratégica na Ásia.",
+      "leaders": [
+        {
+          "role": "Presidente e Secretário-Geral do PCC",
+          "name": "Xi Jinping",
+          "party": "Partido Comunista da China (PCC)",
+          "since": "Desde 2012/2013 (3º mandato histórico)",
+          "details": "Concentra os três pilares do poder (Partido, Estado e Comissão Militar Central), conduzindo a estratégia de alta tecnologia e projeção global chinesa."
+        },
+        {
+          "role": "Primeiro-Ministro (Premier)",
+          "name": "Li Qiang",
+          "party": "PCC",
+          "since": "Desde 11/03/2023",
+          "details": "Chefe do Conselho de Estado, responsável pela execução da política econômica, estímulos ao consumo interno e relação com o setor privado."
+        }
+      ],
+      "legislature": "Congresso Nacional do Povo (unicameral, ~3.000 delegados), que referenda planos quinquenais, leis e metas de crescimento definidas pela liderança do PCC.",
+      "foreignPolicy": "Principal comprador de soja, minério de ferro e carnes do Brasil; pilar do BRICS; rivalidade tecnológica e comercial aguda com os EUA e tensões recorrentes com Japão e Taiwan.",
+      "watchIn2027": "Guerra comercial e de semicondutores com os EUA, ritmo de crescimento do consumo interno chinês e demanda por commodities brasileiras."
+    },
+    "india": {
+      "system": "República Parlamentarista Federal",
+      "alignment": "Direita nacionalista (BJP)",
+      "alignmentTone": "right",
+      "summary": "País mais populoso do mundo e economia grande que mais cresce, a Índia de Narendra Modi aposta em se tornar alternativa fabril à China ('China+1'), mas encerra 2026 enfrentando gargalos de maquinário industrial agravados por restrições chinesas.",
+      "leaders": [
+        {
+          "role": "Primeiro-Ministro (Chefe de Governo)",
+          "name": "Narendra Modi",
+          "party": "Bharatiya Janata Party (BJP / coalizão NDA)",
+          "since": "Desde 26/05/2014 (3º mandato)",
+          "details": "Lidera coalizão governista desde 2024; combina nacionalismo hindu com grandes obras de infraestrutura, digitalização e atração de indústrias."
+        },
+        {
+          "role": "Presidente da Índia (Chefe de Estado)",
+          "name": "Droupadi Murmu",
+          "party": "Papel constitucional (ex-BJP)",
+          "since": "Desde 25/07/2022",
+          "details": "Primeira mulher indígena a ocupar a Presidência; exerce funções constitucionais e cerimoniais."
+        }
+      ],
+      "legislature": "Parlamento bicameral (Lok Sabha — Câmara baixa com 543 deputados, onde se forma a maioria do premiê — e Rajya Sabha, Câmara alta).",
+      "foreignPolicy": "Autonomia estratégica ('multialinhamento'): participa ao mesmo tempo do BRICS (com Brasil, Rússia e China) e do QUAD (com EUA, Japão e Austrália).",
+      "watchIn2027": "Superação dos gargalos industriais de eletrônicos, atritos de fronteira com o Paquistão e negociações tarifárias."
+    },
+    "japao": {
+      "system": "Monarquia Constitucional Parlamentarista",
+      "alignment": "Direita conservadora (LDP)",
+      "alignmentTone": "right",
+      "summary": "Sob a primeira-ministra Sanae Takaichi (primeira mulher a chefiar o governo japonês), o Japão reforça sua postura de defesa e aliança com os EUA, fecha 2026 com forte valorização na bolsa (Nikkei >+21%), mas enfrenta preocupações de cibersegurança após invasão no Mynaportal.",
+      "leaders": [
+        {
+          "role": "Primeira-Ministra (Chefe de Governo)",
+          "name": "Sanae Takaichi",
+          "party": "Partido Liberal Democrata (LDP)",
+          "since": "Governo 2025–2026",
+          "details": "Representante da ala conservadora do tradicional LDP; defende reforço militar, segurança econômica em semicondutores e estímulo estratégico."
+        },
+        {
+          "role": "Imperador (Chefe de Estado simbólico)",
+          "name": "Imperador Naruhito",
+          "party": "Monarquia Constitucional",
+          "since": "Desde 01/05/2019",
+          "details": "Símbolo do Estado e da unidade do povo japonês, sem poderes políticos."
+        }
+      ],
+      "legislature": "Dieta Nacional bicameral (Câmara dos Representantes e Câmara dos Conselheiros), historicamente liderada pelo LDP em coalizões.",
+      "foreignPolicy": "Aliado-chave dos EUA na Ásia-Pacífico e membro do G7; relação diplomática sensível com a China e parceiro tecnológico e histórico importante do Brasil.",
+      "watchIn2027": "Política monetária do Banco do Japão, cibersegurança de serviços públicos e reflexos do ciclo de IA nas exportações industriais."
+    },
+    "coreia-do-sul": {
+      "system": "República Presidencialista Unitária",
+      "alignment": "Centro-esquerda liberal (Partido Democrático)",
+      "alignmentTone": "center-left",
+      "summary": "Após superar grave turbulência institucional recente, a Coreia do Sul sob Lee Jae-myung fecha 2026 com o índice Kospi em forte alta anual graças aos semicondutores (Samsung e SK Hynix), mas em alerta máximo contra ciberataques potencializados por IA.",
+      "leaders": [
+        {
+          "role": "Presidente da República",
+          "name": "Lee Jae-myung",
+          "party": "Partido Democrático da Coreia (DPK)",
+          "since": "Desde 2025",
+          "details": "Lidera pauta de proteção social, estímulo tecnológico e diplomacia pragmática na península coreana."
+        },
+        {
+          "role": "Primeira-Ministra",
+          "name": "Han Seong-sook",
+          "party": "Nomeada pelo Presidente",
+          "since": "Desde meados de 2026",
+          "details": "Auxilia na coordenação do gabinete de ministros e na agenda de transformação digital e econômica."
+        }
+      ],
+      "legislature": "Assembleia Nacional unicameral de 300 membros, com forte peso do Partido Democrático na aprovação de leis e orçamentos.",
+      "foreignPolicy": "Aliança militar estreita com os EUA diante da Coreia do Norte, enquanto equilibra laços comerciais críticos com a China e o Japão.",
+      "watchIn2027": "Cibersegurança nacional, dependência das exportações de chips de memória para IA e demografia (baixa natalidade)."
+    },
+    "israel": {
+      "system": "República Parlamentarista Unitária",
+      "alignment": "Centro / coalizão minoritária (pós-Netanyahu)",
+      "alignmentTone": "center",
+      "summary": "Israel atravessa intensa polarização interna após a posse do governo minoritário de Gadi Eisenkot em 10 de dezembro de 2026 — alvo de protestos de apoiadores de Netanyahu — enquanto mantém operações militares ativas no Líbano, Gaza e negociações estratégicas com Washington.",
+      "leaders": [
+        {
+          "role": "Primeiro-Ministro (Chefe de Governo)",
+          "name": "Gadi Eisenkot",
+          "party": "Coalizão minoritária de centro",
+          "since": "Desde 10/12/2026",
+          "details": "Ex-chefe do Estado-Maior das Forças de Defesa de Israel; assumiu em meio a forte crise política doméstica e já realizou primeira cúpula com Donald Trump na Casa Branca."
+        },
+        {
+          "role": "Presidente (Chefe de Estado)",
+          "name": "Isaac Herzog",
+          "party": "Papel institucional (ex-Trabalhista)",
+          "since": "Desde 07/07/2021",
+          "details": "Função representativa e mediadora na política israelense."
+        }
+      ],
+      "legislature": "Knesset unicameral de 120 deputados, com sistema proporcional puro que exige coalizões complexas e torna governos minoritários altamente vulneráveis a moções de desconfiança.",
+      "foreignPolicy": "Aliança estratégica vital com os EUA (com divergências pontuais sobre Síria e escopo contra o Irã); confronto regional ativo com Irã e Hezbollah; relação diplomática tensa com o Brasil.",
+      "watchIn2027": "Sobrevivência parlamentar do governo Eisenkot, escalada militar no Líbano e negociações sobre Gaza e Irã."
+    },
+    "ira": {
+      "system": "República Islâmica Teocrática",
+      "alignment": "Regime clerical conservador (com presidência moderada/reformista)",
+      "alignmentTone": "authoritarian",
+      "summary": "Em 2026 o Irã passou por uma sucessão histórica na liderança suprema com a ascensão de Mojtaba Khamenei em março, em meio a bloqueio naval, sanções severas e confrontos indiretos com EUA e Israel no Estreito de Ormuz.",
+      "leaders": [
+        {
+          "role": "Líder Supremo (autoridade máxima)",
+          "name": "Mojtaba Khamenei",
+          "party": "Clero xiita / Guarda Revolucionária (IRGC)",
+          "since": "Desde março de 2026",
+          "details": "Detém a palavra final sobre Forças Armadas, Guarda Revolucionária, Judiciário, política nuclear e diretrizes estratégicas externas."
+        },
+        {
+          "role": "Presidente (Chefe de Governo)",
+          "name": "Masoud Pezeshkian",
+          "party": "Ala reformista / moderada",
+          "since": "Desde 28/07/2024",
+          "details": "Administra o governo cotidiano e a economia sob forte restrição externa e dentro dos limites definidos pelo Líder Supremo."
+        }
+      ],
+      "legislature": "Assembleia Consultiva Islâmica (Majlis, 290 deputados), sujeita à filtragem de candidaturas e controle constitucional pelo Conselho dos Guardiães.",
+      "foreignPolicy": "Confronto agudo com EUA e Israel, influência sobre aliados regionais (Hezbollah, Houthis), parceria com Rússia e China, e membro recente do BRICS ampliado.",
+      "watchIn2027": "Segurança marítima no Estreito de Ormuz (impacto direto no preço do petróleo), sanções e eventual abertura de canal diplomático com Washington."
+    },
+    "arabia-saudita": {
+      "system": "Monarquia Absoluta",
+      "alignment": "Monarquia conservadora modernizadora ('Visão 2030')",
+      "alignmentTone": "monarchy",
+      "summary": "Maior exportador mundial de petróleo e líder da OPEP+, a Arábia Saudita é conduzida na prática pelo príncipe herdeiro Mohammed bin Salman (MBS), que busca diversificar a economia enquanto protege refinarias e portos de ataques houthis no fim de 2026.",
+      "leaders": [
+        {
+          "role": "Rei (Chefe de Estado)",
+          "name": "Salman bin Abdulaziz Al Saud",
+          "party": "Casa de Saud",
+          "since": "Desde 23/01/2015",
+          "details": "Monarca saudita; delega a condução executiva cotidiana ao príncipe herdeiro."
+        },
+        {
+          "role": "Príncipe Herdeiro e Primeiro-Ministro",
+          "name": "Mohammed bin Salman (MBS)",
+          "party": "Casa de Saud",
+          "since": "Premiê desde 27/09/2022",
+          "details": "Lidera de fato o reino e o megaprograma Visão 2030 (turismo, tecnologia, IA, esportes e fundos soberanos) para reduzir a dependência do petróleo."
+        }
+      ],
+      "legislature": "Não há parlamento eleito nem partidos políticos; existe a Assembleia Consultiva (Majlis al-Shura), nomeada pelo rei com papel consultivo.",
+      "foreignPolicy": "Ator decisivo nos preços globais de energia; busca equilibrar segurança com os EUA, negócios bilionários com a China e investimentos crescentes no Brasil (agronegócio e energia).",
+      "watchIn2027": "Preços do petróleo na OPEP+, contenção da ameaça houthi no Mar Vermelho/Iêmen e ritmo dos megaprojetos da Visão 2030."
+    },
+    "africa-do-sul": {
+      "system": "República Parlamentarista (Presidente eleito pelo Parlamento)",
+      "alignment": "Governo de Unidade Nacional (centro-esquerda ANC + centro-direita DA)",
+      "alignmentTone": "center",
+      "summary": "Depois que o histórico ANC perdeu a maioria absoluta em 2024, Cyril Ramaphosa governa em uma coalizão ampla de Unidade Nacional voltada a destravar energia e portos via concessões privadas (como Richards Bay), sob forte desafio fiscal e social.",
+      "leaders": [
+        {
+          "role": "Presidente",
+          "name": "Cyril Ramaphosa",
+          "party": "Congresso Nacional Africano (ANC)",
+          "since": "Desde 15/02/2018",
+          "details": "Combina chefe de Estado e de Governo; equilibra a coalizão multipartidária para atrair investimento privado em infraestrutura (Transnet e Eskom)."
+        },
+        {
+          "role": "Vice-Presidente (Deputy President)",
+          "name": "Paul Mashatile",
+          "party": "ANC",
+          "since": "Desde 07/03/2023",
+          "details": "Articulador interno do ANC e líder dos assuntos governamentais no Parlamento."
+        }
+      ],
+      "legislature": "Parlamento bicameral na Cidade do Cabo (Assembleia Nacional de 400 assentos, que elege o presidente, e Conselho Nacional das Províncias).",
+      "foreignPolicy": "Parceiro próximo do Brasil no BRICS e no G20; voz influente do Sul Global na diplomacia africana e na ONU.",
+      "watchIn2027": "Concessões logísticas e energéticas, crise de financiamento estudantil (NSFAS) e estabilidade da coalizão de Unidade Nacional."
+    },
+    "egito": {
+      "system": "República Semipresidencialista (Executivo altamente centralizado)",
+      "alignment": "Nacionalismo estatista / respaldo militar",
+      "alignmentTone": "authoritarian",
+      "summary": "Ponte estratégica entre África e Oriente Médio e guardião do Canal de Suez, o Egito de Abdel Fattah el-Sisi reforçou seu protagonismo diplomático no fim de 2026 retomando voos diretos com a Síria e mobilizando a Liga Árabe diante da guerra no Sudão.",
+      "leaders": [
+        {
+          "role": "Presidente da República",
+          "name": "Abdel Fattah el-Sisi",
+          "party": "Independente (com apoio militar e parlamentar)",
+          "since": "Desde 08/06/2014",
+          "details": "Reeleito para terceiro mandato até 2030; conduz grandes obras de infraestrutura e tenta estabilizar dívida externa e receitas do Canal de Suez."
+        },
+        {
+          "role": "Vice-Presidência",
+          "name": "Cargo vago desde 2013",
+          "party": "Executivo apoiado em Primeiro-Ministro",
+          "since": "Desde ago/2013",
+          "details": "O presidente nomeia um Primeiro-Ministro para a administração econômica e ministerial, mantendo a vice-presidência vaga."
+        }
+      ],
+      "legislature": "Parlamento bicameral (Câmara dos Representantes e Senado), majoritariamente alinhado ao presidente.",
+      "foreignPolicy": "Mediador regional indispensável em Gaza, Sudão e Síria; membro recente do BRICS ampliado e grande importador de produtos agrícolas brasileiros.",
+      "watchIn2027": "Recuperação do tráfego no Canal de Suez, estabilidade na fronteira com o Sudão e projetos egípcios na reconstrução da Síria."
+    },
+    "nigeria": {
+      "system": "República Presidencialista Federal",
+      "alignment": "Centro-direita reformista (APC)",
+      "alignmentTone": "center-right",
+      "summary": "País mais populoso da África (+220 milhões) e gigante petrolífero, a Nigéria entra em ano eleitoral tenso para 2027: Bola Tinubu defende reformas pró-mercado (fim de subsídios) e um orçamento de US$ 50 bi, enquanto a oposição promete reverter cortes diante do alto custo de vida.",
+      "leaders": [
+        {
+          "role": "Presidente da Nigéria",
+          "name": "Bola Ahmed Tinubu",
+          "party": "Congresso de Todos os Progressistas (APC)",
+          "since": "Desde 29/05/2023",
+          "details": "Ex-governador de Lagos; promoveu liberação cambial e fim dos subsídios de combustíveis, medidas elogiadas por investidores mas dolorosas no custo de vida popular."
+        },
+        {
+          "role": "Vice-Presidente",
+          "name": "Kashim Shettima",
+          "party": "APC",
+          "since": "Desde 29/05/2023",
+          "details": "Ex-governador de Borno; coordena o Conselho Econômico Nacional e equilibra a representação regional norte–sul do país."
+        }
+      ],
+      "legislature": "Assembleia Nacional bicameral em Abuja (Senado e Câmara dos Representantes), onde o governo apresentou o orçamento de 2027.",
+      "foreignPolicy": "Potência líder da África Ocidental (CEDEAO); enfrenta desafios de segurança nas fronteiras do Sahel (Níger) e mantém laços energéticos e culturais com o Brasil.",
+      "watchIn2027": "Eleições gerais nigerianas de 2027 (com forte embate contra opositores como Atiku Abubakar), inflação e segurança nos transportes."
+    },
+    "australia": {
+      "system": "Monarquia Constitucional Parlamentarista Federal",
+      "alignment": "Centro-esquerda (Partido Trabalhista Australiano)",
+      "alignmentTone": "center-left",
+      "summary": "Economia avançada fortemente ligada à mineração e à Ásia, a Austrália sob Anthony Albanese combina aliança militar estreita com os EUA (AUKUS) e pragmatismo comercial com a China, fechando 2026 sob extremos climáticos simultâneos no verão.",
+      "leaders": [
+        {
+          "role": "Primeiro-Ministro (Chefe de Governo)",
+          "name": "Anthony Albanese",
+          "party": "Partido Trabalhista Australiano (ALP)",
+          "since": "Desde 23/05/2022",
+          "details": "Conduz política de transição energética, custo de vida/habitação e reequilíbrio diplomático na Ásia-Pacífico."
+        },
+        {
+          "role": "Chefe de Estado",
+          "name": "Rei Charles III",
+          "party": "Monarquia Constitucional (via Governadora-Geral)",
+          "since": "Desde 2022",
+          "details": "Atuação estritamente constitucional e cerimonial."
+        }
+      ],
+      "legislature": "Parlamento Federal bicameral em Camberra (Câmara dos Representantes, que define o primeiro-ministro, e Senado representando estados e territórios).",
+      "foreignPolicy": "Pilar estratégico do Indo-Pacífico (AUKUS e QUAD); grande competidor e parceiro do Brasil em minério de ferro, carne bovina e agricultura.",
+      "watchIn2027": "Crise habitacional, adaptação climática a ciclones/ondas de calor e demanda chinesa por minérios australianos."
+    },
+    "nova-zelandia": {
+      "system": "Monarquia Constitucional Parlamentarista Unitária",
+      "alignment": "Centro-direita (Partido Nacional em coalizão)",
+      "alignmentTone": "center-right",
+      "summary": "Pequena economia aberta e altamente dependente do agronegócio exportador, a Nova Zelândia de Christopher Luxon aplica cortes de gastos públicos e agenda pró-negócios, enfrentando no fim de 2026 incêndios de verão e atrito tarifário com os EUA sobre carne ovina.",
+      "leaders": [
+        {
+          "role": "Primeiro-Ministro (Chefe de Governo)",
+          "name": "Christopher Luxon",
+          "party": "Partido Nacional (coalizão com ACT e NZ First)",
+          "since": "Desde 27/11/2023",
+          "details": "Ex-CEO da Air New Zealand; foca em redução de tributos, enxugamento da máquina pública e abertura comercial."
+        },
+        {
+          "role": "Chefe de Estado",
+          "name": "Rei Charles III",
+          "party": "Monarquia Constitucional (via Governadora-Geral)",
+          "since": "Desde 2022",
+          "details": "Papel simbólico e constitucional."
+        }
+      ],
+      "legislature": "Parlamento unicameral (Câmara dos Representantes em Wellington), eleito em sistema misto proporcional que frequentemente gera governos de coalizão.",
+      "foreignPolicy": "Defensora histórica do livre comércio agrícola (parceira do Brasil em fóruns agroexportadores da OMC) e integrante da aliança de inteligência Five Eyes.",
+      "watchIn2027": "Defesa das exportações agrícolas contra tarifas dos EUA, seca/incêndios sob El Niño e recuperação econômica doméstica."
+    }
+  }
+}
