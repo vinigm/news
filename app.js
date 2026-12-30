@@ -2,10 +2,20 @@ const state = {
   editions: [],
   currentEditionId: null,
   data: null,
-  route: { type: "capa", id: null },
+  brasilInfo: null,
+  route: { type: "capa", id: null, sub: null, view: "noticias" },
   category: "Todas",
   search: "",
+  guideSearch: "",
   openContinents: new Set(["america-do-sul"])
+};
+
+const BRAZIL_SECTION_LABELS = {
+  executivo: "Poder Executivo",
+  legislativo: "Poder Legislativo",
+  judiciario: "Poder Judiciário",
+  "porto-alegre": "Porto Alegre",
+  "outras-cidades": "Outras Cidades"
 };
 
 const els = {
@@ -73,15 +83,26 @@ function toggleSidebar(open) {
 
 function parseHash() {
   const raw = window.location.hash.replace(/^#\/?/, "").trim();
-  if (!raw || raw === "capa") return { type: "capa", id: null };
-  const [section, value] = raw.split("/");
-  if (section === "continente" && value) return { type: "continent", id: value };
-  if (section === "pais" && value) return { type: "country", id: value };
-  return { type: "capa", id: null };
+  if (!raw || raw === "capa") return { type: "capa", id: null, sub: null, view: "noticias" };
+  const parts = raw.split("/").filter(Boolean);
+  const [section, value, sub, view] = parts;
+  if (section === "continente" && value) {
+    return { type: "continent", id: value, sub: null, view: "noticias" };
+  }
+  if (section === "pais" && value) {
+    return {
+      type: "country",
+      id: value,
+      sub: sub || null,
+      view: view === "informacoes" ? "informacoes" : "noticias"
+    };
+  }
+  return { type: "capa", id: null, sub: null, view: "noticias" };
 }
 
-function navigateTo(type, id = null) {
+function navigateTo(type, id = null, sub = null, view = "noticias") {
   state.category = "Todas";
+  state.guideSearch = "";
   if (type === "capa") {
     window.location.hash = "capa";
   } else if (type === "continent") {
@@ -90,7 +111,12 @@ function navigateTo(type, id = null) {
   } else if (type === "country") {
     const parent = findContinentByCountry(id);
     if (parent) state.openContinents.add(parent.id);
-    window.location.hash = `pais/${id}`;
+    if (id === "brasil" && sub) {
+      window.location.hash =
+        view === "informacoes" ? `pais/brasil/${sub}/informacoes` : `pais/brasil/${sub}`;
+    } else {
+      window.location.hash = `pais/${id}`;
+    }
   }
   toggleSidebar(false);
 }
@@ -124,6 +150,12 @@ function getArticlesByCountry(countryId) {
   return state.data.articles.filter((a) => a.countryId === countryId);
 }
 
+function getBrazilArticlesBySection(sectionId) {
+  return state.data.articles.filter(
+    (a) => a.countryId === "brasil" && a.brazilSection === sectionId
+  );
+}
+
 function filterArticles(articles) {
   let list = articles;
   if (state.category !== "Todas") {
@@ -133,6 +165,7 @@ function filterArticles(articles) {
     const q = normalize(state.search.trim());
     list = list.filter((a) => {
       const country = findCountry(a.countryId);
+      const brazilSecLabel = a.brazilSection ? BRAZIL_SECTION_LABELS[a.brazilSection] || "" : "";
       const haystack = normalize(
         [
           a.title,
@@ -140,6 +173,8 @@ function filterArticles(articles) {
           a.whyItMatters,
           a.category,
           a.source,
+          a.city || "",
+          brazilSecLabel,
           country?.name || "",
           country?.continent?.name || "",
           ...(a.keyPoints || [])
@@ -218,13 +253,21 @@ function categoryClass(category) {
   return normalize(category).includes("geopolit") ? "cat-geopolitica" : "";
 }
 
-function renderNewsCard(article) {
+function renderNewsCard(article, { showBrazilSection = false } = {}) {
   const country = findCountry(article.countryId);
+  const brLabel = article.brazilSection ? BRAZIL_SECTION_LABELS[article.brazilSection] : "";
+  const locationChip =
+    showBrazilSection && article.city
+      ? `<span class="country-chip">📍 ${escapeHtml(article.city)}</span>`
+      : showBrazilSection && brLabel
+        ? `<span class="section-chip">${escapeHtml(brLabel)}</span>`
+        : `<span class="country-chip">${escapeHtml(country?.flag || "🌐")} ${escapeHtml(country?.name || "")}</span>`;
+
   return `
     <article class="news-card" data-article-id="${escapeHtml(article.id)}" tabindex="0" role="button">
       <div class="card-meta">
         <div class="meta-left">
-          <span class="country-chip">${escapeHtml(country?.flag || "🌐")} ${escapeHtml(country?.name || "")}</span>
+          ${locationChip}
           <span class="category-chip ${categoryClass(article.category)}">${escapeHtml(article.category)}</span>
         </div>
       </div>
@@ -262,7 +305,9 @@ function renderCapa() {
   const featured = allArticles.filter((a) => a.featured || a.lead);
   const lead = allArticles.find((a) => a.lead) || featured[0];
   const secondary = featured.filter((a) => a.id !== lead?.id).slice(0, 4);
-  const moreFeatured = featured.filter((a) => a.id !== lead?.id && !secondary.some((s) => s.id === a.id));
+  const moreFeatured = featured.filter(
+    (a) => a.id !== lead?.id && !secondary.some((s) => s.id === a.id)
+  );
 
   const leadCountry = lead ? findCountry(lead.countryId) : null;
 
@@ -377,7 +422,7 @@ function renderCapa() {
         <div class="section-heading-row">
           <h2 class="section-heading">Outros destaques da capa</h2>
         </div>
-        <div class="news-grid">${moreFeatured.map(renderNewsCard).join("")}</div>
+        <div class="news-grid">${moreFeatured.map((a) => renderNewsCard(a)).join("")}</div>
       </section>
     `
         : ""
@@ -428,16 +473,336 @@ function renderContinent(continentId) {
 
     ${
       filtered.length
-        ? `<div class="news-grid">${filtered.map(renderNewsCard).join("")}</div>`
+        ? `<div class="news-grid">${filtered.map((a) => renderNewsCard(a)).join("")}</div>`
         : `<div class="empty-state">Nenhuma notícia encontrada para esse filtro.</div>`
     }
   `;
+}
+
+function renderBrazilGuideContent(section) {
+  const guide = section.guide;
+  if (!guide) return "";
+
+  const q = normalize(state.guideSearch.trim());
+
+  const leadershipHtml = (guide.leadership || [])
+    .map(
+      (person) => `
+      <article class="leader-card">
+        <span class="leader-role">${escapeHtml(person.role)}</span>
+        <h3 class="leader-name">${escapeHtml(person.name)}</h3>
+        <div class="leader-badges">
+          <span class="category-chip">${escapeHtml(person.party)}</span>
+          ${person.badge ? `<span class="status-chip">${escapeHtml(person.badge)}</span>` : ""}
+        </div>
+        <p class="leader-desc">${escapeHtml(person.details)}</p>
+      </article>
+    `
+    )
+    .join("");
+
+  const totalRosterItems = (guide.groups || []).reduce((acc, g) => acc + g.items.length, 0);
+
+  const groupsHtml = (guide.groups || [])
+    .map((group) => {
+      const items = group.items.filter((item) => {
+        if (!q) return true;
+        return normalize(
+          `${group.title} ${item.office} ${item.name} ${item.party} ${item.status} ${item.roleDesc}`
+        ).includes(q);
+      });
+      if (!items.length) return "";
+      return `
+        <section class="roster-group">
+          <div class="section-heading-row">
+            <h3 class="section-heading">${escapeHtml(group.title)} (${items.length})</h3>
+          </div>
+          <div class="roster-grid">
+            ${items
+              .map(
+                (item) => `
+              <article class="roster-card">
+                <div class="roster-top">
+                  <span class="roster-office">${escapeHtml(item.office)}</span>
+                  <span class="category-chip">${escapeHtml(item.party)}</span>
+                </div>
+                <div class="roster-name">${escapeHtml(item.name)}</div>
+                <div class="roster-status">${escapeHtml(item.status)}</div>
+                <p class="roster-desc">${escapeHtml(item.roleDesc)}</p>
+              </article>
+            `
+              )
+              .join("")}
+          </div>
+        </section>
+      `;
+    })
+    .filter(Boolean)
+    .join("");
+
+  const conceptsHtml = (guide.concepts || []).length
+    ? `
+      <section class="concepts-block">
+        <div class="section-heading-row">
+          <h3 class="section-heading">Para entender na prática</h3>
+        </div>
+        <div class="concepts-grid">
+          ${guide.concepts
+            .map(
+              (c) => `
+            <article class="concept-card">
+              <h4>${escapeHtml(c.term)}</h4>
+              <p>${escapeHtml(c.desc)}</p>
+            </article>
+          `
+            )
+            .join("")}
+        </div>
+      </section>
+    `
+    : "";
+
+  return `
+    <div class="study-guide">
+      <section class="guide-intro-card">
+        <div class="guide-intro-label">GUIA DE ESTUDO · ${escapeHtml(section.label.toUpperCase())}</div>
+        <p class="guide-intro-text">${escapeHtml(guide.intro)}</p>
+        ${
+          state.brasilInfo?.transitionNote
+            ? `<p class="guide-transition-note">${escapeHtml(state.brasilInfo.transitionNote)}</p>`
+            : ""
+        }
+      </section>
+
+      ${
+        leadershipHtml
+          ? `
+        <section>
+          <div class="section-heading-row">
+            <h3 class="section-heading">Cúpula e lideranças principais</h3>
+          </div>
+          <div class="leader-grid">${leadershipHtml}</div>
+        </section>
+      `
+          : ""
+      }
+
+      ${
+        totalRosterItems > 5
+          ? `
+        <div class="guide-search-row">
+          <label for="guideSearchInput" class="sr-only">Filtrar pastas, ministros ou órgãos</label>
+          <input
+            type="search"
+            id="guideSearchInput"
+            class="guide-search-input"
+            placeholder="Filtrar pasta, ministro, tribunal ou função..."
+            value="${escapeHtml(state.guideSearch)}"
+            autocomplete="off"
+          />
+        </div>
+      `
+          : ""
+      }
+
+      ${
+        groupsHtml ||
+        `<div class="empty-state">Nenhum cargo ou nome encontrado para “${escapeHtml(state.guideSearch)}”.</div>`
+      }
+
+      ${conceptsHtml}
+    </div>
+  `;
+}
+
+function renderBrazilHub(country) {
+  const allBrazil = getArticlesByCountry("brasil");
+  const sections = state.brasilInfo?.sections || [];
+  const activeSub = state.route.sub;
+  const activeSection = sections.find((s) => s.id === activeSub) || null;
+  const activeView = activeSection?.hasGuide ? state.route.view : "noticias";
+
+  const topTabsHtml = `
+    <nav class="brazil-topnav" aria-label="Editorias do Brasil">
+      <button
+        type="button"
+        class="brazil-tab ${!activeSection ? "active" : ""}"
+        data-br-tab=""
+      >
+        <span>Visão Geral</span>
+        <span class="tab-count">${allBrazil.length}</span>
+      </button>
+      ${sections
+        .map((sec) => {
+          const count = getBrazilArticlesBySection(sec.id).length;
+          const isActive = activeSection?.id === sec.id;
+          return `
+            <button
+              type="button"
+              class="brazil-tab ${isActive ? "active" : ""}"
+              data-br-tab="${escapeHtml(sec.id)}"
+            >
+              <span>${escapeHtml(sec.label)}</span>
+              <span class="tab-count">${count}</span>
+            </button>
+          `;
+        })
+        .join("")}
+    </nav>
+  `;
+
+  let bodyHtml = "";
+
+  if (!activeSection) {
+    // Visão Geral do Brasil: cards rápidos para cada Poder + POA + feed completo
+    const quickStudyCards = sections
+      .filter((s) => s.hasGuide)
+      .map((sec) => {
+        const leaders = (sec.guide?.leadership || [])
+          .slice(0, 2)
+          .map((l) => `${l.name} (${l.role.split(" ")[0]})`)
+          .join(" · ");
+        const newsCount = getBrazilArticlesBySection(sec.id).length;
+        return `
+          <article class="power-overview-card">
+            <div class="power-overview-top">
+              <h3>${escapeHtml(sec.label)}</h3>
+              <span class="count-pill">${newsCount} notícias</span>
+            </div>
+            <p class="power-overview-sub">${escapeHtml(sec.subtitle)}</p>
+            <p class="power-overview-leaders">${escapeHtml(leaders)}</p>
+            <div class="power-overview-actions">
+              <button type="button" class="mini-btn" data-br-jump="${escapeHtml(sec.id)}" data-br-view="noticias">
+                Ver notícias
+              </button>
+              <button type="button" class="mini-btn mini-btn-accent" data-br-jump="${escapeHtml(sec.id)}" data-br-view="informacoes">
+                Informações gerais →
+              </button>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+
+    const filtered = filterArticles(allBrazil);
+    bodyHtml = `
+      <section class="power-overview-section">
+        <div class="section-heading-row">
+          <h2 class="section-heading">Mapa de estudo · Três Poderes e Porto Alegre</h2>
+        </div>
+        <div class="power-overview-grid">${quickStudyCards}</div>
+      </section>
+
+      <section>
+        <div class="section-heading-row">
+          <h2 class="section-heading">Todas as notícias do Brasil (${allBrazil.length})</h2>
+        </div>
+        ${renderCategoryBar(allBrazil)}
+        ${
+          filtered.length
+            ? `<div class="news-grid">${filtered.map((a) => renderNewsCard(a, { showBrazilSection: true })).join("")}</div>`
+            : `<div class="empty-state">Nenhuma notícia encontrada para esse filtro.</div>`
+        }
+      </section>
+    `;
+  } else {
+    const sectionNews = getBrazilArticlesBySection(activeSection.id);
+
+    const subMenuHtml = activeSection.hasGuide
+      ? `
+        <div class="subview-bar" role="tablist" aria-label="Modo de visualização">
+          <button
+            type="button"
+            class="subview-btn ${activeView === "noticias" ? "active" : ""}"
+            data-br-view-switch="noticias"
+          >
+            Notícias <span class="tab-count">${sectionNews.length}</span>
+          </button>
+          <button
+            type="button"
+            class="subview-btn ${activeView === "informacoes" ? "active" : ""}"
+            data-br-view-switch="informacoes"
+          >
+            Informações Gerais <span class="study-badge">Guia</span>
+          </button>
+        </div>
+      `
+      : "";
+
+    if (activeView === "informacoes" && activeSection.hasGuide) {
+      bodyHtml = `
+        <div class="section-intro-strip">
+          <h2 class="subpage-title">${escapeHtml(activeSection.label)}</h2>
+          <p class="subpage-desc">${escapeHtml(activeSection.subtitle)}</p>
+        </div>
+        ${subMenuHtml}
+        ${renderBrazilGuideContent(activeSection)}
+      `;
+    } else {
+      const filtered = filterArticles(sectionNews);
+      bodyHtml = `
+        <div class="section-intro-strip">
+          <h2 class="subpage-title">${escapeHtml(activeSection.label)}</h2>
+          <p class="subpage-desc">${escapeHtml(activeSection.subtitle)}</p>
+        </div>
+        ${subMenuHtml}
+        ${sectionNews.length > 1 ? renderCategoryBar(sectionNews) : ""}
+        ${
+          filtered.length
+            ? `<div class="news-grid">${filtered.map((a) => renderNewsCard(a, { showBrazilSection: true })).join("")}</div>`
+            : `<div class="empty-state">Nenhuma notícia nesta seção para o filtro selecionado.</div>`
+        }
+      `;
+    }
+  }
+
+  els.mainContent.innerHTML = `
+    <section class="page-header brazil-header">
+      <div class="breadcrumb">
+        <button type="button" data-go-capa>CAPA</button>
+        <span>/</span>
+        <button type="button" data-go-continent="${escapeHtml(country.continent.id)}">${escapeHtml(country.continent.name)}</button>
+        <span>/</span>
+        ${
+          activeSection
+            ? `<button type="button" data-br-tab="">Brasil</button><span>/</span><span>${escapeHtml(activeSection.label)}</span>`
+            : `<span>Brasil</span>`
+        }
+      </div>
+      <div class="page-title-row">
+        <h1 class="page-title">${escapeHtml(country.flag)} Brasil — Estudo & Notícias</h1>
+      </div>
+      <p class="page-subtitle">Acompanhe os Três Poderes, quem ocupa cada cargo-chave, Porto Alegre e outras cidades brasileiras.</p>
+    </section>
+
+    ${topTabsHtml}
+    ${bodyHtml}
+  `;
+
+  const guideInput = document.getElementById("guideSearchInput");
+  if (guideInput) {
+    guideInput.addEventListener("input", (e) => {
+      const pos = e.target.selectionStart;
+      state.guideSearch = e.target.value;
+      renderBrazilHub(country);
+      const nextInput = document.getElementById("guideSearchInput");
+      if (nextInput) {
+        nextInput.focus();
+        if (pos !== null) nextInput.setSelectionRange(pos, pos);
+      }
+    });
+  }
 }
 
 function renderCountry(countryId) {
   const country = findCountry(countryId);
   if (!country) {
     renderCapa();
+    return;
+  }
+
+  if (country.id === "brasil" && state.brasilInfo) {
+    renderBrazilHub(country);
     return;
   }
 
@@ -463,7 +828,7 @@ function renderCountry(countryId) {
 
     ${
       filtered.length
-        ? `<div class="news-grid">${filtered.map(renderNewsCard).join("")}</div>`
+        ? `<div class="news-grid">${filtered.map((a) => renderNewsCard(a)).join("")}</div>`
         : `<div class="empty-state">Nenhuma notícia encontrada para esse filtro.</div>`
     }
   `;
@@ -486,7 +851,7 @@ function renderSearchResults() {
 
     ${
       matches.length
-        ? `<div class="news-grid">${matches.map(renderNewsCard).join("")}</div>`
+        ? `<div class="news-grid">${matches.map((a) => renderNewsCard(a)).join("")}</div>`
         : `<div class="empty-state">Nenhuma notícia bateu com “${escapeHtml(state.search)}”. Tente outro país ou termo.</div>`
     }
   `;
@@ -503,10 +868,12 @@ function openArticleModal(articleId) {
   if (!article) return;
 
   const country = findCountry(article.countryId);
+  const brLabel = article.brazilSection ? BRAZIL_SECTION_LABELS[article.brazilSection] : "";
   els.modalKicker.innerHTML = `
     <span class="country-chip">${escapeHtml(country?.flag || "")} ${escapeHtml(country?.name || "")}</span>
+    ${brLabel ? `<span class="section-chip">${escapeHtml(brLabel)}</span>` : ""}
+    ${article.city ? `<span class="category-chip">📍 ${escapeHtml(article.city)}</span>` : ""}
     <span class="category-chip ${categoryClass(article.category)}">${escapeHtml(article.category)}</span>
-    <span class="category-chip">${escapeHtml(country?.continent?.name || "")}</span>
   `;
 
   const pointsHtml = article.keyPoints?.length
@@ -639,6 +1006,25 @@ function bindEvents() {
       return;
     }
 
+    const brTab = e.target.closest("[data-br-tab]");
+    if (brTab) {
+      const sec = brTab.dataset.brTab || null;
+      navigateTo("country", "brasil", sec, "noticias");
+      return;
+    }
+
+    const brJump = e.target.closest("[data-br-jump]");
+    if (brJump) {
+      navigateTo("country", "brasil", brJump.dataset.brJump, brJump.dataset.brView || "noticias");
+      return;
+    }
+
+    const brViewSwitch = e.target.closest("[data-br-view-switch]");
+    if (brViewSwitch && state.route.id === "brasil" && state.route.sub) {
+      navigateTo("country", "brasil", state.route.sub, brViewSwitch.dataset.brViewSwitch);
+      return;
+    }
+
     const catBtn = e.target.closest("[data-category]");
     if (catBtn) {
       state.category = catBtn.dataset.category;
@@ -685,6 +1071,8 @@ function bindEvents() {
 
   window.addEventListener("hashchange", () => {
     state.route = parseHash();
+    state.category = "Todas";
+    state.guideSearch = "";
     if (state.route.type === "continent") state.openContinents.add(state.route.id);
     if (state.route.type === "country") {
       const parent = findContinentByCountry(state.route.id);
@@ -706,10 +1094,17 @@ async function bootstrap() {
   state.route = parseHash();
 
   try {
-    const res = await fetch("./data/editions.json");
-    if (!res.ok) throw new Error("Arquivo editions.json não encontrado.");
-    const manifest = await res.json();
+    const [edRes, brRes] = await Promise.all([
+      fetch("./data/editions.json"),
+      fetch("./data/brasil-info.json")
+    ]);
+    if (!edRes.ok) throw new Error("Arquivo editions.json não encontrado.");
+    const manifest = await edRes.json();
     state.editions = manifest.editions || [];
+
+    if (brRes.ok) {
+      state.brasilInfo = await brRes.json();
+    }
 
     els.editionSelect.innerHTML = state.editions
       .map((ed) => `<option value="${escapeHtml(ed.id)}">${escapeHtml(ed.shortLabel)}</option>`)

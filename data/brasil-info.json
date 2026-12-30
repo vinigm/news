@@ -1,0 +1,572 @@
+{
+  "updatedAt": "30/12/2026",
+  "transitionNote": "Dados atualizados em 30/12/2026 — transição entre o 3º e o 4º mandato federal (posse em 1º/01/2027), eleições das Mesas Diretoras do Congresso em 1º/02/2027 e posse estadual no RS em 06/01/2027.",
+  "sections": [
+    {
+      "id": "executivo",
+      "label": "Poder Executivo",
+      "shortLabel": "Executivo",
+      "hasGuide": true,
+      "subtitle": "Presidência da República, Esplanada dos Ministérios, execução do Orçamento e políticas públicas federais.",
+      "guide": {
+        "intro": "O Poder Executivo Federal administra o país, executa o Orçamento da União, conduz a política econômica e diplomática, edita Medidas Provisórias (MPs) e sanciona ou veta leis aprovadas pelo Congresso.",
+        "leadership": [
+          {
+            "role": "Presidente da República",
+            "name": "Luiz Inácio Lula da Silva",
+            "party": "PT",
+            "badge": "4º mandato a partir de 01/01/2027",
+            "details": "Reeleito em outubro de 2026. Chefe de Estado e de Governo; escolhe ministros, indica nomes ao STF e define prioridades orçamentárias."
+          },
+          {
+            "role": "Vice-Presidente da República",
+            "name": "Geraldo Alckmin",
+            "party": "PSB",
+            "badge": "Reeleito · Também anunciado para Segurança Pública",
+            "details": "Substitui o presidente em ausências e atua na articulação política e econômica; escolhido para chefiar a nova pasta de Segurança Pública em 2027."
+          }
+        ],
+        "groups": [
+          {
+            "title": "Núcleo Político e Palácio do Planalto",
+            "items": [
+              {
+                "office": "Casa Civil",
+                "name": "Camilo Santana",
+                "status": "Anunciado 2027 (transição de Rui Costa)",
+                "party": "PT",
+                "roleDesc": "Coordena os demais ministérios, o PAC e a agenda prioritária do presidente."
+              },
+              {
+                "office": "Secretaria-Geral da Presidência",
+                "name": "Guilherme Boulos",
+                "status": "Confirmado 2027",
+                "party": "PSOL/PT",
+                "roleDesc": "Diálogo direto do Planalto com movimentos sociais e sociedade civil."
+              },
+              {
+                "office": "Secretaria de Comunicação Social (Secom)",
+                "name": "Reginaldo Lopes",
+                "status": "Confirmado 2027",
+                "party": "PT",
+                "roleDesc": "Comunicação institucional, campanhas públicas e relacionamento com a imprensa."
+              },
+              {
+                "office": "Projetos Estratégicos para Desenvolvimento e Soberania",
+                "name": "Miriam Belchior",
+                "status": "Nova pasta · Confirmada 2027",
+                "party": "Técnica/PT",
+                "roleDesc": "Acompanhamento de grandes projetos estruturantes e investimentos estratégicos."
+              },
+              {
+                "office": "Advocacia-Geral da União (AGU)",
+                "name": "Jorge Messias",
+                "status": "Confirmado 2027",
+                "party": "Carreira AGU",
+                "roleDesc": "Representa judicialmente a União e dá pareceres jurídicos ao governo (status de ministério)."
+              },
+              {
+                "office": "Controladoria-Geral da União (CGU)",
+                "name": "Vinicius Carvalho",
+                "status": "Confirmado 2027",
+                "party": "Técnico",
+                "roleDesc": "Auditoria interna, transparência pública, combate à corrupção e acordos de leniência."
+              }
+            ]
+          },
+          {
+            "title": "Economia, Infraestrutura e Desenvolvimento",
+            "items": [
+              {
+                "office": "Fazenda",
+                "name": "Luiz Carlos Trabuco",
+                "status": "Anunciado 2027 (transição de Dario Durigan)",
+                "party": "Independente",
+                "roleDesc": "Arrecadação, Receita Federal, Tesouro Nacional, política fiscal, dívida pública e Reforma Tributária."
+              },
+              {
+                "office": "Planejamento e Orçamento",
+                "name": "Bruno Moretti",
+                "status": "Titular / articulado 2027",
+                "party": "Técnico",
+                "roleDesc": "Elabora o Orçamento da União (LDO/LOA), metas fiscais e revisão de gastos (autor do Plano Moretti)."
+              },
+              {
+                "office": "Minas e Energia",
+                "name": "Rui Costa",
+                "status": "Anunciado 2027",
+                "party": "PT",
+                "roleDesc": "Política energética, setor elétrico, petróleo (Petrobras) e mineração."
+              },
+              {
+                "office": "Cidades",
+                "name": "Gilberto Kassab",
+                "status": "Confirmado 2027",
+                "party": "PSD",
+                "roleDesc": "Habitação (Minha Casa, Minha Vida), saneamento básico e mobilidade urbana."
+              },
+              {
+                "office": "Gestão e Inovação em Serviços Públicos",
+                "name": "Esther Dweck",
+                "status": "Confirmada 2027",
+                "party": "Técnica",
+                "roleDesc": "Concursos públicos, carreiras federais, compras governamentais e governo digital."
+              },
+              {
+                "office": "Trabalho e Emprego",
+                "name": "Luiz Marinho",
+                "status": "Confirmado 2027",
+                "party": "PT",
+                "roleDesc": "Políticas de emprego, salário mínimo, fiscalização trabalhista e transição da escala 6x1."
+              }
+            ]
+          },
+          {
+            "title": "Justiça, Segurança, Defesa e Diplomacia",
+            "items": [
+              {
+                "office": "Segurança Pública",
+                "name": "Geraldo Alckmin",
+                "status": "Nova pasta · Confirmado 2027",
+                "party": "PSB",
+                "roleDesc": "Pasta desmembrada da Justiça para coordenar forças federais e integração com estados contra o crime organizado."
+              },
+              {
+                "office": "Justiça",
+                "name": "Marco Aurélio de Carvalho",
+                "status": "Anunciado 2027 (transição de Wellington César)",
+                "party": "Jurista",
+                "roleDesc": "Política judiciária, defesa do consumidor, migrações e articulação jurídica do Executivo."
+              },
+              {
+                "office": "Defesa",
+                "name": "Márcio Elias Rosa",
+                "status": "Indicado 2027 (transição de José Múcio)",
+                "party": "Técnico",
+                "roleDesc": "Coordena Exército, Marinha e Aeronáutica, fronteiras e indústria nacional de defesa."
+              },
+              {
+                "office": "Relações Exteriores (Itamaraty)",
+                "name": "Audo Araújo Faleiro",
+                "status": "Indicado 2027 (transição de Mauro Vieira)",
+                "party": "Diplomata",
+                "roleDesc": "Política externa brasileira, acordos comerciais (Mercosul, UE) e rede de embaixadas."
+              }
+            ]
+          },
+          {
+            "title": "Área Social, Saúde, Educação e Meio Ambiente",
+            "items": [
+              {
+                "office": "Saúde",
+                "name": "Alexandre Padilha",
+                "status": "Confirmado 2027",
+                "party": "PT",
+                "roleDesc": "SUS, vacinação, Farmácia Popular, vigilância sanitária (Anvisa) e emergências de saúde."
+              },
+              {
+                "office": "Educação",
+                "name": "Leonardo Barchini (atual) / Rafael Fonteles (cotado 2027)",
+                "status": "Em definição para 2027",
+                "party": "PT",
+                "roleDesc": "Universidades federais, Enem, Fundeb, educação básica e programas estudantis."
+              },
+              {
+                "office": "Desenvolvimento Social e Combate à Fome",
+                "name": "Gleisi Hoffmann",
+                "status": "Confirmada 2027",
+                "party": "PT",
+                "roleDesc": "Bolsa Família, Cadastro Único (CadÚnico), segurança alimentar e assistência social."
+              },
+              {
+                "office": "Meio Ambiente e Mudança do Clima",
+                "name": "Jorge Viana",
+                "status": "Cotado/articulado 2027",
+                "party": "PT",
+                "roleDesc": "Combate ao desmatamento, Ibama, ICMBio e metas climáticas internacionais."
+              },
+              {
+                "office": "Cultura",
+                "name": "Margareth Menezes",
+                "status": "Confirmada 2027",
+                "party": "Independente",
+                "roleDesc": "Lei Rouanet, Política Nacional Aldir Blanc, patrimônio histórico e audiovisual."
+              },
+              {
+                "office": "Mulheres",
+                "name": "Fátima Bezerra",
+                "status": "Confirmada 2027",
+                "party": "PT",
+                "roleDesc": "Políticas de proteção contra violência de gênero, igualdade salarial e autonomia econômica."
+              },
+              {
+                "office": "Igualdade Racial",
+                "name": "Jack Rocha",
+                "status": "Confirmada 2027",
+                "party": "PT",
+                "roleDesc": "Ações afirmativas, cotas, comunidades quilombolas e enfrentamento ao racismo."
+              },
+              {
+                "office": "Direitos e Proteção à Pessoa Idosa",
+                "name": "Benedita da Silva",
+                "status": "Nova pasta · Confirmada 2027",
+                "party": "PT",
+                "roleDesc": "Políticas dedicadas ao envelhecimento populacional, proteção social e cuidados."
+              }
+            ]
+          }
+        ],
+        "concepts": [
+          {
+            "term": "Medida Provisória (MP)",
+            "desc": "Norma com força de lei editada pelo presidente em casos de urgência. Vale imediatamente, mas perde validade se o Congresso não aprovar em até 120 dias."
+          },
+          {
+            "term": "Sanção e Veto",
+            "desc": "Após o Congresso aprovar um projeto de lei, o presidente pode sancionar (transformar em lei) ou vetar total ou parcialmente — veto que o Congresso pode derrubar."
+          },
+          {
+            "term": "LDO e LOA (Orçamento)",
+            "desc": "O Executivo envia as leis orçamentárias: a LDO fixa metas fiscais e prioridades; a LOA detalha exatamente quanto dinheiro vai para cada ministério e obra."
+          },
+          {
+            "term": "Esplanada de 41 pastas",
+            "desc": "A reforma para o 4º mandato prevê cerca de 41 órgãos com status ministerial (incluindo novas pastas como Segurança Pública e Pessoa Idosa); os demais titulares serão anunciados nos primeiros dias de janeiro de 2027."
+          }
+        ]
+      }
+    },
+    {
+      "id": "legislativo",
+      "label": "Poder Legislativo",
+      "shortLabel": "Legislativo",
+      "hasGuide": true,
+      "subtitle": "Câmara dos Deputados, Senado Federal, votações, emendas parlamentares e Tribunal de Contas da União.",
+      "guide": {
+        "intro": "O Poder Legislativo Federal é exercido pelo Congresso Nacional, em modelo bicameral: a Câmara dos Deputados (representa a população) e o Senado Federal (representa os estados e o DF). Ele cria leis, aprova o Orçamento, fiscaliza o Executivo e sabatina autoridades.",
+        "leadership": [
+          {
+            "role": "Presidente da Câmara dos Deputados",
+            "name": "Hugo Motta",
+            "party": "Republicanos-PB",
+            "badge": "Mandato atual · Eleição da nova Mesa em 01/02/2027",
+            "details": "Define o que vai a votação no plenário dos 513 deputados, escolhe relatores de grandes projetos (como Cláudio Cajado no ajuste fiscal) e é o 2º na linha sucessória presidencial."
+          },
+          {
+            "role": "Presidente do Senado e do Congresso Nacional",
+            "name": "Davi Alcolumbre",
+            "party": "União Brasil-AP",
+            "badge": "Mandato atual · Eleição da nova Mesa em 01/02/2027",
+            "details": "Comanda os 81 senadores, conduz sessões conjuntas do Congresso (vetos e Orçamento), promulga leis após derrubada de veto e preside sabatinas para o STF, PGR e Banco Central."
+          },
+          {
+            "role": "Presidente do Tribunal de Contas da União (TCU)",
+            "name": "Jorge Oliveira",
+            "party": "Vice: Antonio Anastasia",
+            "badge": "Mandato 2027 (empossado em dez/2026)",
+            "details": "Órgão auxiliar do Legislativo que audita contas públicas, contratos, obras federais e o cumprimento das metas fiscais pelo governo."
+          }
+        ],
+        "groups": [
+          {
+            "title": "Estrutura das Casas e Nomes-Chave",
+            "items": [
+              {
+                "office": "Câmara dos Deputados",
+                "name": "513 deputados federais",
+                "status": "Mandato de 4 anos",
+                "party": "Proporcional à população",
+                "roleDesc": "Inicia a maioria dos projetos enviados pelo Executivo e tem peso decisivo em pautas econômicas, tributárias e abertura de impeachment."
+              },
+              {
+                "office": "Senado Federal",
+                "name": "81 senadores",
+                "status": "Mandato de 8 anos",
+                "party": "3 por estado + DF",
+                "roleDesc": "Revisa leis da Câmara, aprova nomes para o STF, PGR, TCU e diretoria do Banco Central, além de autorizar empréstimos externos."
+              },
+              {
+                "office": "Relatoria Econômica (destaque recente)",
+                "name": "Cláudio Cajado",
+                "status": "Relator do PL do Ajuste Fiscal",
+                "party": "PP-BA",
+                "roleDesc": "Exemplo do poder de um relator: costura acordos entre bancadas e altera o texto do governo antes de ir a plenário."
+              },
+              {
+                "office": "Eleições das Mesas Diretoras",
+                "name": "1º de fevereiro de 2027",
+                "status": "Marco político-chave",
+                "party": "Câmara e Senado",
+                "roleDesc": "Início da nova legislatura (eleita em out/2026), definindo quem controlará a pauta do Congresso em 2027–2028."
+              }
+            ]
+          }
+        ],
+        "concepts": [
+          {
+            "term": "PL (Projeto de Lei) vs. PLP",
+            "desc": "PL comum exige maioria simples dos presentes. PLP (Lei Complementar, como a Reforma Tributária ou o Plano Moretti) exige maioria absoluta: 257 deputados e 41 senadores."
+          },
+          {
+            "term": "PEC (Proposta de Emenda à Constituição)",
+            "desc": "Altera a Constituição (como a PEC do Ajuste Fiscal). Precisa de 3/5 dos votos em dois turnos na Câmara (308 votos) e dois turnos no Senado (49 votos). Não passa por sanção nem veto do presidente."
+          },
+          {
+            "term": "Emendas Parlamentares",
+            "desc": "Fatia do Orçamento federal direcionada por deputados e senadores para obras e prefeituras em suas bases. Hoje é um dos maiores pontos de atrito fiscal entre Planalto e Congresso."
+          },
+          {
+            "term": "Derrubada de Veto",
+            "desc": "Quando o presidente veta uma lei, Câmara e Senado se reúnem em sessão conjunta. Se maioria absoluta de ambas as Casas rejeitar o veto, a lei entra em vigor mesmo contra o governo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "judiciario",
+      "label": "Poder Judiciário",
+      "shortLabel": "Judiciário",
+      "hasGuide": true,
+      "subtitle": "STF, STJ, TSE, TST, CNJ, Procuradoria-Geral da República e decisões de impacto institucional.",
+      "guide": {
+        "intro": "O Poder Judiciário interpreta as leis, guarda a Constituição Federal e julga disputas entre cidadãos, empresas e o próprio Estado. A cúpula reúne o STF e os Tribunais Superiores, atuando lado a lado com o Ministério Público (PGR), que é independente e funciona como fiscal da lei e titular da acusação.",
+        "leadership": [
+          {
+            "role": "Presidente do STF e do CNJ",
+            "name": "Edson Fachin",
+            "party": "Indicado por Dilma Rousseff (2015)",
+            "badge": "STF com 10 ministros + 1 vaga aberta",
+            "details": "Define a pauta do plenário do Supremo, representa o Judiciário brasileiro e preside o Conselho Nacional de Justiça (CNJ)."
+          },
+          {
+            "role": "Vice-Presidente do STF",
+            "name": "Alexandre de Moraes",
+            "party": "Indicado por Michel Temer (2017)",
+            "badge": "Vice-Presidência do STF",
+            "details": "Substitui o presidente do STF em ausências e atua como relator de inquéritos de grande repercussão institucional."
+          },
+          {
+            "role": "Procurador-Geral da República (PGR)",
+            "name": "Paulo Gonet",
+            "party": "Chefe do Ministério Público Federal",
+            "badge": "Função essencial à Justiça (fora do Judiciário)",
+            "details": "Não é juiz — é quem acusa autoridades com foro no STF, opina em ações constitucionais e supervisiona a atuação do MPF na Suprema Corte."
+          }
+        ],
+        "groups": [
+          {
+            "title": "Composição do Supremo Tribunal Federal (STF — 11 cadeiras)",
+            "items": [
+              {
+                "office": "Presidente do STF",
+                "name": "Edson Fachin",
+                "status": "Posse em 2015",
+                "party": "Indicado por Dilma",
+                "roleDesc": "Comanda o plenário do STF e preside o Conselho Nacional de Justiça (CNJ)."
+              },
+              {
+                "office": "Vice-Presidente do STF",
+                "name": "Alexandre de Moraes",
+                "status": "Posse em 2017",
+                "party": "Indicado por Temer",
+                "roleDesc": "Vice-presidente da Corte; ex-presidente do TSE e relator de casos criminais e constitucionais."
+              },
+              {
+                "office": "Decano do STF",
+                "name": "Gilmar Mendes",
+                "status": "Posse em 2002",
+                "party": "Indicado por FHC",
+                "roleDesc": "Ministro mais antigo em exercício na Corte (decano); grande peso em direito constitucional e penal."
+              },
+              {
+                "office": "Ministra do STF",
+                "name": "Cármen Lúcia",
+                "status": "Posse em 2006",
+                "party": "Indicada por Lula",
+                "roleDesc": "Ex-presidente do STF e do TSE; referência em temas de liberdade de expressão e direitos fundamentais."
+              },
+              {
+                "office": "Ministro do STF",
+                "name": "Dias Toffoli",
+                "status": "Posse em 2009",
+                "party": "Indicado por Lula",
+                "roleDesc": "Ex-presidente do STF e ex-AGU; atua em processos tributários, penais e econômicos."
+              },
+              {
+                "office": "Ministro do STF",
+                "name": "Luiz Fux",
+                "status": "Posse em 2011",
+                "party": "Indicado por Dilma",
+                "roleDesc": "Ex-presidente do STF; especialista em processo civil e temas econômicos e regulatórios."
+              },
+              {
+                "office": "Ministro do STF · Presidente do TSE",
+                "name": "Kassio Nunes Marques",
+                "status": "Posse em 2020",
+                "party": "Indicado por Bolsonaro",
+                "roleDesc": "Preside o Tribunal Superior Eleitoral (TSE), responsável pela condução e diplomação das eleições de 2026."
+              },
+              {
+                "office": "Ministro do STF · Vice do TSE",
+                "name": "André Mendonça",
+                "status": "Posse em 2021",
+                "party": "Indicado por Bolsonaro",
+                "roleDesc": "Ex-AGU e ex-ministro da Justiça; vice-presidente do TSE e alvo de disputa recente da PGR sobre relatoria do Caso Master."
+              },
+              {
+                "office": "Ministro do STF",
+                "name": "Cristiano Zanin",
+                "status": "Posse em 2023",
+                "party": "Indicado por Lula",
+                "roleDesc": "Ex-advogado criminalista e cível; atua na Primeira Turma do STF."
+              },
+              {
+                "office": "Ministro do STF",
+                "name": "Flávio Dino",
+                "status": "Posse em 2024",
+                "party": "Indicado por Lula",
+                "roleDesc": "Ex-juiz federal, ex-governador e ex-ministro da Justiça; relator de ações sobre transparência de emendas parlamentares."
+              },
+              {
+                "office": "11ª Cadeira (Vaga em aberto)",
+                "name": "Vacância desde out/2025",
+                "status": "Saída antecipada de Luís Roberto Barroso",
+                "party": "Aguardando indicação/posse",
+                "roleDesc": "O STF opera temporariamente com 10 ministros até a nomeação, sabatina no Senado e posse do substituto."
+              }
+            ]
+          },
+          {
+            "title": "Outros Tribunais Superiores e Órgãos de Cúpula",
+            "items": [
+              {
+                "office": "STJ — Superior Tribunal de Justiça",
+                "name": "Luis Felipe Salomão",
+                "status": "Presidente (biênio 2026–2028)",
+                "party": "33 ministros",
+                "roleDesc": "Última instância para interpretar leis federais comuns (Código Civil, Penal, Tributário, Consumidor). Fica abaixo do STF apenas em matéria constitucional."
+              },
+              {
+                "office": "TSE — Tribunal Superior Eleitoral",
+                "name": "Kassio Nunes Marques",
+                "status": "Presidente · Vice: André Mendonça",
+                "party": "7 ministros (STF, STJ e juristas)",
+                "roleDesc": "Organiza as eleições, gerencia urnas, julga registros de candidatura, prestação de contas e diploma eleitos."
+              },
+              {
+                "office": "TST — Tribunal Superior do Trabalho",
+                "name": "Luiz Philippe Vieira de Mello Filho",
+                "status": "Presidente (biênio 2025–2027)",
+                "party": "27 ministros",
+                "roleDesc": "Última instância da Justiça do Trabalho; uniformiza interpretações da CLT e dissídios trabalhistas."
+              },
+              {
+                "office": "CNJ — Conselho Nacional de Justiça",
+                "name": "Edson Fachin",
+                "status": "Presidido pelo presidente do STF",
+                "party": "15 conselheiros",
+                "roleDesc": "Órgão de controle administrativo e disciplinar do Judiciário — fiscaliza juízes, metas de produtividade e regras salariais."
+              }
+            ]
+          }
+        ],
+        "concepts": [
+          {
+            "term": "Decisão Monocrática vs. Colegiada",
+            "desc": "Decisão monocrática é tomada por um único ministro (respondeu por ~80% das decisões do STF em 2026). Colegiada é votada em Turma (5 ministros) ou no Plenário completo."
+          },
+          {
+            "term": "Relator e Sorteio",
+            "desc": "Todo processo no STF é sorteado a um ministro relator, que conduz investigações, decide liminares e leva o voto inicial ao plenário."
+          },
+          {
+            "term": "STF vs. STJ (qual a diferença?)",
+            "desc": "O STF julga o que envolve a Constituição Federal (direitos fundamentais, conflitos entre Poderes, foro de autoridades). O STJ julga a interpretação de leis federais infraconstitucionais."
+          },
+          {
+            "term": "Penduricalhos e Teto Constitucional",
+            "desc": "O salário de um ministro do STF é o teto constitucional do funcionalismo, mas verbas indenizatórias ('penduricalhos') frequentemente elevam remunerações acima do teto — tema central no debate fiscal."
+          }
+        ]
+      }
+    },
+    {
+      "id": "porto-alegre",
+      "label": "Porto Alegre",
+      "shortLabel": "Porto Alegre",
+      "hasGuide": true,
+      "subtitle": "Cobertura local da capital gaúcha, Região Metropolitana e transição do Governo do Rio Grande do Sul.",
+      "guide": {
+        "intro": "Acompanhamento prático do poder público que impacta diretamente quem vive em Porto Alegre: a gestão municipal no Paço Municipal, o serviço urbano/clima e a transição do governo estadual no Palácio Piratini.",
+        "leadership": [
+          {
+            "role": "Prefeito de Porto Alegre",
+            "name": "Sebastião Melo",
+            "party": "MDB",
+            "badge": "Mandato 2025–2028 · Vice: Betina Worm",
+            "details": "Reeleito em 2024; comanda serviços municipais (EPTC, DMAE, saúde básica, educação infantil) e obras de drenagem e proteção contra cheias."
+          },
+          {
+            "role": "Governador Eleito do Rio Grande do Sul",
+            "name": "Luciano Zucco",
+            "party": "PL",
+            "badge": "Eleito no 1º turno (58,05%) · Posse em 06/01/2027",
+            "details": "Ex-deputado federal eleito com mais de 3,5 milhões de votos, tendo Silvana Covatti (PP) como vice; assume no Palácio Piratini sucedendo Eduardo Leite (PSD)."
+          },
+          {
+            "role": "Governador em Exercício (até a transmissão)",
+            "name": "Eduardo Leite",
+            "party": "PSD",
+            "badge": "Transmissão de cargo marcada para 06/01/2027",
+            "details": "Conduz o encerramento do mandato estadual e a passagem das secretarias à equipe de transição no Salão Negrinho do Pastoreio."
+          }
+        ],
+        "groups": [
+          {
+            "title": "Frentes Principais para Acompanhar em Porto Alegre e RS",
+            "items": [
+              {
+                "office": "Proteção contra Cheias e Drenagem",
+                "name": "DMAE / Prefeitura e Estado",
+                "status": "Prioridade estrutural",
+                "party": "Infraestrutura",
+                "roleDesc": "Manutenção e modernização de casas de bombas, diques, comportas do Guaíba e resposta a temporais severos."
+              },
+              {
+                "office": "Mobilidade e Trânsito",
+                "name": "EPTC",
+                "status": "Operação diária e eventos",
+                "party": "Prefeitura de POA",
+                "roleDesc": "Transporte coletivo, corredores de ônibus, bloqueios viários (como na Orla/Parque Harmonia) e segurança no trânsito."
+              },
+              {
+                "office": "Transição Estadual no Piratini",
+                "name": "Governo do RS 2027–2030",
+                "status": "Posse em 06/01/2027",
+                "party": "Segurança, Finanças e Estradas",
+                "roleDesc": "Nova composição de secretarias, segurança pública estadual, concessões rodoviárias e equilíbrio fiscal do estado."
+              }
+            ]
+          }
+        ],
+        "concepts": [
+          {
+            "term": "O que é da Prefeitura vs. Governo do Estado?",
+            "desc": "Prefeitura (Sebastião Melo) cuida de ruas, ônibus municipais (EPTC), água/drenagem (DMAE), postos de saúde e creches. Estado (Palácio Piratini) cuida de Brigada Militar, Polícia Civil, rodovias estaduais, ensino médio e ICMS."
+          },
+          {
+            "term": "Alertas do Inmet e Defesa Civil",
+            "desc": "Amarelo = perigo potencial; Laranja = perigo (chuvas intensas, ventos 60–100 km/h e granizo); Vermelho = grande perigo com risco alto de alagamentos e danos estruturais."
+          }
+        ]
+      }
+    },
+    {
+      "id": "outras-cidades",
+      "label": "Outras Cidades",
+      "shortLabel": "Outras Cidades",
+      "hasGuide": false,
+      "subtitle": "Destaques relevantes em outras capitais e estados brasileiros (Rio de Janeiro, São Paulo, Minas Gerais, Bahia e mais)."
+    }
+  ]
+}

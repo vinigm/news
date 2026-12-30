@@ -109,6 +109,7 @@
     {
       "id": "br-lei-reciprocidade-ue",
       "countryId": "brasil",
+      "brazilSection": "executivo",
       "category": "Economia",
       "featured": true,
       "date": "30/12/2026",
@@ -121,6 +122,287 @@
         "A ativação da lei abre caminho para contramedidas tarifárias ou regulatórias contra produtos europeus."
       ],
       "whyItMatters": "Marca uma postura comercial mais dura de Brasília diante do protecionismo agrícola europeu às vésperas da entrada em 2027."
+    },
+    {
+      "id": "br-exec-esplanada-2027",
+      "countryId": "brasil",
+      "brazilSection": "executivo",
+      "category": "Política",
+      "featured": true,
+      "date": "29–30/12/2026",
+      "source": "Poder360 / EBC / Fundação Perseu Abramo",
+      "title": "Lula avança na montagem da Esplanada de 2027 com Trabuco, Camilo e Alckmin na Segurança Pública",
+      "summary": "Às vésperas da posse do quarto mandato, o Planalto confirmou cerca de metade do primeiro escalão de uma estrutura projetada para 41 pastas, incluindo o desmembramento da Segurança Pública e a entrada de Luiz Carlos Trabuco na Fazenda.",
+      "keyPoints": [
+        "Camilo Santana assumirá a Casa Civil, Rui Costa vai para Minas e Energia e Gleisi Hoffmann assume o Desenvolvimento Social.",
+        "Geraldo Alckmin acumulará a Vice-Presidência com a nova pasta da Segurança Pública, enquanto Marco Aurélio de Carvalho assume a Justiça.",
+        "Os nomes restantes das 41 pastas devem ser oficializados na virada do ano e nos primeiros dias de janeiro de 2027."
+      ],
+      "whyItMatters": "Combina sinalização pró-mercado na Fazenda (Trabuco) com acomodação de lideranças petistas e do Centrão (como Kassab em Cidades) para tentar sustentar a governabilidade."
+    },
+    {
+      "id": "br-divida-bruta-pib",
+      "countryId": "brasil",
+      "brazilSection": "executivo",
+      "category": "Economia",
+      "featured": true,
+      "date": "30/12/2026",
+      "source": "Banco Central / UOL",
+      "title": "Dívida Bruta do Brasil sobe para 83,6% do PIB em novembro, informa Banco Central",
+      "summary": "O indicador avançou 0,3 ponto percentual frente a outubro (83,3%), refletindo o peso dos juros nominais elevados e mantendo o ajuste fiscal no centro das atenções para 2027.",
+      "keyPoints": [
+        "A taxa Selic mantida em patamar elevado segue como o maior fator de pressão sobre a trajetória da dívida.",
+        "O dado fecha o ano logo após a aprovação da PEC do Ajuste Fiscal e às vésperas da posse de Luiz Carlos Trabuco na Fazenda."
+      ],
+      "whyItMatters": "Confirma por que o equilíbrio fiscal e a recuperação da confiança do mercado serão a pauta número um no início do quarto mandato de Lula."
+    },
+    {
+      "id": "br-ibovespa-ultimo-pregao",
+      "countryId": "brasil",
+      "brazilSection": "executivo",
+      "category": "Economia",
+      "date": "30/12/2026",
+      "source": "CNN Brasil",
+      "title": "Ibovespa encerra último pregão de 2026 no azul, mas longe das máximas do semestre",
+      "summary": "A bolsa brasileira fecha o ano com ganho moderado em torno de 4% nos últimos meses, limitada pelos juros altos no Brasil e nos EUA e pela cautela fiscal.",
+      "keyPoints": [
+        "O apetite por risco foi contido ao longo do segundo semestre pelo nível da Selic e pelos rendimentos altos dos títulos americanos.",
+        "Investidores entram em 2027 atentos à transição na Fazenda e ao início operacional da Reforma Tributária."
+      ],
+      "whyItMatters": "Resume o humor cauteloso da Faria Lima na virada do ano: sem euforia, mas aguardando execução concreta das medidas fiscais."
+    },
+    {
+      "id": "br-alerta-diplomatico-cuba",
+      "countryId": "brasil",
+      "brazilSection": "executivo",
+      "category": "Geopolítica",
+      "date": "30/12/2026",
+      "source": "Itamaraty / Governo do Canadá",
+      "title": "Planalto entra em alerta e coordena resposta com Canadá e México após bombardeios em Cuba",
+      "summary": "A diplomacia brasileira articulou uma nota trilateral cobrando respeito à soberania cubana e avalia impactos políticos e econômicos de uma escalada militar dos EUA no Caribe.",
+      "keyPoints": [
+        "Brasília evitou isolamento ao construir o posicionamento em conjunto com Canadá e México.",
+        "O comunicado reforça a Carta da ONU e pede abertura para soluções diplomáticas e assistência humanitária."
+      ],
+      "whyItMatters": "Posiciona o Brasil como articulador de uma frente moderada continental diante da política externa mais agressiva de Washington."
+    },
+    {
+      "id": "br-leg-primeiro-emprego",
+      "countryId": "brasil",
+      "brazilSection": "legislativo",
+      "category": "Economia",
+      "date": "28/12/2026",
+      "source": "Agência Senado",
+      "title": "Alcolumbre promulga Lei do Contrato de Primeiro Emprego após Congresso derrubar veto de Lula",
+      "summary": "A Lei nº 15.601/2026 cria uma modalidade contratual voltada a jovens de 18 a 29 anos com incentivos trabalhistas e previdenciários para empresas contratantes.",
+      "keyPoints": [
+        "O texto teve origem no PL 5.228/2019 e voltou à vigência depois que Câmara e Senado derrubaram o veto presidencial em dezembro.",
+        "A promulgação direta pelo presidente do Senado ilustra o peso e a autonomia do Congresso frente ao Planalto."
+      ],
+      "whyItMatters": "Mexe diretamente nas regras de entrada de jovens no mercado formal e mostra que o Executivo segue enfrentando derrotas em vetos no Legislativo."
+    },
+    {
+      "id": "br-leg-auxilio-moradia-ia",
+      "countryId": "brasil",
+      "brazilSection": "legislativo",
+      "category": "Política",
+      "date": "29/12/2026",
+      "source": "UOL / EBC",
+      "title": "Senado reajusta auxílio-moradia em cerca de 90% e libera 'cotão' para gastos com IA e nuvem",
+      "summary": "Atos assinados por Davi Alcolumbre corrigiram o auxílio-moradia dos senadores pela inflação desde 2015 (projetando cerca de R$ 10,5 mil a partir de fevereiro) e atualizaram a cota parlamentar.",
+      "keyPoints": [
+        "A cota parlamentar passou a autorizar o custeio de ferramentas de inteligência artificial e serviços de computação em nuvem nos gabinetes.",
+        "O reajuste provocou forte debate público por ocorrer na mesma reta final em que o Congresso discutiu cortes de gastos na PEC do Ajuste Fiscal."
+      ],
+      "whyItMatters": "Alimenta a cobrança social por contenção de privilégios e despesas administrativas dentro do próprio Legislativo."
+    },
+    {
+      "id": "br-leg-corrida-mesas-2027",
+      "countryId": "brasil",
+      "brazilSection": "legislativo",
+      "category": "Política",
+      "date": "29–30/12/2026",
+      "source": "Estadão / Brasil de Fato / UOL",
+      "title": "Hugo Motta e Davi Alcolumbre aceleram articulações para eleições das Mesas Diretoras em fevereiro",
+      "summary": "Os presidentes da Câmara e do Senado costuram apoios para o pleito de 1º de fevereiro de 2027, em meio a uma composição parlamentar mais à direita e à abertura de inquérito no STF envolvendo Hugo Motta.",
+      "keyPoints": [
+        "Na Câmara, a autorização de inquérito no STF ligado a desdobramentos financeiros (Operação Compliance Zero) passou a influenciar os bastidores da disputa.",
+        "Quem comandar Câmara e Senado em 2027–2028 definirá o ritmo das reformas econômicas, tributárias e das emendas parlamentares no 4º mandato de Lula."
+      ],
+      "whyItMatters": "A eleição das Mesas Diretoras é o primeiro grande termômetro de força política da nova legislatura."
+    },
+    {
+      "id": "br-leg-motta-cuba",
+      "countryId": "brasil",
+      "brazilSection": "legislativo",
+      "category": "Geopolítica",
+      "date": "29/12/2026",
+      "source": "UOL",
+      "title": "Hugo Motta condena ataques militares dos EUA a Cuba e se alinha à posição do Itamaraty",
+      "summary": "O presidente da Câmara classificou os bombardeios americanos em Havana como 'injustificados e condenáveis' por violarem a Carta da ONU e o direito internacional.",
+      "keyPoints": [
+        "O gesto deu respaldo institucional do Legislativo à nota diplomática assinada por Brasil, Canadá e México.",
+        "Mostra convergência pontual entre Executivo e presidência da Câmara em defesa do princípio de não intervenção."
+      ],
+      "whyItMatters": "Sinaliza unidade institucional brasileira diante de uma crise militar no continente americano."
+    },
+    {
+      "id": "br-jud-pgr-caso-master",
+      "countryId": "brasil",
+      "brazilSection": "judiciario",
+      "category": "Política",
+      "featured": true,
+      "date": "24–30/12/2026",
+      "source": "EBC / Migalhas",
+      "title": "PGR Paulo Gonet pede que Fachin reassuma o Caso Banco Master e afaste André Mendonça da relatoria",
+      "summary": "Em pedido cautelar protocolado no recesso, o procurador-geral da República solicitou que o presidente do STF retome a supervisão das investigações (incluindo a Operação Compliance Zero) ou faça novo sorteio.",
+      "keyPoints": [
+        "Gonet argumentou que a medida busca evitar riscos de nulidade processual diante de questionamentos sobre imparcialidade e decisões tomadas no recesso.",
+        "A PGR pediu que, em caso de novo sorteio, sejam excluídos ministros citados em relatórios da Polícia Federal."
+      ],
+      "whyItMatters": "O Caso Master envolve figuras políticas de alto escalão e coloca sob teste a governança interna e a imparcialidade das relatorias no STF."
+    },
+    {
+      "id": "br-jud-stf-monocraticas",
+      "countryId": "brasil",
+      "brazilSection": "judiciario",
+      "category": "Política",
+      "date": "28–30/12/2026",
+      "source": "CNN Brasil / MPF",
+      "title": "Balanço de 2026 aponta ~80% de decisões monocráticas no STF e reacende pressão por colegialidade",
+      "summary": "Após encerrar o ano judiciário em 18 de dezembro em um período descrito por Edson Fachin como de 'asperezas', dados de fim de ano reforçaram críticas ao peso das decisões individuais no Supremo.",
+      "keyPoints": [
+        "O STF encerra 2026 funcionando com 10 ministros enquanto aguarda o preenchimento da cadeira deixada por Luís Roberto Barroso.",
+        "No mesmo balanço, a PGR destacou cerca de 60 mil manifestações no Supremo em 2026 e acordos com expectativa de recuperar mais de R$ 15 bilhões."
+      ],
+      "whyItMatters": "O poder das decisões individuais de ministros do STF é um dos maiores pontos de fricção entre Judiciário e Congresso Nacional."
+    },
+    {
+      "id": "br-jud-tse-stj-balanco",
+      "countryId": "brasil",
+      "brazilSection": "judiciario",
+      "category": "Política",
+      "date": "28/12/2026",
+      "source": "TSE / STJ",
+      "title": "TSE conclui diplomação das eleições de 2026 e STJ encerra ano sob gestão Luis Felipe Salomão",
+      "summary": "Sob a presidência de Kassio Nunes Marques, a Justiça Eleitoral encerrou o ciclo oficial do pleito geral com a diplomação dos eleitos; no STJ, a nova gestão (2026–2028) avançou em filtros de relevância.",
+      "keyPoints": [
+        "A diplomação no TSE habilita formalmente Lula, Alckmin e governadores eleitos para a posse de janeiro de 2027.",
+        "No Tribunal Superior do Trabalho (TST) e no TCU, novas agendas regulatórias e fiscais entram em operação já na primeira semana de janeiro."
+      ],
+      "whyItMatters": "Fecha o ciclo jurídico das eleições de 2026 e prepara a pauta dos tribunais superiores para 2027."
+    },
+    {
+      "id": "br-poa-alerta-temporais",
+      "countryId": "brasil",
+      "brazilSection": "porto-alegre",
+      "city": "Porto Alegre",
+      "category": "Clima",
+      "date": "30/12/2026",
+      "source": "Prefeitura de POA / Defesa Civil / Inmet",
+      "title": "Porto Alegre e Região Metropolitana ficam sob alerta laranja para temporais, ventos de 70 km/h e granizo",
+      "summary": "Calor abafado entre 28°C e 32°C combinado à aproximação de frente fria ligada a um ciclone no RS levou Inmet e Defesa Civil a emitir alertas de chuva intensa e rajadas fortes até a virada.",
+      "keyPoints": [
+        "Há risco de acumulados expressivos de chuva em curto período, descargas elétricas e queda pontual de granizo.",
+        "Órgãos da prefeitura atuam em regime de plantão para emergências urbanas, drenagem e segurança viária."
+      ],
+      "whyItMatters": "Temporais de verão exigem atenção redobrada em Porto Alegre por causa de alagamentos rápidos, queda de árvores e monitoramento do sistema de drenagem."
+    },
+    {
+      "id": "br-poa-reveillon-eptc",
+      "countryId": "brasil",
+      "brazilSection": "porto-alegre",
+      "city": "Porto Alegre",
+      "category": "Política",
+      "date": "30/12/2026",
+      "source": "Prefeitura de POA / EPTC / Correio do Povo",
+      "title": "EPTC define bloqueios na Edvaldo Pereira Paiva e ônibus extras para o Réveillon no Parque Harmonia",
+      "summary": "A partir das 6h de quinta-feira (31), a via será bloqueada entre as rótulas do Gasômetro e das Cuias; haverá 8 ônibus extras na madrugada de 1º de janeiro e reforço na Rodoviária e no Salgado Filho.",
+      "keyPoints": [
+        "Desvios serão orientados pela Av. Loureiro da Silva, com pontos de embarque de linhas como M10, M21, M31 e M98 na Av. Mauá e próximo ao Colégio Parobé.",
+        "Rodoviária de Porto Alegre e Aeroporto Salgado Filho registram forte movimento de saída para o litoral e outros estados desde o dia 28."
+      ],
+      "whyItMatters": "Guia prático de circulação para quem fica na capital gaúcha ou se desloca pela região central na virada do ano."
+    },
+    {
+      "id": "br-poa-transicao-piratini",
+      "countryId": "brasil",
+      "brazilSection": "porto-alegre",
+      "city": "Porto Alegre / RS",
+      "category": "Política",
+      "date": "29–30/12/2026",
+      "source": "Governo do RS / Rádio Pampa / TRE-RS",
+      "title": "Palácio Piratini prepara transmissão de cargo de Eduardo Leite para Luciano Zucco em 6 de janeiro",
+      "summary": "A equipe do governador eleito Luciano Zucco (PL) e da vice Silvana Covatti (PP) fechou os detalhes da cerimônia de posse no Salão Negrinho do Pastoreio, em Porto Alegre.",
+      "keyPoints": [
+        "Zucco venceu no 1º turno em outubro de 2026 com 58,05% dos votos válidos (mais de 3,5 milhões de votos).",
+        "A troca de gestão estadual impacta diretamente segurança pública, estradas e projetos conjuntos com a Prefeitura de Sebastião Melo na capital."
+      ],
+      "whyItMatters": "Marca a virada política no comando do Rio Grande do Sul para o ciclo 2027–2030."
+    },
+    {
+      "id": "br-cid-rio-apagoes-calor",
+      "countryId": "brasil",
+      "brazilSection": "outras-cidades",
+      "city": "Rio de Janeiro (RJ)",
+      "category": "Clima",
+      "date": "29–30/12/2026",
+      "source": "g1 / Agência Brasil",
+      "title": "Rio de Janeiro aciona Calor Nível 5 e enfrenta protestos por apagões da Light na Zona Sul",
+      "summary": "Moradores e comerciantes de Copacabana, Ipanema e Leme ficaram sem luz e água às vésperas do Réveillon enquanto a prefeitura ativava o patamar máximo do protocolo municipal de calor.",
+      "keyPoints": [
+        "O Nível 5 prevê abertura de pontos de resfriamento e restrições a atividades expostas ao sol durante os picos térmicos.",
+        "As falhas da concessionária Light ampliaram a pressão política e regulatória sobre o serviço elétrico fluminense."
+      ],
+      "whyItMatters": "Expõe a fragilidade da rede elétrica urbana brasileira diante de ondas de calor cada vez mais intensas e frequentes."
+    },
+    {
+      "id": "br-cid-sp-onda-calor",
+      "countryId": "brasil",
+      "brazilSection": "outras-cidades",
+      "city": "São Paulo (SP)",
+      "category": "Clima",
+      "date": "30/12/2026",
+      "source": "g1 / Climatempo / Notícias Agrícolas",
+      "title": "São Paulo supera 37°C e meteorologia prevê onda de calor extremo pelo menos até 7 de janeiro",
+      "summary": "Com marcas acima de 37°C no Mirante de Santana e recordes no interior paulista, a Climatempo prorrogou o alerta de calor intenso, pressionando hospitais públicos e o consumo de energia.",
+      "keyPoints": [
+        "Um sistema de alta pressão mantém temperaturas até 5°C acima da média em mais de 1,9 mil municípios do país.",
+        "No setor imobiliário paulista, o fim de ano também chamou atenção pela entrega de novos arranha-céus de alto padrão na Baixada Santista."
+      ],
+      "whyItMatters": "A onda de calor prolongada afeta saúde pública, contas de luz e produtividade urbana na maior metrópole do país."
+    },
+    {
+      "id": "br-cid-mg-alerta-vermelho",
+      "countryId": "brasil",
+      "brazilSection": "outras-cidades",
+      "city": "Minas Gerais (MG)",
+      "category": "Clima",
+      "date": "29–30/12/2026",
+      "source": "Brasil de Fato / Inmet",
+      "title": "Minas Gerais concentra quase 800 municípios sob alerta vermelho de 'Grande Perigo' por calor",
+      "summary": "O estado lidera o mapa nacional de risco térmico do Inmet e da Defesa Civil nesta última semana do ano, combinando temperaturas extremas e baixa umidade em áreas urbanas e rurais.",
+      "keyPoints": [
+        "Ministério da Saúde e Defesa Civil ativaram painéis específicos de monitoramento para grupos vulneráveis.",
+        "Autoridades reforçaram protocolos de hidratação e atenção hospitalar em Belo Horizonte e no interior mineiro."
+      ],
+      "whyItMatters": "Dimensiona a escala nacional da crise térmica que atravessa o Sudeste na virada de 2026 para 2027."
+    },
+    {
+      "id": "br-cid-bahia-safra-calor",
+      "countryId": "brasil",
+      "brazilSection": "outras-cidades",
+      "city": "Bahia (BA)",
+      "category": "Economia",
+      "date": "29/12/2026",
+      "source": "Notícias Agrícolas / EBC",
+      "title": "Calor intenso e chuvas irregulares na Bahia e no Matopiba reduzem projeções para a safra de grãos",
+      "summary": "Consultorias agrícolas revisaram para baixo estimativas de colheita de soja na fronteira agrícola nordestina enquanto centenas de municípios baianos permanecem em mapas de risco térmico.",
+      "keyPoints": [
+        "O estresse hídrico e térmico atinge lavouras em fase sensível na Bahia, Maranhão, Tocantins e Piauí.",
+        "Prejuízos regionais no campo podem influenciar preços de alimentos e exportações do agronegócio em 2027."
+      ],
+      "whyItMatters": "Conecta o clima extremo no Nordeste diretamente ao bolso do consumidor (inflação de alimentos) e à balança comercial brasileira."
     },
     {
       "id": "ucrania-tregua-ano-novo-ataques",
@@ -168,49 +450,6 @@
         "Na Faixa de Gaza, combates e a crise humanitária persistem sem acordo amplo de cessar-fogo."
       ],
       "whyItMatters": "A expansão das operações israelenses rumo à região de Beirute amplia o risco de desestabilização interna no Líbano na virada para 2027."
-    },
-    {
-      "id": "br-divida-bruta-pib",
-      "countryId": "brasil",
-      "category": "Economia",
-      "featured": true,
-      "date": "30/12/2026",
-      "source": "Banco Central / UOL",
-      "title": "Dívida Bruta do Brasil sobe para 83,6% do PIB em novembro, informa Banco Central",
-      "summary": "O indicador avançou 0,3 ponto percentual frente a outubro (83,3%), refletindo o peso dos juros nominais elevados e mantendo o ajuste fiscal no centro das atenções para 2027.",
-      "keyPoints": [
-        "A taxa Selic mantida em patamar elevado segue como o maior fator de pressão sobre a trajetória da dívida.",
-        "O dado fecha o ano logo após a aprovação da PEC do Ajuste Fiscal e às vésperas da posse de Luiz Carlos Trabuco na Fazenda."
-      ],
-      "whyItMatters": "Confirma por que o equilíbrio fiscal e a recuperação da confiança do mercado serão a pauta número um no início do quarto mandato de Lula."
-    },
-    {
-      "id": "br-ibovespa-ultimo-pregao",
-      "countryId": "brasil",
-      "category": "Economia",
-      "date": "30/12/2026",
-      "source": "CNN Brasil",
-      "title": "Ibovespa encerra último pregão de 2026 no azul, mas longe das máximas do semestre",
-      "summary": "A bolsa brasileira fecha o ano com ganho moderado em torno de 4% nos últimos meses, limitada pelos juros altos no Brasil e nos EUA e pela cautela fiscal.",
-      "keyPoints": [
-        "O apetite por risco foi contido ao longo do segundo semestre pelo nível da Selic e pelos rendimentos altos dos títulos americanos.",
-        "Investidores entram em 2027 atentos à transição na Fazenda e ao início operacional da Reforma Tributária."
-      ],
-      "whyItMatters": "Resume o humor cauteloso da Faria Lima na virada do ano: sem euforia, mas aguardando execução concreta das medidas fiscais."
-    },
-    {
-      "id": "br-alerta-diplomatico-cuba",
-      "countryId": "brasil",
-      "category": "Política",
-      "date": "30/12/2026",
-      "source": "Itamaraty / Governo do Canadá",
-      "title": "Planalto entra em alerta e coordena resposta com Canadá e México após bombardeios em Cuba",
-      "summary": "A diplomacia brasileira articulou uma nota trilateral cobrando respeito à soberania cubana e avalia impactos políticos e econômicos de uma escalada militar dos EUA no Caribe.",
-      "keyPoints": [
-        "Brasília evitou isolamento ao construir o posicionamento em conjunto com Canadá e México.",
-        "O comunicado reforça a Carta da ONU e pede abertura para soluções diplomáticas e assistência humanitária."
-      ],
-      "whyItMatters": "Posiciona o Brasil como articulador de uma frente moderada continental diante da política externa mais agressiva de Washington."
     },
     {
       "id": "arg-passaporte-dourado",

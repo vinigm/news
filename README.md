@@ -11,8 +11,19 @@ Portal pessoal de notícias publicado via **GitHub Pages**, organizado com:
   - **África (relevantes):** África do Sul, Egito e Nigéria.
   - **Oceania (relevantes):** Austrália e Nova Zelândia.
 
+## Seção Especial: Brasil (Estudo & Notícias)
+
+Ao abrir **Brasil** no menu lateral, o portal exibe um menu superior dividido em:
+
+- **Poder Executivo** (`Notícias` + `Informações Gerais` com Presidência, Esplanada dos Ministérios e conceitos-chave)
+- **Poder Legislativo** (`Notícias` + `Informações Gerais` com Câmara, Senado, TCU e funcionamento das leis)
+- **Poder Judiciário** (`Notícias` + `Informações Gerais` com composição do STF, STJ, TSE, TST, CNJ e PGR)
+- **Porto Alegre** (`Notícias` + `Informações Gerais` com Prefeitura de POA e Governo do RS)
+- **Outras Cidades** (destaques regionais do Brasil)
+
 ## Como atualizar com novas edições
 
-1. Crie um novo arquivo `data/YYYY-MM-DD.json` seguindo o mesmo formato de `data/2026-12-30.json`.
-2. Adicione a nova edição no topo do array `editions` em `data/editions.json`.
-3. Faça `git add . && git commit -m "Edição YYYY-MM-DD" && git push` — o GitHub Pages atualiza automaticamente.
+1. Crie um novo arquivo `data/YYYY-MM-DD.json` seguindo o formato de `data/2026-12-30.json` (para matérias do Brasil, preencha `brazilSection`: `"executivo"`, `"legislativo"`, `"judiciario"`, `"porto-alegre"` ou `"outras-cidades"`).
+2. Atualize `data/brasil-info.json` sempre que houver troca de ministros, presidentes de Casas ou ministros do STF.
+3. Adicione a nova edição no topo do array `editions` em `data/editions.json`.
+4. Faça `git add . && git commit -m "Edição YYYY-MM-DD" && git push` — o GitHub Pages atualiza automaticamente.
