@@ -1,0 +1,719 @@
+const state = {
+  editions: [],
+  currentEditionId: null,
+  data: null,
+  route: { type: "capa", id: null },
+  category: "Todas",
+  search: "",
+  openContinents: new Set(["america-do-sul"])
+};
+
+const els = {
+  sidebar: document.getElementById("sidebar"),
+  sidebarBackdrop: document.getElementById("sidebarBackdrop"),
+  openSidebarBtn: document.getElementById("openSidebarBtn"),
+  closeSidebarBtn: document.getElementById("closeSidebarBtn"),
+  navCapa: document.getElementById("navCapa"),
+  capaCount: document.getElementById("capaCount"),
+  continentTree: document.getElementById("continentTree"),
+  searchInput: document.getElementById("searchInput"),
+  editionSelect: document.getElementById("editionSelect"),
+  editionDateLabel: document.getElementById("editionDateLabel"),
+  topbarStats: document.getElementById("topbarStats"),
+  mainContent: document.getElementById("mainContent"),
+  footerUpdated: document.getElementById("footerUpdated"),
+  themeToggle: document.getElementById("themeToggle"),
+  themeIcon: document.getElementById("themeIcon"),
+  themeLabel: document.getElementById("themeLabel"),
+  articleModal: document.getElementById("articleModal"),
+  modalKicker: document.getElementById("modalKicker"),
+  modalBody: document.getElementById("modalBody"),
+  closeModalBtn: document.getElementById("closeModalBtn")
+};
+
+function escapeHtml(str = "") {
+  return String(str)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#39;");
+}
+
+function normalize(str = "") {
+  return str
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "");
+}
+
+function initTheme() {
+  const saved = localStorage.getItem("panorama-theme");
+  const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+  const theme = saved || (prefersDark ? "dark" : "light");
+  applyTheme(theme);
+
+  els.themeToggle.addEventListener("click", () => {
+    const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    applyTheme(next);
+    localStorage.setItem("panorama-theme", next);
+  });
+}
+
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  els.themeIcon.textContent = theme === "dark" ? "☀" : "☾";
+  els.themeLabel.textContent = theme === "dark" ? "Claro" : "Escuro";
+}
+
+function toggleSidebar(open) {
+  els.sidebar.classList.toggle("open", open);
+  els.sidebarBackdrop.classList.toggle("open", open);
+}
+
+function parseHash() {
+  const raw = window.location.hash.replace(/^#\/?/, "").trim();
+  if (!raw || raw === "capa") return { type: "capa", id: null };
+  const [section, value] = raw.split("/");
+  if (section === "continente" && value) return { type: "continent", id: value };
+  if (section === "pais" && value) return { type: "country", id: value };
+  return { type: "capa", id: null };
+}
+
+function navigateTo(type, id = null) {
+  state.category = "Todas";
+  if (type === "capa") {
+    window.location.hash = "capa";
+  } else if (type === "continent") {
+    state.openContinents.add(id);
+    window.location.hash = `continente/${id}`;
+  } else if (type === "country") {
+    const parent = findContinentByCountry(id);
+    if (parent) state.openContinents.add(parent.id);
+    window.location.hash = `pais/${id}`;
+  }
+  toggleSidebar(false);
+}
+
+function findContinent(continentId) {
+  return state.data?.continents.find((c) => c.id === continentId) || null;
+}
+
+function findCountry(countryId) {
+  if (!state.data) return null;
+  for (const continent of state.data.continents) {
+    const country = continent.countries.find((c) => c.id === countryId);
+    if (country) return { ...country, continent };
+  }
+  return null;
+}
+
+function findContinentByCountry(countryId) {
+  const found = findCountry(countryId);
+  return found ? found.continent : null;
+}
+
+function getArticlesByContinent(continentId) {
+  const continent = findContinent(continentId);
+  if (!continent) return [];
+  const ids = new Set(continent.countries.map((c) => c.id));
+  return state.data.articles.filter((a) => ids.has(a.countryId));
+}
+
+function getArticlesByCountry(countryId) {
+  return state.data.articles.filter((a) => a.countryId === countryId);
+}
+
+function filterArticles(articles) {
+  let list = articles;
+  if (state.category !== "Todas") {
+    list = list.filter((a) => a.category === state.category);
+  }
+  if (state.search.trim()) {
+    const q = normalize(state.search.trim());
+    list = list.filter((a) => {
+      const country = findCountry(a.countryId);
+      const haystack = normalize(
+        [
+          a.title,
+          a.summary,
+          a.whyItMatters,
+          a.category,
+          a.source,
+          country?.name || "",
+          country?.continent?.name || "",
+          ...(a.keyPoints || [])
+        ].join(" ")
+      );
+      return haystack.includes(q);
+    });
+  }
+  return list;
+}
+
+function renderSidebar() {
+  if (!state.data) return;
+
+  const featuredCount = state.data.articles.filter((a) => a.featured || a.lead).length;
+  els.capaCount.textContent = String(featuredCount);
+  els.navCapa.classList.toggle("active", state.route.type === "capa" && !state.search.trim());
+
+  const html = state.data.continents
+    .map((continent) => {
+      const continentArticles = getArticlesByContinent(continent.id);
+      const isOpen = state.openContinents.has(continent.id);
+      const isContinentActive = state.route.type === "continent" && state.route.id === continent.id;
+
+      const countriesHtml = continent.countries
+        .map((country) => {
+          const count = getArticlesByCountry(country.id).length;
+          const isCountryActive = state.route.type === "country" && state.route.id === country.id;
+          return `
+            <button
+              class="country-btn ${isCountryActive ? "active" : ""}"
+              data-country="${escapeHtml(country.id)}"
+              type="button"
+            >
+              <span class="country-btn-left">
+                <span class="country-flag" aria-hidden="true">${escapeHtml(country.flag)}</span>
+                <span>${escapeHtml(country.name)}</span>
+              </span>
+              <span class="count-pill">${count}</span>
+            </button>
+          `;
+        })
+        .join("");
+
+      return `
+        <div class="continent-group ${isOpen ? "open" : ""}" data-continent-group="${escapeHtml(continent.id)}">
+          <div class="continent-row">
+            <button
+              class="chevron-btn"
+              data-toggle-continent="${escapeHtml(continent.id)}"
+              type="button"
+              aria-label="Expandir ${escapeHtml(continent.name)}"
+            >▸</button>
+            <button
+              class="continent-btn ${isContinentActive ? "active" : ""}"
+              data-continent="${escapeHtml(continent.id)}"
+              type="button"
+            >
+              <span class="continent-btn-left">
+                <span>${escapeHtml(continent.name)}</span>
+                ${continent.coverage === "all" ? '<span class="continent-tag">todos</span>' : ""}
+              </span>
+              <span class="count-pill">${continentArticles.length}</span>
+            </button>
+          </div>
+          <div class="country-list">${countriesHtml}</div>
+        </div>
+      `;
+    })
+    .join("");
+
+  els.continentTree.innerHTML = html;
+}
+
+function categoryClass(category) {
+  return normalize(category).includes("geopolit") ? "cat-geopolitica" : "";
+}
+
+function renderNewsCard(article) {
+  const country = findCountry(article.countryId);
+  return `
+    <article class="news-card" data-article-id="${escapeHtml(article.id)}" tabindex="0" role="button">
+      <div class="card-meta">
+        <div class="meta-left">
+          <span class="country-chip">${escapeHtml(country?.flag || "🌐")} ${escapeHtml(country?.name || "")}</span>
+          <span class="category-chip ${categoryClass(article.category)}">${escapeHtml(article.category)}</span>
+        </div>
+      </div>
+      <h3 class="card-headline">${escapeHtml(article.title)}</h3>
+      <p class="card-summary">${escapeHtml(article.summary)}</p>
+      <div class="card-footer">
+        <span>${escapeHtml(article.source)} · ${escapeHtml(article.date)}</span>
+        <span class="read-more">Ler contexto →</span>
+      </div>
+    </article>
+  `;
+}
+
+function renderCategoryBar(articles) {
+  const categories = ["Todas", ...new Set(articles.map((a) => a.category))];
+  return `
+    <div class="filter-bar" role="tablist" aria-label="Filtrar por editoria">
+      ${categories
+        .map(
+          (cat) => `
+          <button
+            type="button"
+            class="filter-pill ${state.category === cat ? "active" : ""}"
+            data-category="${escapeHtml(cat)}"
+          >${escapeHtml(cat)}</button>
+        `
+        )
+        .join("")}
+    </div>
+  `;
+}
+
+function renderCapa() {
+  const allArticles = state.data.articles;
+  const featured = allArticles.filter((a) => a.featured || a.lead);
+  const lead = allArticles.find((a) => a.lead) || featured[0];
+  const secondary = featured.filter((a) => a.id !== lead?.id).slice(0, 4);
+  const moreFeatured = featured.filter((a) => a.id !== lead?.id && !secondary.some((s) => s.id === a.id));
+
+  const leadCountry = lead ? findCountry(lead.countryId) : null;
+
+  const continentCards = state.data.continents
+    .map((continent) => {
+      const items = getArticlesByContinent(continent.id);
+      const topItems = [
+        ...items.filter((a) => a.featured || a.lead),
+        ...items.filter((a) => !a.featured && !a.lead)
+      ].slice(0, 3);
+
+      return `
+        <section class="continent-digest-card">
+          <div class="continent-digest-header">
+            <h3 class="continent-digest-title" data-go-continent="${escapeHtml(continent.id)}">${escapeHtml(continent.name)}</h3>
+            <button class="section-link" data-go-continent="${escapeHtml(continent.id)}" type="button">
+              Ver ${items.length} →
+            </button>
+          </div>
+          <ul class="digest-list">
+            ${topItems
+              .map((item) => {
+                const c = findCountry(item.countryId);
+                return `
+                  <li class="digest-item" data-article-id="${escapeHtml(item.id)}" tabindex="0" role="button">
+                    <span class="digest-country">${escapeHtml(c?.flag || "")} ${escapeHtml(c?.name || "")}</span>
+                    <span class="digest-headline">${escapeHtml(item.title)}</span>
+                  </li>
+                `;
+              })
+              .join("")}
+          </ul>
+        </section>
+      `;
+    })
+    .join("");
+
+  els.mainContent.innerHTML = `
+    <section class="page-header">
+      <div class="breadcrumb"><span>CAPA · EDIÇÃO DO DIA</span></div>
+      <div class="page-title-row">
+        <h1 class="page-title">Principais notícias do mundo</h1>
+      </div>
+      <p class="page-subtitle">${escapeHtml(state.data.editionSummary)}</p>
+    </section>
+
+    ${
+      lead
+        ? `
+      <section class="capa-top-grid">
+        <article class="lead-card" data-article-id="${escapeHtml(lead.id)}" tabindex="0" role="button">
+          <div class="card-meta">
+            <div class="meta-left">
+              <span class="live-badge">MANCHETE PRINCIPAL</span>
+              <span class="country-chip">${escapeHtml(leadCountry?.flag || "")} ${escapeHtml(leadCountry?.name || "")}</span>
+              <span class="category-chip ${categoryClass(lead.category)}">${escapeHtml(lead.category)}</span>
+            </div>
+          </div>
+          <h2 class="card-headline">${escapeHtml(lead.title)}</h2>
+          <p class="card-summary">${escapeHtml(lead.summary)}</p>
+          ${
+            lead.whyItMatters
+              ? `<div class="lead-why"><strong>Por que importa:</strong> ${escapeHtml(lead.whyItMatters)}</div>`
+              : ""
+          }
+          <div class="card-footer">
+            <span>Fonte: ${escapeHtml(lead.source)} · ${escapeHtml(lead.date)}</span>
+            <span class="read-more">Abrir cobertura completa →</span>
+          </div>
+        </article>
+
+        <div class="side-highlights">
+          ${secondary
+            .map((item) => {
+              const c = findCountry(item.countryId);
+              return `
+                <article class="compact-card" data-article-id="${escapeHtml(item.id)}" tabindex="0" role="button">
+                  <div class="meta-left">
+                    <span class="country-chip">${escapeHtml(c?.flag || "")} ${escapeHtml(c?.name || "")}</span>
+                    <span class="category-chip ${categoryClass(item.category)}">${escapeHtml(item.category)}</span>
+                  </div>
+                  <h3 class="card-headline">${escapeHtml(item.title)}</h3>
+                  <p class="card-summary">${escapeHtml(item.summary)}</p>
+                </article>
+              `;
+            })
+            .join("")}
+        </div>
+      </section>
+    `
+        : ""
+    }
+
+    <section>
+      <div class="section-heading-row">
+        <h2 class="section-heading">Giro pelos Continentes</h2>
+      </div>
+      <div class="continent-overview-grid">${continentCards}</div>
+    </section>
+
+    ${
+      moreFeatured.length
+        ? `
+      <section>
+        <div class="section-heading-row">
+          <h2 class="section-heading">Outros destaques da capa</h2>
+        </div>
+        <div class="news-grid">${moreFeatured.map(renderNewsCard).join("")}</div>
+      </section>
+    `
+        : ""
+    }
+  `;
+}
+
+function renderContinent(continentId) {
+  const continent = findContinent(continentId);
+  if (!continent) {
+    renderCapa();
+    return;
+  }
+
+  const allInContinent = getArticlesByContinent(continent.id);
+  const filtered = filterArticles(allInContinent);
+
+  const countryPills = continent.countries
+    .map((c) => {
+      const count = getArticlesByCountry(c.id).length;
+      return `
+        <button class="filter-pill" data-go-country="${escapeHtml(c.id)}" type="button">
+          ${escapeHtml(c.flag)} ${escapeHtml(c.name)} (${count})
+        </button>
+      `;
+    })
+    .join("");
+
+  els.mainContent.innerHTML = `
+    <section class="page-header">
+      <div class="breadcrumb">
+        <button type="button" data-go-capa>CAPA</button>
+        <span>/</span>
+        <span>${escapeHtml(continent.name)}</span>
+      </div>
+      <div class="page-title-row">
+        <h1 class="page-title">${escapeHtml(continent.name)}</h1>
+      </div>
+      <p class="page-subtitle">${escapeHtml(continent.description)}</p>
+    </section>
+
+    <div class="section-heading-row">
+      <h2 class="section-heading">Países monitorados (${continent.countries.length})</h2>
+    </div>
+    <div class="filter-bar">${countryPills}</div>
+
+    ${renderCategoryBar(allInContinent)}
+
+    ${
+      filtered.length
+        ? `<div class="news-grid">${filtered.map(renderNewsCard).join("")}</div>`
+        : `<div class="empty-state">Nenhuma notícia encontrada para esse filtro.</div>`
+    }
+  `;
+}
+
+function renderCountry(countryId) {
+  const country = findCountry(countryId);
+  if (!country) {
+    renderCapa();
+    return;
+  }
+
+  const allInCountry = getArticlesByCountry(country.id);
+  const filtered = filterArticles(allInCountry);
+
+  els.mainContent.innerHTML = `
+    <section class="page-header">
+      <div class="breadcrumb">
+        <button type="button" data-go-capa>CAPA</button>
+        <span>/</span>
+        <button type="button" data-go-continent="${escapeHtml(country.continent.id)}">${escapeHtml(country.continent.name)}</button>
+        <span>/</span>
+        <span>${escapeHtml(country.name)}</span>
+      </div>
+      <div class="page-title-row">
+        <h1 class="page-title">${escapeHtml(country.flag)} ${escapeHtml(country.name)}</h1>
+      </div>
+      <p class="page-subtitle">${allInCountry.length} ${allInCountry.length === 1 ? "notícia selecionada" : "notícias selecionadas"} na edição de ${escapeHtml(state.data.dateLabel)}.</p>
+    </section>
+
+    ${allInCountry.length > 1 ? renderCategoryBar(allInCountry) : ""}
+
+    ${
+      filtered.length
+        ? `<div class="news-grid">${filtered.map(renderNewsCard).join("")}</div>`
+        : `<div class="empty-state">Nenhuma notícia encontrada para esse filtro.</div>`
+    }
+  `;
+}
+
+function renderSearchResults() {
+  const matches = filterArticles(state.data.articles);
+  els.mainContent.innerHTML = `
+    <section class="page-header">
+      <div class="breadcrumb">
+        <button type="button" id="clearSearchBtn">LIMPAR BUSCA</button>
+        <span>/</span>
+        <span>PESQUISA</span>
+      </div>
+      <div class="page-title-row">
+        <h1 class="page-title">Resultados para “${escapeHtml(state.search)}”</h1>
+      </div>
+      <p class="page-subtitle">${matches.length} ${matches.length === 1 ? "notícia encontrada" : "notícias encontradas"} em toda a edição.</p>
+    </section>
+
+    ${
+      matches.length
+        ? `<div class="news-grid">${matches.map(renderNewsCard).join("")}</div>`
+        : `<div class="empty-state">Nenhuma notícia bateu com “${escapeHtml(state.search)}”. Tente outro país ou termo.</div>`
+    }
+  `;
+
+  document.getElementById("clearSearchBtn")?.addEventListener("click", () => {
+    state.search = "";
+    els.searchInput.value = "";
+    render();
+  });
+}
+
+function openArticleModal(articleId) {
+  const article = state.data?.articles.find((a) => a.id === articleId);
+  if (!article) return;
+
+  const country = findCountry(article.countryId);
+  els.modalKicker.innerHTML = `
+    <span class="country-chip">${escapeHtml(country?.flag || "")} ${escapeHtml(country?.name || "")}</span>
+    <span class="category-chip ${categoryClass(article.category)}">${escapeHtml(article.category)}</span>
+    <span class="category-chip">${escapeHtml(country?.continent?.name || "")}</span>
+  `;
+
+  const pointsHtml = article.keyPoints?.length
+    ? `
+      <div class="modal-section">
+        <h3>Pontos-chave</h3>
+        <ul>
+          ${article.keyPoints.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}
+        </ul>
+      </div>
+    `
+    : "";
+
+  const whyHtml = article.whyItMatters
+    ? `
+      <div class="modal-section">
+        <h3>Por que importa</h3>
+        <p>${escapeHtml(article.whyItMatters)}</p>
+      </div>
+    `
+    : "";
+
+  els.modalBody.innerHTML = `
+    <h2 class="modal-title" id="modalTitle">${escapeHtml(article.title)}</h2>
+    <p class="modal-lead">${escapeHtml(article.summary)}</p>
+    ${pointsHtml}
+    ${whyHtml}
+    <div class="modal-meta-footer">
+      <span>Fonte: ${escapeHtml(article.source)}</span>
+      <span>Data: ${escapeHtml(article.date)}</span>
+    </div>
+  `;
+
+  els.articleModal.hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function closeArticleModal() {
+  els.articleModal.hidden = true;
+  document.body.style.overflow = "";
+}
+
+function render() {
+  if (!state.data) return;
+  renderSidebar();
+
+  if (state.search.trim()) {
+    renderSearchResults();
+  } else if (state.route.type === "continent") {
+    renderContinent(state.route.id);
+  } else if (state.route.type === "country") {
+    renderCountry(state.route.id);
+  } else {
+    renderCapa();
+  }
+}
+
+async function loadEdition(editionId) {
+  els.mainContent.innerHTML = '<div class="loading-state">Carregando edição...</div>';
+  const edition = state.editions.find((e) => e.id === editionId) || state.editions[0];
+  if (!edition) return;
+
+  const res = await fetch(`./data/${edition.file}`);
+  if (!res.ok) throw new Error(`Não foi possível carregar ${edition.file}`);
+  state.data = await res.json();
+  state.currentEditionId = edition.id;
+  els.editionSelect.value = edition.id;
+
+  const totalCountries = state.data.continents.reduce((sum, c) => sum + c.countries.length, 0);
+  els.editionDateLabel.textContent = state.data.dateLabel;
+  els.topbarStats.textContent = `${state.data.articles.length} notícias · ${totalCountries} países`;
+  els.footerUpdated.textContent = `Última atualização: ${state.data.updatedAt}`;
+
+  render();
+}
+
+function bindEvents() {
+  els.openSidebarBtn.addEventListener("click", () => toggleSidebar(true));
+  els.closeSidebarBtn.addEventListener("click", () => toggleSidebar(false));
+  els.sidebarBackdrop.addEventListener("click", () => toggleSidebar(false));
+
+  els.navCapa.addEventListener("click", () => {
+    state.search = "";
+    els.searchInput.value = "";
+    navigateTo("capa");
+  });
+
+  els.continentTree.addEventListener("click", (e) => {
+    const toggleBtn = e.target.closest("[data-toggle-continent]");
+    if (toggleBtn) {
+      const id = toggleBtn.dataset.toggleContinent;
+      if (state.openContinents.has(id)) state.openContinents.delete(id);
+      else state.openContinents.add(id);
+      renderSidebar();
+      return;
+    }
+
+    const continentBtn = e.target.closest("[data-continent]");
+    if (continentBtn) {
+      state.search = "";
+      els.searchInput.value = "";
+      navigateTo("continent", continentBtn.dataset.continent);
+      return;
+    }
+
+    const countryBtn = e.target.closest("[data-country]");
+    if (countryBtn) {
+      state.search = "";
+      els.searchInput.value = "";
+      navigateTo("country", countryBtn.dataset.country);
+    }
+  });
+
+  els.mainContent.addEventListener("click", (e) => {
+    const goCapa = e.target.closest("[data-go-capa]");
+    if (goCapa) {
+      navigateTo("capa");
+      return;
+    }
+
+    const goContinent = e.target.closest("[data-go-continent]");
+    if (goContinent) {
+      navigateTo("continent", goContinent.dataset.goContinent);
+      return;
+    }
+
+    const goCountry = e.target.closest("[data-go-country]");
+    if (goCountry) {
+      navigateTo("country", goCountry.dataset.goCountry);
+      return;
+    }
+
+    const catBtn = e.target.closest("[data-category]");
+    if (catBtn) {
+      state.category = catBtn.dataset.category;
+      render();
+      return;
+    }
+
+    const articleEl = e.target.closest("[data-article-id]");
+    if (articleEl) {
+      openArticleModal(articleEl.dataset.articleId);
+    }
+  });
+
+  els.mainContent.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      const articleEl = e.target.closest("[data-article-id]");
+      if (articleEl) {
+        e.preventDefault();
+        openArticleModal(articleEl.dataset.articleId);
+      }
+    }
+  });
+
+  els.searchInput.addEventListener("input", (e) => {
+    state.search = e.target.value;
+    render();
+  });
+
+  els.editionSelect.addEventListener("change", (e) => {
+    loadEdition(e.target.value).catch(showLoadError);
+  });
+
+  els.closeModalBtn.addEventListener("click", closeArticleModal);
+  els.articleModal.addEventListener("click", (e) => {
+    if (e.target === els.articleModal) closeArticleModal();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      if (!els.articleModal.hidden) closeArticleModal();
+      else toggleSidebar(false);
+    }
+  });
+
+  window.addEventListener("hashchange", () => {
+    state.route = parseHash();
+    if (state.route.type === "continent") state.openContinents.add(state.route.id);
+    if (state.route.type === "country") {
+      const parent = findContinentByCountry(state.route.id);
+      if (parent) state.openContinents.add(parent.id);
+    }
+    render();
+    window.scrollTo({ top: 0, behavior: "instant" });
+  });
+}
+
+function showLoadError(err) {
+  console.error(err);
+  els.mainContent.innerHTML = `<div class="empty-state">Erro ao carregar os dados da edição: ${escapeHtml(err.message)}</div>`;
+}
+
+async function bootstrap() {
+  initTheme();
+  bindEvents();
+  state.route = parseHash();
+
+  try {
+    const res = await fetch("./data/editions.json");
+    if (!res.ok) throw new Error("Arquivo editions.json não encontrado.");
+    const manifest = await res.json();
+    state.editions = manifest.editions || [];
+
+    els.editionSelect.innerHTML = state.editions
+      .map((ed) => `<option value="${escapeHtml(ed.id)}">${escapeHtml(ed.shortLabel)}</option>`)
+      .join("");
+
+    if (state.editions.length > 0) {
+      await loadEdition(state.editions[0].id);
+    }
+  } catch (err) {
+    showLoadError(err);
+  }
+}
+
+bootstrap();

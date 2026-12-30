@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panorama — Portal de Notícias Global</title>
+  <meta name="description" content="Portal diário de notícias globais com capa unificada e cobertura organizada por continente e país." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;0,6..72,800;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sidebar-backdrop" id="sidebarBackdrop" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- Menu Lateral -->
+    <aside class="sidebar" id="sidebar" aria-label="Navegação do portal">
+      <div class="sidebar-header">
+        <a href="#capa" class="brand" id="brandLink">
+          <span class="brand-kicker">EDIÇÃO GLOBAL</span>
+          <span class="brand-title">PANORAMA</span>
+        </a>
+        <button class="icon-btn mobile-only" id="closeSidebarBtn" aria-label="Fechar menu">✕</button>
+      </div>
+
+      <div class="sidebar-search">
+        <label for="searchInput" class="sr-only">Buscar notícias</label>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Buscar país, tema ou manchete..."
+          autocomplete="off"
+        />
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav">
+        <button class="nav-capa active" id="navCapa" data-route="capa">
+          <span class="nav-capa-left">
+            <span class="nav-dot"></span>
+            <span>CAPA</span>
+          </span>
+          <span class="count-pill" id="capaCount">0</span>
+        </button>
+
+        <div class="nav-section-label">POR CONTINENTE</div>
+        <div class="continent-tree" id="continentTree">
+          <!-- Renderizado dinamicamente via app.js -->
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="edition-picker-wrap">
+          <label for="editionSelect" class="edition-label">Edição</label>
+          <select id="editionSelect" class="edition-select" aria-label="Selecionar edição"></select>
+        </div>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema claro ou escuro">
+          <span id="themeIcon">☾</span>
+          <span id="themeLabel">Escuro</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Conteúdo Principal -->
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-only" id="openSidebarBtn" aria-label="Abrir menu">☰</button>
+          <div class="topbar-meta">
+            <span class="live-badge">EDIÇÃO ATUALIZADA</span>
+            <span class="topbar-date" id="editionDateLabel">Carregando...</span>
+          </div>
+        </div>
+        <div class="topbar-right" id="topbarStats"></div>
+      </header>
+
+      <main class="main-content" id="mainContent">
+        <div class="loading-state">Carregando edição do dia...</div>
+      </main>
+
+      <footer class="site-footer">
+        <p><strong>PANORAMA</strong> — Portal pessoal de acompanhamento global. América do Sul completa (12 países) + países-chave dos demais continentes.</p>
+        <p class="footer-note" id="footerUpdated"></p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Modal de Leitura da Notícia -->
+  <div class="modal-overlay" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-kicker" id="modalKicker"></div>
+        <button class="icon-btn" id="closeModalBtn" aria-label="Fechar matéria">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

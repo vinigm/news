@@ -1,0 +1,727 @@
+{
+  "id": "2026-12-30",
+  "dateLabel": "Quarta-feira, 30 de dezembro de 2026",
+  "updatedAt": "30/12/2026 às 09:00 (BRT)",
+  "editionSummary": "Ataques aéreos dos EUA em Cuba provocam reação conjunta de Brasil, Canadá e México; Brasília aciona Lei da Reciprocidade contra a UE; trégua de Ano Novo na Ucrânia começa sob bombardeios; e o Super El Niño agrava emergências climáticas na América do Sul.",
+  "continents": [
+    {
+      "id": "america-do-sul",
+      "name": "América do Sul",
+      "coverage": "all",
+      "description": "Cobertura completa de todos os 12 países soberanos sul-americanos.",
+      "countries": [
+        { "id": "brasil", "name": "Brasil", "flag": "🇧🇷" },
+        { "id": "argentina", "name": "Argentina", "flag": "🇦🇷" },
+        { "id": "bolivia", "name": "Bolívia", "flag": "🇧🇴" },
+        { "id": "chile", "name": "Chile", "flag": "🇨🇱" },
+        { "id": "colombia", "name": "Colômbia", "flag": "🇨🇴" },
+        { "id": "equador", "name": "Equador", "flag": "🇪🇨" },
+        { "id": "guiana", "name": "Guiana", "flag": "🇬🇾" },
+        { "id": "paraguai", "name": "Paraguai", "flag": "🇵🇾" },
+        { "id": "peru", "name": "Peru", "flag": "🇵🇪" },
+        { "id": "suriname", "name": "Suriname", "flag": "🇸🇷" },
+        { "id": "uruguai", "name": "Uruguai", "flag": "🇺🇾" },
+        { "id": "venezuela", "name": "Venezuela", "flag": "🇻🇪" }
+      ]
+    },
+    {
+      "id": "america-do-norte",
+      "name": "América do Norte",
+      "coverage": "key",
+      "description": "Principais polos econômicos e geopolíticos da América do Norte.",
+      "countries": [
+        { "id": "eua", "name": "Estados Unidos", "flag": "🇺🇸" },
+        { "id": "canada", "name": "Canadá", "flag": "🇨🇦" },
+        { "id": "mexico", "name": "México", "flag": "🇲🇽" }
+      ]
+    },
+    {
+      "id": "europa",
+      "name": "Europa",
+      "coverage": "key",
+      "description": "Países mais influentes do continente europeu e o eixo da guerra no Leste.",
+      "countries": [
+        { "id": "alemanha", "name": "Alemanha", "flag": "🇩🇪" },
+        { "id": "espanha", "name": "Espanha", "flag": "🇪🇸" },
+        { "id": "franca", "name": "França", "flag": "🇫🇷" },
+        { "id": "italia", "name": "Itália", "flag": "🇮🇹" },
+        { "id": "portugal", "name": "Portugal", "flag": "🇵🇹" },
+        { "id": "reino-unido", "name": "Reino Unido", "flag": "🇬🇧" },
+        { "id": "russia", "name": "Rússia", "flag": "🇷🇺" },
+        { "id": "ucrania", "name": "Ucrânia", "flag": "🇺🇦" }
+      ]
+    },
+    {
+      "id": "asia",
+      "name": "Ásia",
+      "coverage": "key",
+      "description": "Grandes potências asiáticas e os principais focos de tensão no Oriente Médio.",
+      "countries": [
+        { "id": "china", "name": "China", "flag": "🇨🇳" },
+        { "id": "india", "name": "Índia", "flag": "🇮🇳" },
+        { "id": "japao", "name": "Japão", "flag": "🇯🇵" },
+        { "id": "coreia-do-sul", "name": "Coreia do Sul", "flag": "🇰🇷" },
+        { "id": "israel", "name": "Israel", "flag": "🇮🇱" },
+        { "id": "ira", "name": "Irã", "flag": "🇮🇷" },
+        { "id": "arabia-saudita", "name": "Arábia Saudita", "flag": "🇸🇦" }
+      ]
+    },
+    {
+      "id": "africa",
+      "name": "África",
+      "coverage": "key",
+      "description": "Três das maiores economias e centros diplomáticos do continente africano.",
+      "countries": [
+        { "id": "africa-do-sul", "name": "África do Sul", "flag": "🇿🇦" },
+        { "id": "egito", "name": "Egito", "flag": "🇪🇬" },
+        { "id": "nigeria", "name": "Nigéria", "flag": "🇳🇬" }
+      ]
+    },
+    {
+      "id": "oceania",
+      "name": "Oceania",
+      "coverage": "key",
+      "description": "Principais economias da Oceania e do Pacífico Sul.",
+      "countries": [
+        { "id": "australia", "name": "Austrália", "flag": "🇦🇺" },
+        { "id": "nova-zelandia", "name": "Nova Zelândia", "flag": "🇳🇿" }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "eua-ataques-cuba-reacao",
+      "countryId": "eua",
+      "category": "Geopolítica",
+      "lead": true,
+      "featured": true,
+      "date": "28–30/12/2026",
+      "source": "Governo do Canadá / Al Jazeera",
+      "title": "EUA realizam ataques aéreos em Cuba; Brasil, Canadá e México emitem nota conjunta",
+      "summary": "Washington executou bombardeios contra instalações em Havana em 28 de dezembro, provocando uma rara declaração conjunta de Brasil, Canadá e México em defesa da soberania cubana e da Carta da ONU.",
+      "keyPoints": [
+        "O presidente Donald Trump sinalizou que novas ações militares ou coercitivas contra Cuba não estão descartadas.",
+        "Chanceleres de Brasil, Canadá e México pediram contenção imediata, respeito à soberania e prioridade para assistência humanitária.",
+        "França e países europeus questionaram na ONU a base legal da operação, enquanto protestos ocorreram em cidades italianas."
+      ],
+      "whyItMatters": "A ação direta no Caribe eleva o risco geopolítico em todo o Hemisfério Ocidental e coloca a diplomacia brasileira em posição central na defesa do multilateralismo regional."
+    },
+    {
+      "id": "br-lei-reciprocidade-ue",
+      "countryId": "brasil",
+      "category": "Economia",
+      "featured": true,
+      "date": "30/12/2026",
+      "source": "Agência Brasil / Congresso em Foco",
+      "title": "Brasil aciona Lei da Reciprocidade contra a União Europeia por vetos a aves e mel",
+      "summary": "Itamaraty e Ministério da Agricultura abriram formalmente os mecanismos de retaliação comercial após o bloco europeu manter barreiras contra exportações brasileiras mesmo depois de auditorias favoráveis.",
+      "keyPoints": [
+        "O governo classificou as restrições europeias a carne de aves e mel como protecionistas e sem respaldo técnico.",
+        "Auditorias da própria Comissão Europeia já haviam atestado o cumprimento dos padrões sanitários brasileiros.",
+        "A ativação da lei abre caminho para contramedidas tarifárias ou regulatórias contra produtos europeus."
+      ],
+      "whyItMatters": "Marca uma postura comercial mais dura de Brasília diante do protecionismo agrícola europeu às vésperas da entrada em 2027."
+    },
+    {
+      "id": "ucrania-tregua-ano-novo-ataques",
+      "countryId": "ucrania",
+      "category": "Geopolítica",
+      "featured": true,
+      "date": "30/12/2026",
+      "source": "The Guardian / Kyiv Independent",
+      "title": "Trégua de 48 horas de Ano Novo começa após bombardeios russos deixarem cidades sem luz",
+      "summary": "Horas antes do cessar-fogo de Ano Novo mediado pelos EUA entrar em vigor em 30 de dezembro, ataques de mísseis e drones atingiram infraestrutura de energia em Kyiv, Odesa, Kharkiv e Zhytomyr.",
+      "keyPoints": [
+        "O calendário mediado por Washington prevê três pausas de 48 horas: Natal, Ano Novo (a partir de 30/12) e Natal Ortodoxo (5–7/01).",
+        "A Ucrânia relatou milhares de violações durante a pausa anterior de Natal.",
+        "Em paralelo, os dois países conduzem uma das maiores trocas de prisioneiros de guerra do conflito, com apoio diplomático dos EUA e intermediação em Belarus."
+      ],
+      "whyItMatters": "Mostra o contraste entre gestos táticos de fim de ano — como trocas de prisioneiros — e a continuidade da pressão militar sobre a rede elétrica ucraniana no inverno."
+    },
+    {
+      "id": "paraguai-catastrofe-el-nino",
+      "countryId": "paraguai",
+      "category": "Clima",
+      "featured": true,
+      "date": "30/12/2026",
+      "source": "EBC / Diário de Notícias",
+      "title": "Paraguai decreta estado de catástrofe climática com cheia histórica do Rio Paraguai",
+      "summary": "O nível do Rio Paraguai superou 9 metros em Assunção sob chuvas extremas ligadas ao Super El Niño, deixando dezenas de milhares de desalojados e mobilizando as Forças Armadas.",
+      "keyPoints": [
+        "O decreto abrange todo o território nacional para acelerar repasses emergenciais e operações de resgate.",
+        "A cheia ultrapassou marcas históricas em Assunção e afeta também a navegação e o escoamento regional."
+      ],
+      "whyItMatters": "O fenômeno El Niño de fim de 2026 atinge simultaneamente Paraguai, Equador, Peru e Bolívia, pressionando infraestrutura, energia e fronteiras sul-americanas."
+    },
+    {
+      "id": "israel-ataque-beirute-trump",
+      "countryId": "israel",
+      "category": "Geopolítica",
+      "featured": true,
+      "date": "29–30/12/2026",
+      "source": "Middle East Eye / The Guardian",
+      "title": "Ataque israelense perto de Beirute mata chefe militar do Hezbollah após cúpula Eisenkot–Trump",
+      "summary": "Israel ampliou bombardeios para além do sul libanês e matou Mohammad Ali Sharaf (Abu Issa) em Dawhat al-Hoss, dias depois da primeira reunião presencial do premiê Gadi Eisenkot com Donald Trump.",
+      "keyPoints": [
+        "Na Casa Branca, Eisenkot e Trump discutiram Irã e Síria, com divergências públicas pontuais sobre retiradas israelenses em território sírio.",
+        "No Líbano, o ataque agrava o atrito interno entre o Hezbollah e o governo libanês.",
+        "Na Faixa de Gaza, combates e a crise humanitária persistem sem acordo amplo de cessar-fogo."
+      ],
+      "whyItMatters": "A expansão das operações israelenses rumo à região de Beirute amplia o risco de desestabilização interna no Líbano na virada para 2027."
+    },
+    {
+      "id": "br-divida-bruta-pib",
+      "countryId": "brasil",
+      "category": "Economia",
+      "featured": true,
+      "date": "30/12/2026",
+      "source": "Banco Central / UOL",
+      "title": "Dívida Bruta do Brasil sobe para 83,6% do PIB em novembro, informa Banco Central",
+      "summary": "O indicador avançou 0,3 ponto percentual frente a outubro (83,3%), refletindo o peso dos juros nominais elevados e mantendo o ajuste fiscal no centro das atenções para 2027.",
+      "keyPoints": [
+        "A taxa Selic mantida em patamar elevado segue como o maior fator de pressão sobre a trajetória da dívida.",
+        "O dado fecha o ano logo após a aprovação da PEC do Ajuste Fiscal e às vésperas da posse de Luiz Carlos Trabuco na Fazenda."
+      ],
+      "whyItMatters": "Confirma por que o equilíbrio fiscal e a recuperação da confiança do mercado serão a pauta número um no início do quarto mandato de Lula."
+    },
+    {
+      "id": "br-ibovespa-ultimo-pregao",
+      "countryId": "brasil",
+      "category": "Economia",
+      "date": "30/12/2026",
+      "source": "CNN Brasil",
+      "title": "Ibovespa encerra último pregão de 2026 no azul, mas longe das máximas do semestre",
+      "summary": "A bolsa brasileira fecha o ano com ganho moderado em torno de 4% nos últimos meses, limitada pelos juros altos no Brasil e nos EUA e pela cautela fiscal.",
+      "keyPoints": [
+        "O apetite por risco foi contido ao longo do segundo semestre pelo nível da Selic e pelos rendimentos altos dos títulos americanos.",
+        "Investidores entram em 2027 atentos à transição na Fazenda e ao início operacional da Reforma Tributária."
+      ],
+      "whyItMatters": "Resume o humor cauteloso da Faria Lima na virada do ano: sem euforia, mas aguardando execução concreta das medidas fiscais."
+    },
+    {
+      "id": "br-alerta-diplomatico-cuba",
+      "countryId": "brasil",
+      "category": "Política",
+      "date": "30/12/2026",
+      "source": "Itamaraty / Governo do Canadá",
+      "title": "Planalto entra em alerta e coordena resposta com Canadá e México após bombardeios em Cuba",
+      "summary": "A diplomacia brasileira articulou uma nota trilateral cobrando respeito à soberania cubana e avalia impactos políticos e econômicos de uma escalada militar dos EUA no Caribe.",
+      "keyPoints": [
+        "Brasília evitou isolamento ao construir o posicionamento em conjunto com Canadá e México.",
+        "O comunicado reforça a Carta da ONU e pede abertura para soluções diplomáticas e assistência humanitária."
+      ],
+      "whyItMatters": "Posiciona o Brasil como articulador de uma frente moderada continental diante da política externa mais agressiva de Washington."
+    },
+    {
+      "id": "arg-passaporte-dourado",
+      "countryId": "argentina",
+      "category": "Economia",
+      "featured": true,
+      "date": "29/12/2026",
+      "source": "g1 / UOL",
+      "title": "Governo Milei encarece 'Passaporte Dourado' para até US$ 1 milhão e eleva taxas do Mercosul",
+      "summary": "Decreto publicado no Diário Oficial fixou aporte mínimo de US$ 500 mil ao Tesouro ou US$ 1 milhão em títulos públicos para cidadania por investimento, além de reajustar em até 350% taxas migratórias.",
+      "keyPoints": [
+        "As novas regras também passam a exigir comprovação prévia de residência legal.",
+        "O aumento de até 350% nas taxas de residência para cidadãos do Mercosul afeta diretamente brasileiros e moradores da Tríplice Fronteira."
+      ],
+      "whyItMatters": "Endurece a política migratória argentina e aumenta custos diretos para brasileiros que estudam, trabalham ou residem no país vizinho."
+    },
+    {
+      "id": "arg-recessao-tecnica",
+      "countryId": "argentina",
+      "category": "Economia",
+      "date": "30/12/2026",
+      "source": "Exame / RTP",
+      "title": "Dados de fim de ano confirmam recessão técnica na Argentina apesar de desaceleração da inflação",
+      "summary": "A retração na atividade industrial e a perda do poder de compra consolidaram a recessão técnica no encerramento de 2026, intensificando o debate sobre o ritmo de retomada sob Javier Milei.",
+      "keyPoints": [
+        "A inflação mensal manteve trajetória de desaceleração gradual ao longo do ano.",
+        "Setores industriais e de consumo interno pressionam por sinais mais claros de recuperação em 2027."
+      ],
+      "whyItMatters": "A atividade mais fraca do principal parceiro sul-americano afeta exportações industriais brasileiras, especialmente no setor automotivo."
+    },
+    {
+      "id": "chile-mina-los-bronces",
+      "countryId": "chile",
+      "category": "Economia",
+      "date": "29/12/2026",
+      "source": "Al Jazeera",
+      "title": "Agência ambiental do Chile mantém paralisada mina Los Bronces após vazamento tóxico",
+      "summary": "A operação de cobre da gigante Anglo American perto de Santiago seguirá interrompida ao menos até meados de janeiro para limpeza de resíduos que atingiram um rio de abastecimento.",
+      "keyPoints": [
+        "A mina é uma das mais relevantes para a produção chilena de cobre.",
+        "Autoridades ambientais exigem descontaminação completa antes de autorizar retomada."
+      ],
+      "whyItMatters": "Pressiona a oferta global de cobre, metal estratégico para eletrificação e infraestrutura de data centers de IA."
+    },
+    {
+      "id": "chile-reforma-ministerial-kast",
+      "countryId": "chile",
+      "category": "Política",
+      "date": "29/12/2026",
+      "source": "UOL / BNamericas",
+      "title": "José Antonio Kast reforma ministérios econômicos para conter desgaste e destravar investimentos",
+      "summary": "Diante de queda de popularidade, inflação acima da meta e desaceleração, o presidente chileno promoveu trocas em Economia, Trabalho, Mineração e Energia, além de lançar plano contra incêndios de verão.",
+      "keyPoints": [
+        "As mudanças buscam recuperar geração de emprego e confiança de investidores para 2027.",
+        "O governo também ativou vigilância reforçada de telecomunicações contra blecautes em emergências climáticas."
+      ],
+      "whyItMatters": "Sinaliza as dificuldades práticas da gestão Kast para conciliar ajuste econômico com recuperação de popularidade."
+    },
+    {
+      "id": "bolivia-chuvas-minas-la-paz",
+      "countryId": "bolivia",
+      "category": "Clima",
+      "date": "29/12/2026",
+      "source": "The Guardian / UOL",
+      "title": "Chuvas torrenciais isolam comunidades e deixam garimpeiros presos no norte de La Paz",
+      "summary": "Inundações repentinas associadas ao El Niño atingiram áreas de mineração de ouro na Bolívia, enquanto outras regiões do país enfrentam ondas de calor extremo.",
+      "keyPoints": [
+        "Dezenas de trabalhadores ficaram ilhados em minas de ouro após deslizamentos e transbordamentos.",
+        "Equipes de emergência trabalham em rotas de acesso comprometidas pela lama."
+      ],
+      "whyItMatters": "Expõe a vulnerabilidade de regiões mineradoras andinas diante de extremos climáticos simultâneos."
+    },
+    {
+      "id": "peru-deslizamentos-blecautes",
+      "countryId": "peru",
+      "category": "Clima",
+      "date": "29/12/2026",
+      "source": "SBT / RTP / UOL",
+      "title": "Deslizamentos nos Andes deixam dezenas de mortos no Peru enquanto calor gera blecautes em Lima",
+      "summary": "Fortes chuvas provocaram huaicos letais em Puno e Huancavelica; no litoral, temperaturas atípicas sobrecarregaram a rede elétrica da capital peruana.",
+      "keyPoints": [
+        "Autoridades contabilizam dezenas de mortos e desaparecidos nas áreas andinas do sul.",
+        "A sobrecarga por ar-condicionado e refrigeração provocou interrupções pontuais de energia em Lima."
+      ],
+      "whyItMatters": "Mostra o impacto duplo do El Niño no Peru: tragédias por chuva nos Andes e estresse energético no litoral."
+    },
+    {
+      "id": "equador-enchentes-el-nino",
+      "countryId": "equador",
+      "category": "Clima",
+      "featured": true,
+      "date": "29/12/2026",
+      "source": "ONU / OMM",
+      "title": "Enchentes do Super El Niño passam de 100 mortos no Equador e provocam vazamento de petróleo",
+      "summary": "Eventos extremos de fim de ano deixaram mais de cem vítimas fatais, milhares de deslocados e um derramamento de óleo que ameaça comunidades pesqueiras costeiras.",
+      "keyPoints": [
+        "A Organização Meteorológica Mundial alertou que o ciclo de Super El Niño se aproxima do pico no oeste sul-americano.",
+        "Danos a estradas e infraestrutura energética dificultam o atendimento às áreas afetadas."
+      ],
+      "whyItMatters": "É um dos episódios climáticos mais graves do continente neste fim de ano, combinando perdas humanas e dano ambiental."
+    },
+    {
+      "id": "equador-colombia-reaproximacao",
+      "countryId": "equador",
+      "category": "Política",
+      "date": "28/12/2026",
+      "source": "Ground News",
+      "title": "Equador e Colômbia retomam agenda bilateral após meses de atritos tarifários e de fronteira",
+      "summary": "O presidente Daniel Noboa recebeu o chanceler colombiano em Quito para destravar diálogo sobre segurança, energia e comércio, marcando gabinete binacional para fevereiro de 2027.",
+      "keyPoints": [
+        "Os dois vizinhos haviam trocado tarifas e críticas sobre combate ao narcotráfico na fronteira.",
+        "Em paralelo, Quito também busca ampliar acordos comerciais bilaterais com os EUA."
+      ],
+      "whyItMatters": "Reduz a tensão diplomática na região andina e abre espaço para cooperação energética e de segurança fronteiriça."
+    },
+    {
+      "id": "colombia-operacao-antidrogas",
+      "countryId": "colombia",
+      "category": "Segurança & Tech",
+      "date": "28/12/2026",
+      "source": "UNODC / World Border Congress",
+      "title": "Operação conjunta com Colômbia, Brasil e Equador apreende 15,7 toneladas de cocaína",
+      "summary": "Ação inter-regional apoiada pelo escritório da ONU contra drogas (UNODC) mirou rotas marítimas do narcotráfico, enquanto Bogotá também avança na reaproximação diplomática com Quito.",
+      "keyPoints": [
+        "A operação reuniu ainda Panamá e República Dominicana para interceptar cargas em rotas marítimas.",
+        "Internamente, o governo Gustavo Petro encerra o ano sob pressões de segurança e desafios ambientais na Amazônia."
+      ],
+      "whyItMatters": "Destaca a cooperação policial sul-americana no combate ao crime organizado transnacional mesmo em meio a divergências políticas."
+    },
+    {
+      "id": "venezuela-pos-captura-tensoes",
+      "countryId": "venezuela",
+      "category": "Geopolítica",
+      "featured": true,
+      "date": "29/12/2026",
+      "source": "Casa Branca / Gov.br",
+      "title": "Venezuela segue sob forte pressão internacional após crise de poder e laços com Cuba",
+      "summary": "Os desdobramentos políticos da captura de Nicolás Maduro ao longo de 2026 e a cooperação de petróleo e inteligência com Cuba mantêm Caracas sob intenso escrutínio de Washington e vizinhos.",
+      "keyPoints": [
+        "Documentos de fim de ano da Casa Branca apontaram o peso dos fluxos de petróleo venezuelanos no tabuleiro caribenho.",
+        "Governos sul-americanos monitoram impactos fronteiriços e diplomáticos na virada para 2027."
+      ],
+      "whyItMatters": "A instabilidade venezuelana continua sendo o maior fator de incerteza geopolítica e migratória no norte da América do Sul."
+    },
+    {
+      "id": "guiana-cupula-florida-caricom",
+      "countryId": "guiana",
+      "category": "Geopolítica",
+      "date": "29/12/2026",
+      "source": "Demerara Waves / Guyana Chronicle",
+      "title": "Guiana se alinha a cúpula de segurança na Flórida e se abstém de nota da CARICOM sobre Cuba",
+      "summary": "O presidente Irfaan Ali participou da cúpula 'Escudo das Américas' com Trump e reservou a posição da Guiana na declaração crítica da CARICOM contra os ataques dos EUA em Havana.",
+      "keyPoints": [
+        "Georgetown destacou disposição para o diálogo sem aderir à condenação direta do bloco caribenho.",
+        "No plano interno, o governo enfrentou atrito sindical em torno de um reajuste de 9% ao funcionalismo, em meio ao boom petrolífero."
+      ],
+      "whyItMatters": "Reflete o forte alinhamento estratégico da Guiana com os EUA em um contexto de expansão petrolífera e dissuasão regional."
+    },
+    {
+      "id": "suriname-evacuacao-cuba",
+      "countryId": "suriname",
+      "category": "Geopolítica",
+      "date": "29/12/2026",
+      "source": "Antigua News",
+      "title": "Suriname organiza voo fretado para retirar estudantes e diplomatas de Cuba após ataques",
+      "summary": "O chanceler Melvin Bouva anunciou operação de repatriação para cidadãos surinameses em Havana e ofereceu assentos excedentes a estudantes de países caribenhos como a Jamaica.",
+      "keyPoints": [
+        "No início do mês, o parlamento surinamês também debateu um acordo bilateral antidrogas com os EUA para interceptação aérea.",
+        "O país segue atraindo capital estrangeiro para projetos de petróleo, mineração e infraestrutura."
+      ],
+      "whyItMatters": "Mostra o impacto imediato da escalada militar em Cuba sobre países vizinhos com forte intercâmbio acadêmico e diplomático com a ilha."
+    },
+    {
+      "id": "uruguai-portos-mercosul",
+      "countryId": "uruguai",
+      "category": "Economia",
+      "date": "29/12/2026",
+      "source": "LawInfra / O Liberal",
+      "title": "Uruguai avança em obras portuárias no litoral e reforça postura multilateral pós-Cúpula do Mercosul",
+      "summary": "O Ministério dos Transportes destacou entregas de dragagem e píeres em Juan Lacaze e Piriápolis, enquanto Montevidéu se alinhou na ONU contra intervenções unilaterais na América Latina.",
+      "keyPoints": [
+        "As intervenções buscam fortalecer o turismo náutico e a logística comercial no Rio da Prata.",
+        "Após sediar a Cúpula do Mercosul em dezembro, o país tenta equilibrar abertura comercial com coesão regional."
+      ],
+      "whyItMatters": "Reforça o perfil do Uruguai como plataforma logística estável e voz moderada na diplomacia do Cone Sul."
+    },
+    {
+      "id": "eua-enchentes-mercados",
+      "countryId": "eua",
+      "category": "Economia",
+      "date": "29/12/2026",
+      "source": "Reuters / Imprensa EUA",
+      "title": "Dow Jones fecha ano acima dos 50.500 pontos apesar de hipotecas a 7,2% e enchentes de Natal",
+      "summary": "Wall Street encerra 2026 em patamar histórico mesmo com juros imobiliários elevados, atritos comerciais e evacuações emergenciais causadas por enchentes na Geórgia e em Connecticut.",
+      "keyPoints": [
+        "O custo do crédito imobiliário próximo de 7,2% segue pressionando famílias americanas.",
+        "Os mercados entram em 2027 avaliando o ritmo dos gastos em infraestrutura de IA e os efeitos das tarifas comerciais."
+      ],
+      "whyItMatters": "Juros longos altos nos EUA sugam liquidez global e mantêm pressão sobre câmbio e juros em países emergentes como o Brasil."
+    },
+    {
+      "id": "canada-cuba-usmca",
+      "countryId": "canada",
+      "category": "Geopolítica",
+      "date": "28/12/2026",
+      "source": "Governo do Canadá / Atlantic Council",
+      "title": "Canadá cobra contenção dos EUA em Cuba e enfrenta impasse na revisão do acordo USMCA",
+      "summary": "Ottawa uniu-se a Brasil e México em declaração firme pela soberania cubana, ao mesmo tempo em que negocia saídas diante das travas impostas por Washington à revisão comercial norte-americana.",
+      "keyPoints": [
+        "O comunicado trilateral enfatizou a Carta da ONU e o risco humanitário de novas hostilidades.",
+        "No comércio, o impasse trilateral no USMCA empurra Canadá e México a ampliar coordenação diplomática e econômica."
+      ],
+      "whyItMatters": "Demonstra o desgaste crescente entre aliados históricos da América do Norte sob a política tarifária e militar de Washington."
+    },
+    {
+      "id": "mexico-sheinbaum-skinny-deals",
+      "countryId": "mexico",
+      "category": "Economia",
+      "date": "29/12/2026",
+      "source": "AP News / El País",
+      "title": "Sheinbaum aposta em acordos setoriais com os EUA e aproxima México de Canadá e Brasil",
+      "summary": "Com a revisão ampla do USMCA travada, o governo mexicano tenta fechar 'skinny deals' para automóveis, aço e alumínio enquanto constrói contrapesos diplomáticos na região.",
+      "keyPoints": [
+        "A presidente Claudia Sheinbaum reiterou que os EUA seguem como parceiro comercial indispensável, mas busca reduzir vulnerabilidade a tarifas.",
+        "O México também assinou a nota conjunta com Brasil e Canadá criticando os ataques americanos a Cuba."
+      ],
+      "whyItMatters": "A reconfiguração das cadeias industriais na América do Norte influencia investimentos fabris e exportações de toda a América Latina."
+    },
+    {
+      "id": "alemanha-explosao-leverkusen",
+      "countryId": "alemanha",
+      "category": "Segurança & Tech",
+      "date": "30/12/2026",
+      "source": "Cyprus Mail / The Hindu",
+      "title": "Desabamento após explosão em prédio em Leverkusen chega a 8 mortos; polícia investiga ação intencional",
+      "summary": "Autoridades alemãs confirmaram a oitava vítima nos escombros de um edifício residencial no oeste do país e investigam um morador de 56 anos, hospitalizado em estado grave, como suspeito de causar a explosão.",
+      "keyPoints": [
+        "A polícia aguarda liberação médica para interrogar o suspeito.",
+        "O caso comoveu o país na semana entre o Natal e o Ano Novo."
+      ],
+      "whyItMatters": "Mobilizou o maior esforço de resgate urbano da Alemanha no encerramento de 2026."
+    },
+    {
+      "id": "alemanha-pesquisa-afd",
+      "countryId": "alemanha",
+      "category": "Política",
+      "date": "29/12/2026",
+      "source": "The Local Germany / YouGov",
+      "title": "Pesquisa mostra que 64% dos alemães preveem novo avanço da extrema direita (AfD) em 2027",
+      "summary": "Levantamento YouGov de fim de ano aponta forte percepção de consolidação da Alternativa para a Alemanha após um 2026 em que a legenda liderou pesquisas nacionais.",
+      "keyPoints": [
+        "Custo de vida, imigração e estagnação industrial alimentam a polarização na maior economia europeia.",
+        "Partidos tradicionais enfrentam pressão crescente para entregar retomada econômica em 2027."
+      ],
+      "whyItMatters": "O rumo político de Berlim define a coesão da União Europeia em temas como comércio, defesa e transição energética."
+    },
+    {
+      "id": "franca-ciberataque-imoveis",
+      "countryId": "franca",
+      "category": "Segurança & Tech",
+      "featured": true,
+      "date": "29/12/2026",
+      "source": "Ministério da Economia da França / The Daily Star",
+      "title": "França confirma ciberataque massivo ao cadastro nacional de imóveis",
+      "summary": "O Ministério da Economia confirmou uma invasão ocorrida em 23 de dezembro que pode ter exposto dados cadastrais e credenciais ligados a dezenas de milhões de proprietários e milhares de empresas.",
+      "keyPoints": [
+        "Especialistas em cibersegurança emitiram alertas para risco elevado de golpes e fraude de identidade.",
+        "No campo diplomático, Paris também pediu contenção imediata e respeito ao direito internacional após os ataques dos EUA a Cuba."
+      ],
+      "whyItMatters": "Soma-se à onda de megavazamentos governamentais no fim de 2026 (também registrados no Japão e na Coreia do Sul)."
+    },
+    {
+      "id": "italia-orcamento-exit-tax",
+      "countryId": "italia",
+      "category": "Economia",
+      "date": "29/12/2026",
+      "source": "Dealroom / European Gaming",
+      "title": "Senado da Itália aprova Orçamento de 2027 com nova 'exit tax' sobre grandes fortunas",
+      "summary": "Por 107 votos a 60, o Parlamento italiano aprovou a lei orçamentária contendo imposto de saída para residentes ricos que transfiram domicílio para paraísos fiscais fora da Europa, além de alta em taxas sobre jogos.",
+      "keyPoints": [
+        "A regra mira ganhos de capital ainda não realizados de grandes contribuintes que deixam o país.",
+        "Em tecnologia, a Telecom Italia (TIM) cancelou reunião decisiva sobre candidatura a uma gigafábrica de IA da UE diante de custos iniciais elevados."
+      ],
+      "whyItMatters": "Mostra a busca de governos europeus por novas fontes de arrecadação sem aprofundar cortes impopulares em serviços públicos."
+    },
+    {
+      "id": "italia-protestos-cuba",
+      "countryId": "italia",
+      "category": "Política",
+      "date": "29/12/2026",
+      "source": "Wanted in Rome / Embaixada EUA",
+      "title": "Milhares vão às ruas em Roma, Milão e Florença contra bombardeios americanos em Cuba",
+      "summary": "Protestos espontâneos reuniram manifestantes diante da embaixada e de consulados dos EUA em diversas cidades italianas entre 28 e 29 de dezembro.",
+      "keyPoints": [
+        "Atos também ocorreram em Gênova condenando a operação como violação do direito internacional.",
+        "A reação popular aumenta a pressão sobre a diplomacia europeia na virada do ano."
+      ],
+      "whyItMatters": "Revela como a crise no Caribe rapidamente transbordou para o debate político doméstico na Europa."
+    },
+    {
+      "id": "espanha-rota-migratoria",
+      "countryId": "espanha",
+      "category": "Geopolítica",
+      "date": "29/12/2026",
+      "source": "Al Jazeera",
+      "title": "Mais de 5.700 migrantes morreram ou desapareceram tentando chegar à Espanha pelo mar em 2026",
+      "summary": "Balanço de fim de ano de organizações humanitárias expôs a letalidade persistente da rota atlântica, enquanto Madri fecha o ano sob tensão por crise habitacional e alívio em greves de transporte.",
+      "keyPoints": [
+        "O número reforça o debate sobre o endurecimento das novas regras de asilo da União Europeia.",
+        "No fim de dezembro, acordos suspenderam greves previstas no transporte rodoviário espanhol durante o Ano Novo."
+      ],
+      "whyItMatters": "A crise migratória no Atlântico e no Mediterrâneo segue no centro das disputas políticas em toda a Europa Ocidental."
+    },
+    {
+      "id": "portugal-ranking-paz-incendios",
+      "countryId": "portugal",
+      "category": "Política",
+      "date": "29/12/2026",
+      "source": "The Portugal News / PreventionWeb",
+      "title": "Portugal se destaca no topo de índices globais de segurança, mas fecha 2026 com alerta climático",
+      "summary": "Estatísticas de fim de ano mantiveram o país entre os mais pacíficos do mundo, acima de grandes economias europeias; por outro lado, balanços ambientais apontaram um ano severo de secas e incêndios na Península Ibérica.",
+      "keyPoints": [
+        "Baixas taxas de homicídio e estabilidade institucional sustentaram o desempenho português.",
+        "Retrospectivas científicas registraram área queimada perto do dobro da média de duas décadas na Europa do Sul."
+      ],
+      "whyItMatters": "Combina dois vetores centrais de Portugal para 2027: atratividade para residentes/imigrantes e urgência de adaptação climática."
+    },
+    {
+      "id": "uk-diplomacia-cuba-transportes",
+      "countryId": "reino-unido",
+      "category": "Geopolítica",
+      "date": "29/12/2026",
+      "source": "Al Jazeera / Tragento",
+      "title": "Reino Unido adota tom cauteloso sobre ataques dos EUA em Cuba e administra pressão nos transportes",
+      "summary": "Londres evitou condenação direta à Casa Branca mas expressou reservas diplomáticas sobre a operação em Havana, enquanto fecha dezembro sob pressão contínua de custo de vida e disputas sindicais.",
+      "keyPoints": [
+        "O equilíbrio diplomático reflete a dependência estratégica de Londres da aliança com Washington.",
+        "No transporte, parte das paralisações previstas para a virada do ano foi contida em negociações de última hora."
+      ],
+      "whyItMatters": "Ilustra o dilema britânico entre preservar a relação especial com os EUA e manter alinhamento com o direito internacional."
+    },
+    {
+      "id": "russia-lavrov-cessar-fogo",
+      "countryId": "russia",
+      "category": "Geopolítica",
+      "date": "29/12/2026",
+      "source": "ISW / Courthouse News",
+      "title": "Lavrov descarta cessar-fogo permanente na Ucrânia mesmo com tréguas de fim de ano",
+      "summary": "O chanceler russo Sergey Lavrov afirmou que Moscou não aceitará congelar o conflito de forma prolongada, argumentando que isso permitiria à Ucrânia se rearmar, e reiterou os objetivos originais do Kremlin.",
+      "keyPoints": [
+        "A declaração foi feita em paralelo às pausas de 48 horas e à grande troca de prisioneiros intermediada via Belarus.",
+        "Horas antes da trégua de 30 de dezembro, forças russas dispararam novas ondas de mísseis contra a rede elétrica ucraniana."
+      ],
+      "whyItMatters": "Esfria expectativas de que as pausas festivas evoluam rapidamente para um acordo de paz definitivo no início de 2027."
+    },
+    {
+      "id": "china-restricoes-maquinario-cupula",
+      "countryId": "china",
+      "category": "Economia",
+      "featured": true,
+      "date": "29/12/2026",
+      "source": "Economic Times / The Nation",
+      "title": "China aperta exportação de maquinário industrial e esfria cúpula climática com Japão e Coreia",
+      "summary": "Pequim ampliou o controle sobre equipamentos industriais e especialistas enviados à Índia, travando rivais de manufatura, e rebaixou sua representação na cúpula ambiental trilateral de Yokohama.",
+      "keyPoints": [
+        "Fabricantes indianas de smartphones já sofrem escassez de máquinas de montagem de precisão.",
+        "Na cúpula de Yokohama, China, Japão e Coreia do Sul assinaram compromisso contra plásticos, mas a coletiva conjunta foi cancelada por tensões regionais."
+      ],
+      "whyItMatters": "Mostra a China usando sua hegemonia em maquinário industrial como alavanca estratégica para frear a migração de fábricas ('China+1')."
+    },
+    {
+      "id": "india-gargalo-smartphones",
+      "countryId": "india",
+      "category": "Economia",
+      "date": "29/12/2026",
+      "source": "Times of India / Al Jazeera",
+      "title": "Indústria de smartphones da Índia enfrenta aperto entre bloqueios chineses e tarifas locais",
+      "summary": "Montadoras como Dixon, Micromax e Lava sofrem falta de maquinário com o endurecimento de Pequim e enfrentam tarifas de 5% a 20% para importar peças de precisão de Japão, Coreia e Alemanha.",
+      "keyPoints": [
+        "O entrave ameaça desacelerar a estratégia indiana de substituir a China como polo global de montagem eletrônica.",
+        "Nos mercados, o índice Sensex encerrou os últimos pregões de dezembro sob leve pressão."
+      ],
+      "whyItMatters": "Expõe os limites práticos da diversificação industrial fora da China no curto prazo."
+    },
+    {
+      "id": "japao-vazamento-mynaportal",
+      "countryId": "japao",
+      "category": "Segurança & Tech",
+      "date": "28/12/2026",
+      "source": "TechCrunch / Nikkei",
+      "title": "Invasão no portal público Mynaportal expõe dados de até 300 mil cidadãos no Japão",
+      "summary": "A Agência Digital japonesa confirmou a violação na plataforma nacional de serviços públicos durante o Natal, contrastando com um 2026 forte na bolsa de Tóquio, onde o Nikkei acumulou mais de 21% de alta.",
+      "keyPoints": [
+        "O incidente elevou o alerta de cibersegurança em toda a Ásia-Pacífico na virada do ano.",
+        "Investidores japoneses também acompanham com cautela sinais de possível desaceleração nos gastos americanos com IA em 2027."
+      ],
+      "whyItMatters": "Põe à prova a confiança da população japonesa na digitalização de serviços governamentais."
+    },
+    {
+      "id": "coreia-ciberataques-ia-kospi",
+      "countryId": "coreia-do-sul",
+      "category": "Segurança & Tech",
+      "date": "29/12/2026",
+      "source": "TechCrunch / Asia Times",
+      "title": "Ciberataque ligado a IA expõe 860 mil viajantes na Coreia do Sul; chips pressionam Kospi",
+      "summary": "Autoridades sul-coreanas relataram invasões envolvendo dados de viajantes, a estatal elétrica KEPCO e a Universidade Yonsei; na bolsa, quedas em Samsung e SK Hynix pesaram no fechamento do mês.",
+      "keyPoints": [
+        "Documentos sensíveis ligados a infraestrutura e projetos militares foram expostos nos ataques à KEPCO e à Yonsei.",
+        "Apesar da volatilidade de fim de dezembro, o índice Kospi fecha 2026 com ganho anual superior a 21% puxado por semicondutores."
+      ],
+      "whyItMatters": "Combina dois temas-chave de 2027: a explosão de ciberataques potencializados por IA e a sensibilidade dos chips coreanos ao ciclo de IA nos EUA."
+    },
+    {
+      "id": "ira-ormuz-impasse-eua",
+      "countryId": "ira",
+      "category": "Geopolítica",
+      "featured": true,
+      "date": "29/12/2026",
+      "source": "Gulf News / Critical Threats",
+      "title": "Petroleiro é atingido no Estreito de Ormuz; Irã exige fim de sanções e bloqueio naval para negociar",
+      "summary": "Um navio comercial foi atingido por um projétil não identificado em Ormuz enquanto Teerã reafirmou que não abrirá conversas com Washington sem a suspensão prévia de sanções e do cerco marítimo.",
+      "keyPoints": [
+        "Incidentes marítimos seguem ameaçando a rota por onde passa parcela crítica do petróleo mundial.",
+        "Apesar da pressão econômica interna, o regime iraniano manteve pré-condições rígidas para qualquer diálogo."
+      ],
+      "whyItMatters": "Mantém prêmio de risco elevado no preço do petróleo, com reflexo direto sobre a inflação global e os juros em 2027."
+    },
+    {
+      "id": "arabia-saudita-houthis-jazan",
+      "countryId": "arabia-saudita",
+      "category": "Geopolítica",
+      "date": "29/12/2026",
+      "source": "Anadolu Agency / Gulf News",
+      "title": "Coalizão liderada pela Arábia Saudita intercepta drones e mísseis houthis no sul e oeste do país",
+      "summary": "As defesas aéreas sauditas abateram múltiplos alvos vindos do Iêmen em meio a alertas de segurança próximos à refinaria de Jazan, prometendo resposta firme para proteger infraestrutura energética.",
+      "keyPoints": [
+        "Os ataques renovam o ciclo de retaliações na península arábica e agravam a crise humanitária iemenita.",
+        "Infraestruturas petrolíferas costeiras permanecem em nível máximo de prontidão."
+      ],
+      "whyItMatters": "Ameaças diretas à infraestrutura de energia saudita reforçam a volatilidade no mercado internacional de petróleo."
+    },
+    {
+      "id": "africa-do-sul-estradas-porto-educacao",
+      "countryId": "africa-do-sul",
+      "category": "Economia",
+      "date": "29/12/2026",
+      "source": "SAnews / Newsday / Moneyweb",
+      "title": "África do Sul fecha concessão de R 17 bi em porto, mas enfrenta rombo estudantil e tragédias nas estradas",
+      "summary": "A estatal Transnet assinou contratos de 25 anos no Porto de Richards Bay, enquanto o governo lida com déficit de R 12,8 bilhões no fundo universitário (NSFAS) e 970 mortes rodoviárias em dezembro.",
+      "keyPoints": [
+        "O investimento privado no Porto de Richards Bay vai ampliar terminais de gás, energia e granéis líquidos.",
+        "A ministra Barbara Creecy emitiu alertas graves diante de tempestades e alto índice de acidentes no feriado."
+      ],
+      "whyItMatters": "Retrata o esforço sul-africano para destravar logística portuária com capital privado enquanto tenta conter pressões fiscais e sociais."
+    },
+    {
+      "id": "egito-siria-voos-sudao",
+      "countryId": "egito",
+      "category": "Geopolítica",
+      "date": "28–29/12/2026",
+      "source": "The New Arab / Sudan Tribune / SIS",
+      "title": "Egito retoma voos diretos com a Síria e condena invasão na fronteira leste do Sudão",
+      "summary": "O chanceler Badr Abdelatty liderou delegação ministerial a Damasco para posicionar empresas egípcias na reconstrução síria; ao sul, o Cairo acionou a Liga Árabe e a ONU após violação fronteiriça pelas RSF.",
+      "keyPoints": [
+        "A Air Cairo oficializou a retomada dos voos diretos entre Egito e Síria.",
+        "O presidente Abdel-Fattah el-Sisi também recebeu o rei do Bahrein no Cairo para discutir estabilidade regional e o impasse com o Irã."
+      ],
+      "whyItMatters": "Consolida o Egito como ator diplomático decisivo na articulação entre o Norte da África, o Chifre da África e o Oriente Médio."
+    },
+    {
+      "id": "nigeria-acidente-aereo-rodoviario",
+      "countryId": "nigeria",
+      "category": "Segurança & Tech",
+      "featured": true,
+      "date": "28–29/12/2026",
+      "source": "AvioRadar / State House / Al Jazeera",
+      "title": "Queda de jato Embraer mata 4 e tragédia rodoviária deixa 41 mortos na Nigéria",
+      "summary": "Um ERJ-145 da XEJet caiu na aproximação do aeroporto de Owerri (apenas o copiloto sobreviveu) no mesmo dia em que um caminhão superlotado capotou no estado de Níger, deixando 41 mortos e mais de 70 feridos.",
+      "keyPoints": [
+        "Investigadores já recuperaram as caixas-pretas do Embraer ERJ-145 para apurar as causas do acidente.",
+        "No plano político, o presidente Bola Tinubu apresentou orçamento de US$ 50 bilhões para 2027 enquanto a campanha eleitoral esquenta."
+      ],
+      "whyItMatters": "Expõe gargalos graves de segurança nos transportes da maior população da África às vésperas de um ano eleitoral acirrado."
+    },
+    {
+      "id": "australia-clima-extremo-cocaina",
+      "countryId": "australia",
+      "category": "Clima",
+      "date": "29/12/2026",
+      "source": "The Guardian / AFP",
+      "title": "Austrália vive extremos climáticos opostos: ciclone no norte, 45°C no oeste e Natal mais frio em 60 anos em Sydney",
+      "summary": "Enquanto Sydney marcou apenas 18,7°C no Natal sob chuvas fortes, Queensland está em alerta para ciclone com ventos de 130 km/h e a Austrália Ocidental enfrenta onda de calor extremo.",
+      "keyPoints": [
+        "Autoridades de saúde emitiram alerta de insolação severa na região de Kimberley.",
+        "Na área policial, a Polícia Federal apreendeu mais de 200 kg de cocaína (mais de US$ 60 milhões) vinda da Colômbia no porto de Melbourne."
+      ],
+      "whyItMatters": "Evidencia a intensidade dos contrastes climáticos no verão austral e o alcance global das rotas de tráfico sul-americanas."
+    },
+    {
+      "id": "nova-zelandia-incendios-tarifas",
+      "countryId": "nova-zelandia",
+      "category": "Clima",
+      "date": "29/12/2026",
+      "source": "Fire and Emergency NZ / Beehive.govt.nz",
+      "title": "Incêndios florestais levam Nova Zelândia a proibir fogos no Ano Novo; país critica tarifas dos EUA",
+      "summary": "Sob tempo seco e ventos do El Niño, incêndios em Canterbury forçaram evacuações na Ilha Sul e motivaram proibição de fogos em Auckland e Coromandel; no comércio, Wellington repudiou recomendação de tarifas americanas sobre carne ovina.",
+      "keyPoints": [
+        "A agência de emergências ampliou restrições a queimadas ao ar livre para a virada do ano.",
+        "O ministro do Comércio Todd McClay criticou a proposta da comissão comercial dos EUA contra o cordeiro neozelandês."
+      ],
+      "whyItMatters": "Combina pressão climática sobre o verão da Oceania com o avanço do protecionismo tarifário americano no Pacífico."
+    }
+  ]
+}
